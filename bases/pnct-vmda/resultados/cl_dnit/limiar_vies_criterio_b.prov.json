@@ -1,0 +1,64 @@
+{
+  "script": "bin/limiar_vies_criterio_b.py",
+  "gerado_em": "2026-11-07T23:53:54.522052+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "vies_criterio_b_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv",
+      "sha256": "5d4231fc4d580a62eae56da9f9cce765619ec73f2e4b23c0a7b5b508e7c68a9d",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025": {
+      "caminho": "bases/pnct-vmda/resultados/network_kriging_benchmark_2025.csv",
+      "sha256": "48f2517f8d7e6da524d695bbd3e134ab6b0196b44d6008637dbf301fb6d0ad80",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "limiar_me_relativo": 0.05,
+    "regra": "abs_me_le_5pct_media_vmda_medido",
+    "adotado": "a_posteriori",
+    "tolerancia_ambiguidade": 0.01,
+    "origem_constantes": "decisão do Diego, 2026-10-28, adotada a posteriori (R1-04, parecer 08)",
+    "formulas": {
+      "limiar_me_abs": "limiar_relativo * media_vmda_medido",
+      "abs_me": "abs(me)",
+      "razao_me_limiar": "abs_me / limiar_me_abs",
+      "margem": "limiar_me_abs - abs_me",
+      "criterio_b": "atende se abs_me <= limiar_me_abs senao nao_atende",
+      "ic_contido_no_limiar": "sim se -limiar_me_abs <= ic_inf_me e ic_sup_me <= limiar_me_abs senao nao"
+    },
+    "anos_base": [
+      "2024",
+      "2025"
+    ],
+    "esquemas": [
+      "bloco_corredor",
+      "loocv"
+    ],
+    "retransformacoes": [
+      "media_lognormal",
+      "mediana"
+    ],
+    "modelos": [
+      "rede_exp",
+      "euclid_c2",
+      "media_global"
+    ],
+    "medias_recontadas": {
+      "2024_bloco_corredor": "12789.23",
+      "2024_loocv": "12789.23",
+      "2025_loocv": "5399.63",
+      "2025_bloco_corredor": "5449.44"
+    }
+  },
+  "versoes": {},
+  "csv_sha256": "7739358f9df4d29f0a266ac31049b6fd3b6d5501b8ee1ca36b5e712f9c1184d4",
+  "sha256": "7739358f9df4d29f0a266ac31049b6fd3b6d5501b8ee1ca36b5e712f9c1184d4",
+  "linhas": 24
+}

@@ -1,0 +1,175 @@
+br,origem,praca,concessionaria,codigo_snv,rodovia,lon,lat,status,motivo,dist_malha_m,tolerancia_m,coord_origem,coord_motivo,papel
+381,ANTT,1 Norte (Mairiporã),AUTOPISTA FERNÃO DIAS,381BSP0860,,-46.581097,-23.322298,entra,,56.6,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,1 Norte - Defasada (Mairiporã),AUTOPISTA FERNÃO DIAS,381BSP0860,,-46.573664,-23.341210,entra,,42.5,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,1 Sul (Mairiporã),AUTOPISTA FERNÃO DIAS,381BSP0860,,-46.578337,-23.330558,entra,,104.5,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,2 (Vargem),AUTOPISTA FERNÃO DIAS,381BSP0810,,-46.424877,-22.908685,entra,,49.3,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,3 (Cambuí),AUTOPISTA FERNÃO DIAS,381BMG0790,,-46.077890,-22.628487,entra,,21.4,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,4 (São Gonçalo),AUTOPISTA FERNÃO DIAS,381BMG0730,,-45.631188,-21.970441,entra,,22.2,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,5 (Carmo da Cachoeira),AUTOPISTA FERNÃO DIAS,381BMG0670,,-45.240203,-21.545700,entra,,13.8,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,6 (Santo Antônio do Amparo),AUTOPISTA FERNÃO DIAS,381BMG0630,,-44.966967,-21.000367,entra,,30.6,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,7 (Carmópolis de Minas),AUTOPISTA FERNÃO DIAS,381BMG0590,,-44.701506,-20.591486,entra,,42.1,200,casamento,,contexto_nao_entra_em_modelo
+381,ANTT,8 (Itatiaiuçu),AUTOPISTA FERNÃO DIAS,381BMG0530,,-44.423711,-20.268346,entra,,42.7,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,Casimiro de Abreu,AUTOPISTA FLUMINENSE,101BRJ2930,,-42.088519,-22.476441,entra,,78.2,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,Conselheiro Josino,AUTOPISTA FLUMINENSE,101BRJ2710,,-41.331597,-21.552594,entra,,25.4,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,Rio Bonito,AUTOPISTA FLUMINENSE,101BRJ2970,,-42.539855,-22.687469,entra,,57.2,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,Serrinha,AUTOPISTA FLUMINENSE,101BRJ2826,,-41.685157,-22.049750,entra,,81.2,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,São Gonçalo,AUTOPISTA FLUMINENSE,101BRJ3090,,-42.945500,-22.774713,entra,,133.9,200,casamento,,contexto_nao_entra_em_modelo
+376,ANTT,P1,AUTOPISTA LITORAL SUL,376BPR0480,,-49.129655,-25.747708,entra,,9.2,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P2,AUTOPISTA LITORAL SUL,101BSC3810,,-48.881469,-25.991898,entra,,33.3,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P3,AUTOPISTA LITORAL SUL,101BSC3890,,-48.722079,-26.591635,entra,,68.6,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P4,AUTOPISTA LITORAL SUL,101BSC4020,,-48.612362,-27.185065,entra,,8.7,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P5,AUTOPISTA LITORAL SUL,101BSC4125,,-48.647677,-27.885105,entra,,10.5,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,FAZENDA RIO GRANDE,AUTOPISTA PLANALTO SUL,116BPR2793,,-49.318037,-25.713458,entra,,22.0,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,MONTE CASTELO,AUTOPISTA PLANALTO SUL,116BSC2891,,-50.221795,-26.570363,entra,,25.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,RIO NEGRO,AUTOPISTA PLANALTO SUL,116BPR2810,,-49.739911,-26.070580,entra,,4.1,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Barra do Turvo,AUTOPISTA REGIS BITTENCOURT,116BSP2685,,-48.412000,-24.964044,entra,,15.8,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Cajati,AUTOPISTA REGIS BITTENCOURT,116BSP2685,,-48.082580,-24.722483,entra,,52.7,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Campina Grande do Sul,AUTOPISTA REGIS BITTENCOURT,116BPR2730,,-48.933841,-25.289252,entra,,37.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Juquiá,AUTOPISTA REGIS BITTENCOURT,116BSP2630,,-47.722391,-24.389325,entra,,13.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Miracatu,AUTOPISTA REGIS BITTENCOURT,116BSP2587,,-47.326280,-24.157869,entra,,24.8,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,São Lourenço da Serra,AUTOPISTA REGIS BITTENCOURT,116BSP2570,,-46.913922,-23.787647,entra,,100.3,200,casamento,,contexto_nao_entra_em_modelo
+060,ANTT,P1 ALEXÂNIA,CONCEBRA,060BGO0110,,-48.589240,-16.115707,entra,,18.8,200,casamento,,contexto_nao_entra_em_modelo
+262,ANTT,P10 PERDIZES,CONCEBRA,262BMG0950,,-47.346547,-19.617614,entra,,3.9,200,casamento,,contexto_nao_entra_em_modelo
+262,ANTT,P11 CAMPO FLORIDO,CONCEBRA,262BMG1017,,-48.458219,-19.776951,entra,,4.5,200,casamento,,contexto_nao_entra_em_modelo
+060,ANTT,P2 GOIANÁPOLIS,CONCEBRA,060BGO0116,,-49.019137,-16.438631,entra,,39.9,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P3 PROF JAMIL,CONCEBRA,153BGO0628,,-49.212582,-17.163180,entra,,3.5,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P4 ITUMBIARA,CONCEBRA,153BGO0750,,-49.245811,-18.268544,entra,,2.6,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P5 PRATA,CONCEBRA,153BMG0850,,-48.871046,-19.471586,entra,,3.6,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P6 FRONTEIRA,CONCEBRA,153BMG0910,,-49.110488,-20.142521,entra,,11.6,200,casamento,,contexto_nao_entra_em_modelo
+262,ANTT,P7 FLORESTAL,CONCEBRA,262BMG0685,,-44.506725,-19.909615,entra,,20.4,200,casamento,,contexto_nao_entra_em_modelo
+262,ANTT,P8 LUZ,CONCEBRA,262BMG0790,,-45.584630,-19.788259,entra,,3.9,200,casamento,,contexto_nao_entra_em_modelo
+262,ANTT,P9 CAMPOS ALTOS,CONCEBRA,262BMG0870,,-46.240088,-19.647341,entra,,18.2,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P1,CRO,163BMT0565,,-54.758685,-17.219391,entra,,2.9,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P7,CRO,163BMT0785,,-56.093419,-13.919520,entra,,2.9,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P8,CRO,163BMT0805,,-56.022777,-13.265990,entra,,1.5,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P9,CRO,163BMT0820,,-55.653798,-12.441635,entra,,1.7,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça Cristal,ECOSUL,116BRS3340,,-52.049430,-31.026386,entra,,8.9,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça Pavão,ECOSUL,116BRS3390,,-52.526711,-31.820075,entra,,3.5,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça Retiro,ECOSUL,116BRS3355,,-52.318116,-31.625261,entra,,9.4,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P1 - Pedro Canário,ECOVIAS CAPIXABA,101BES2030,,-39.922116,-18.184708,entra,,0.2,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P2 - São Mateus,ECOVIAS CAPIXABA,101BES2130,,-39.938705,-18.863974,entra,,7.3,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P3 - Aracruz,ECOVIAS CAPIXABA,101BES2198,,-40.177621,-19.563099,entra,,6.1,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P4 - Serra,ECOVIAS CAPIXABA,101BES2290,,-40.396624,-20.032565,entra,,16.3,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P5 - Guarapari,ECOVIAS CAPIXABA,101BES2390,,-40.478609,-20.519316,entra,,5.3,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P6 - Itapemirim,ECOVIAS CAPIXABA,101BES2510,,-40.966118,-20.878586,entra,,2.4,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P7 - Mimoso do Sul,ECOVIAS CAPIXABA,101BES2610,,-41.280614,-21.158397,entra,,7.6,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P1 - Aliança do Tocantins,ECOVIAS DO ARAGUAIA,153BTO0265,,-48.990283,-11.446100,entra,,1.5,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P2 - Alvorada,ECOVIAS DO ARAGUAIA,153BTO0300,,-49.150000,-12.340000,entra,,81.9,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P3 - Porangatu,ECOVIAS DO ARAGUAIA,153BGO0312,,-49.133122,-12.943414,entra,,2.9,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P4 - Estrela do Norte,ECOVIAS DO ARAGUAIA,153BGO0370,,-49.034842,-13.791358,entra,,2.5,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P5 - Campinorte,ECOVIAS DO ARAGUAIA,153BGO0410,,-49.158264,-14.372969,entra,,8.5,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P6 - Hidrolina,ECOVIAS DO ARAGUAIA,153BGO0430,,-49.284164,-14.799372,entra,,3.0,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P7 - Jaraguá,ECOVIAS DO ARAGUAIA,153BGO0510,,-49.281722,-15.827072,entra,,6.9,200,casamento,,contexto_nao_entra_em_modelo
+364,ANTT,P6 - CACHOEIRA ALTA,ECOVIAS DO CERRADO,364BGO0450,,-51.079022,-18.480850,entra,,5.3,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,NITEROÍ-1,ECOVIAS PONTE,101BRJ3110,,-43.115734,-22.877944,entra,,5.9,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P04 Viúva Graça,ECOVIAS RIO MINAS,116BRJ1910,,-43.716858,-22.716277,entra,,12.6,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P05 Viúva Graça (B),ECOVIAS RIO MINAS,116BRJ1910,,-43.730252,-22.715213,entra,,98.8,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P07 Magé,ECOVIAS RIO MINAS,116BRJ1650,,-43.028611,-22.607222,entra,,13.3,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P09 Leopoldina,ECOVIAS RIO MINAS,116BMG1450,,-42.710277,-21.638611,entra,,3.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P10 Laranjal,ECOVIAS RIO MINAS,116BMG1370,,-42.412222,-21.278333,entra,,17.7,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P11 São Francisco do Glória,ECOVIAS RIO MINAS,116BMG1350,,-42.321111,-20.823611,entra,,2.1,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P12 São João do Manhuaçu,ECOVIAS RIO MINAS,116BMG1300,,-42.163055,-20.430277,entra,,16.2,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P13 Santa Bárbara do Leste,ECOVIAS RIO MINAS,116BMG1287,,-42.143611,-19.991666,entra,,20.3,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P14 Inhapim,ECOVIAS RIO MINAS,116BMG1230,,-42.133888,-19.468055,entra,,31.1,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,P15 Engenheiro Caldas,ECOVIAS RIO MINAS,116BMG1195,,-41.989444,-19.027777,entra,,8.0,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P1-Mundo Novo,PANTANAL,163BMS0190,,-54.329788,-23.865169,entra,,6.7,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P2-Itaquirai,PANTANAL,163BMS0212,,-54.198970,-23.167432,entra,,6.5,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P3-Caarapó,PANTANAL,163BMS0290,,-54.860799,-22.476042,entra,,6.8,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P4-Rio Brilhante,PANTANAL,163BMS0330,,-54.528504,-21.865146,entra,,6.5,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P5-Campo Grande,PANTANAL,163BMS0390,,-54.504644,-20.882783,entra,,6.0,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P7-São Gabriel,PANTANAL,163BMS0470,,-54.496991,-19.473376,entra,,3.1,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P8-Rio Verde,PANTANAL,163BMS0510,,-54.814951,-18.722782,entra,,2.5,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P9-Sonora,PANTANAL,163BMS0550,,-54.750815,-17.766671,entra,,1.6,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Arujá Norte,RIOSP,,,-46.360000,-23.410000,entra,,326.0,1000,csv_bruto,,contexto_nao_entra_em_modelo
+116,ANTT,Arujá Rodoanel,RIOSP,,,-46.370000,-23.420000,entra,,446.7,1000,csv_bruto,,contexto_nao_entra_em_modelo
+101,ANTT,Free Flow Itaguaí,RIOSP,,,-43.890000,-22.910000,entra,,217.0,1000,csv_bruto,,contexto_nao_entra_em_modelo
+101,ANTT,Free Flow Mangaratiba,RIOSP,101BRJ3350,,-44.099135,-23.006320,entra,,3.4,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,Free Flow Paraty,RIOSP,101BRJ3410,,-44.580000,-23.050000,entra,,184.0,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Guararema Norte,RIOSP,,,-46.160000,-23.350000,entra,,588.0,1000,csv_bruto,,contexto_nao_entra_em_modelo
+116,ANTT,Guararema Sul,RIOSP,116BSP2470,,-46.150000,-23.340000,entra,,85.8,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Itatiaia Norte,RIOSP,,,-44.570000,-22.490000,entra,,526.5,1000,csv_bruto,,contexto_nao_entra_em_modelo
+116,ANTT,Jacareí Norte,RIOSP,116BSP2450,,-46.010000,-23.300000,entra,,185.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Moreira César Norte,RIOSP,116BSP2360,,-45.360000,-22.930000,entra,,13.5,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P 01,TRANSBRASILIANA,153BSP0975,,-49.318055,-20.588611,entra,,33.1,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P 02,TRANSBRASILIANA,153BSP1010,,-49.628333,-20.997500,entra,,25.9,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P 03,TRANSBRASILIANA,153BSP1050,,-49.808611,-21.710555,entra,,69.7,200,casamento,,contexto_nao_entra_em_modelo
+153,ANTT,P 04,TRANSBRASILIANA,153BSP1130,,-49.898833,-22.336311,entra,,0.8,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P1 - Cristalina,VIA 040,050BGO0050,,-47.617540,-16.738900,entra,,10.5,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P10 - Lafaiete,VIA 040,040BMG0490,,-43.806680,-20.767020,entra,,30.4,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P11 - Barbacena,VIA 040,040BMG0540,,-43.662240,-21.262710,entra,,42.1,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P2 - Paracatu,VIA 040,040BMG0090,,-47.026240,-17.098310,entra,,3.3,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P3 - Lagoa Grande,VIA 040,040BMG0120,,-46.564650,-17.505980,entra,,5.0,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P4 - João Pinheiro,VIA 040,040BMG0150,,-46.034250,-17.945770,entra,,4.7,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P5 - São Gonçalo do Abaeté,VIA 040,040BMG0170,,-45.408170,-18.132650,entra,,19.3,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P6 - Felixlândia,VIA 040,040BMG0195,,-45.021160,-18.565400,entra,,4.5,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P7 - Curvelo,VIA 040,040BMG0217,,-44.654950,-19.079300,entra,,15.2,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P8 - Capim Branco,VIA 040,040BMG0330,,-44.221960,-19.601210,entra,,8.1,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P9 - Itabirito,VIA 040,040BMG0420,,-43.951120,-20.272880,entra,,29.1,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça 3,VIA BAHIA,116BBA0750,,-39.415020,-12.531931,entra,,2.2,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça 4,VIA BAHIA,116BBA0792,,-39.957042,-13.008714,entra,,9.8,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça 5,VIA BAHIA,116BBA0910,,-40.204450,-14.055969,entra,,8.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça 6,VIA BAHIA,116BBA0932,,-40.455782,-14.646178,entra,,1.4,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Praça 7,VIA BAHIA,116BBA0970,,-41.100949,-15.232323,entra,,5.9,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P1 - Claúdia,VIA BRASIL,163BMT0834,,-55.331222,-11.339218,entra,,1.8,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P2 - Guarantã do Norte,VIA BRASIL,163BMT0860,,-54.894430,-9.756473,entra,,3.3,200,casamento,,contexto_nao_entra_em_modelo
+163,ANTT,P3 - Trairão,VIA BRASIL,163BPA1080,,-55.951381,-4.620594,entra,,0.3,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P1-Laguna,VIA COSTEIRA,101BSC4150,,-48.739429,-28.350722,entra,,18.6,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P2-Tubarão,VIA COSTEIRA,101BSC4200,,-49.054214,-28.554278,entra,,16.1,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P3-Araranguá,VIA COSTEIRA,101BSC4235,,-49.473136,-28.897740,entra,,20.1,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P4-São João do Sul,VIA COSTEIRA,101BSC4290,,-49.754475,-29.243667,entra,,9.7,200,casamento,,contexto_nao_entra_em_modelo
+101,ANTT,P1-Três Cachoeiras,VIA SUL,101BRS4360,,-49.996581,-29.520461,entra,,6.0,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,CORREIA PINTO,AUTOPISTA PLANALTO SUL,,,-50.374335,-27.010584,fora,longe_da_malha,2940.3,200,kmz_bruto,,contexto_nao_entra_em_modelo
+116,ANTT,SANTA CECÍLIA,AUTOPISTA PLANALTO SUL,,,-50.428716,-27.010584,fora,longe_da_malha,887.4,200,kmz_bruto,,contexto_nao_entra_em_modelo
+364,ANTT,P2,CRO,,,-54.714281,-16.393565,fora,longe_da_malha,13032.0,200,kmz_bruto,,contexto_nao_entra_em_modelo
+364,ANTT,P3,CRO,,,-55.310000,-15.810000,fora,longe_da_malha,103561.9,200,kmz_bruto,,contexto_nao_entra_em_modelo
+364,ANTT,P4,CRO,,,-55.829527,-15.702041,fora,longe_da_malha,136667.3,200,kmz_bruto,,contexto_nao_entra_em_modelo
+364,ANTT,P5,CRO,,,-56.415628,-15.349875,fora,longe_da_malha,92962.8,200,kmz_bruto,,contexto_nao_entra_em_modelo
+364,ANTT,P6,CRO,,,-56.240858,-14.599728,fora,longe_da_malha,7807.2,200,kmz_bruto,,contexto_nao_entra_em_modelo
+050,ANTT,ARAGUARI I,ECO050,050BMG0170,,-48.045546,-18.537594,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+050,ANTT,ARAGUARI II,ECO050,050BMG0210,,-48.234378,-18.749143,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+050,ANTT,CAMPO ALEGRE,ECO050,050BGO0130,,-47.749429,-17.771615,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+050,ANTT,DELTA,ECO050,050BMG0270,,-47.829868,-19.914722,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+050,ANTT,IPAMERI,ECO050,050BGO0090,,-47.721537,-17.121987,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+050,ANTT,UBERABA,ECO050,050BMG0255,,-48.157641,-19.180063,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+392,ANTT,Praça Capão Seco,ECOSUL,392BRS0070,,-52.326177,-31.851958,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+392,ANTT,Praça Glória,ECOSUL,392BRS0110,,-52.640644,-31.449786,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+080,ANTT,P8 - Santa Rita do Novo Destino,ECOVIAS DO ARAGUAIA,080BGO0150,,-49.042442,-14.814189,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+414,ANTT,P9 - Corumbá de Goiás,ECOVIAS DO ARAGUAIA,414BGO0132,,-48.840289,-16.001028,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+365,ANTT,P1 - UBERLÂNDIA,ECOVIAS DO CERRADO,452BMG0150,,-48.500378,-18.879714,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+365,ANTT,P2 - MONTE ALEGRE,ECOVIAS DO CERRADO,,,,,fora,br_fora_dos_10,,200,,coord_conflito_csv_kmz,contexto_nao_entra_em_modelo
+365,ANTT,P3 - ITUIUTABA,ECOVIAS DO CERRADO,365BMG0412,,-49.604914,-18.961722,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+365,ANTT,P4 - SANTA VITÓRIA,ECOVIAS DO CERRADO,365BMG0420,,-50.224138,-18.912533,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+364,ANTT,P5 - PARANAIGUARA,ECOVIAS DO CERRADO,,,,,fora,sem_coordenada,,200,,coord_conflito_csv_kmz,contexto_nao_entra_em_modelo
+364,ANTT,P7 - JATAÍ,ECOVIAS DO CERRADO,,,,,fora,sem_coordenada,,200,,coord_conflito_csv_kmz,contexto_nao_entra_em_modelo
+493,ANTT,P06 Itaguaí,ECOVIAS RIO MINAS,493BRJ0155,,-43.805000,-22.820833,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+493,ANTT,P08 Guapimirim,ECOVIAS RIO MINAS,493BRJ0010,,-42.980000,-22.670000,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+277,ANTT,P01 SÃO JOSÉ DOS PINHAIS,LITORAL PIONEIRO,277BPR0033,,-49.040000,-25.550000,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+369,ANTT,P03 JACAREZINHO,LITORAL PIONEIRO,369BPR0473,,-49.909722,-23.003888,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+151,ANTT,P05 CARAMBEÍ,LITORAL PIONEIRO,nan,,-50.086388,-24.912222,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+151,ANTT,P06 JAGUARIAÍVA,LITORAL PIONEIRO,nan,,-49.778611,-24.319166,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+,ANTT,P08 JACAREZINHO AUX I,LITORAL PIONEIRO,,,-49.906388,-23.008611,fora,br_fora_dos_10,,1000,csv_bruto,,contexto_nao_entra_em_modelo
+,ANTT,P09 JACAREZINHO AUX II,LITORAL PIONEIRO,,,-49.906388,-23.008333,fora,br_fora_dos_10,,1000,csv_bruto,,contexto_nao_entra_em_modelo
+163,ANTT,P6-Jaraguari,PANTANAL,,,-54.410000,-20.040000,fora,longe_da_malha,37796.7,1000,csv_bruto,,contexto_nao_entra_em_modelo
+393,ANTT,BARRA DA PIRAI,RODOVIA DO AÇO,393BRJ0530,,-43.919084,-22.485435,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+393,ANTT,PARAÍBA DO SUL,RODOVIA DO AÇO,393BRJ0410,,-43.382139,-22.208911,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+393,ANTT,SAPUCAIA,RODOVIA DO AÇO,393BRJ0290,,-42.861675,-21.962326,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+277,ANTT,P01 São Luiz do Purunã,VIA ARAUCÁRIA,376VPR1010,,-49.660000,-25.470000,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+277,ANTT,P02 Porto Amazonas,VIA ARAUCÁRIA,277BPR0090,,-49.900000,-25.470000,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+277,ANTT,P03 Irati,VIA ARAUCÁRIA,,,-50.720000,-25.440000,fora,br_fora_dos_10,,1000,csv_bruto,,contexto_nao_entra_em_modelo
+373,ANTT,P04 Imbituva,VIA ARAUCÁRIA,,,-50.540000,-25.160000,fora,br_fora_dos_10,,1000,csv_bruto,,contexto_nao_entra_em_modelo
+476,ANTT,P05 Lapa,VIA ARAUCÁRIA,476BPR0095,,-49.699992,-25.725664,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+324,ANTT,Praça 1,VIA BAHIA,324BBA0470,,-38.431540,-12.751276,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+324,ANTT,Praça 2,VIA BAHIA,324BBA0390,,-38.708421,-12.451647,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+290,ANTT,P2-Santo Antônio da Patrulha,VIA SUL,290BRS0020,,-50.448964,-29.885897,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+290,ANTT,P3-Gravatai,VIA SUL,,,,,fora,br_fora_dos_10,,200,,coord_conflito_csv_kmz,contexto_nao_entra_em_modelo
+386,ANTT,P4-Montenegro,VIA SUL,386BRS0330,,-51.360405,-29.819760,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+386,ANTT,P5-Paverama,VIA SUL,386BRS0265,,-51.775773,-29.626833,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+386,ANTT,P6-Fontoura Xavier,VIA SUL,386BRS0235,,-52.396797,-28.905316,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+386,ANTT,P7-Victor Graeff,VIA SUL,386BRS0190,,-52.644709,-28.502039,fora,br_fora_dos_10,,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Arujá Sul,RIOSP,,,-46.360000,-23.410000,duplicata,duplicata_mesmo_ponto,,1000,csv_bruto,,contexto_nao_entra_em_modelo
+116,ANTT,Itatiaia Sul,RIOSP,,,-44.570000,-22.490000,duplicata,duplicata_mesmo_ponto,,1000,csv_bruto,,contexto_nao_entra_em_modelo
+116,ANTT,Jacareí Sul,RIOSP,116BSP2450,,-46.010000,-23.300000,duplicata,duplicata_mesmo_ponto,,200,casamento,,contexto_nao_entra_em_modelo
+116,ANTT,Moreira César Sul,RIOSP,116BSP2360,,-45.360000,-22.930000,duplicata,duplicata_mesmo_ponto,,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P1 - Itabirito,VIA MINEIRA,040BMG0420,,-43.951120,-20.272880,duplicata,duplicata_mesmo_ponto,,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P2 - Lafaiete,VIA MINEIRA,040BMG0490,,-43.806680,-20.767020,duplicata,duplicata_mesmo_ponto,,200,casamento,,contexto_nao_entra_em_modelo
+040,ANTT,P3 - Barbacena,VIA MINEIRA,040BMG0540,,-43.662240,-21.262710,duplicata,duplicata_mesmo_ponto,,200,casamento,,contexto_nao_entra_em_modelo

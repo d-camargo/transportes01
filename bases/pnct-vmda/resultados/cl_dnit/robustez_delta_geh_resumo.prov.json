@@ -1,0 +1,36 @@
+{
+  "script": "bin/robustez_delta_geh.py",
+  "gerado_em": "2026-11-07T23:53:49.407950+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18"
+    },
+    "moran_delta_geh_loocv_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv",
+      "sha256": "c5361bb262ac2fd5a6e90592c4b3fd481e10b4df48f59f67222a42b3e248e174"
+    }
+  },
+  "constantes": {
+    "ordem_ids": "sorted(id_posto)",
+    "n_perm": 999,
+    "semente": 20261021,
+    "metodo_wilcoxon": "wilcoxon_postos_sinal (exato condicional via programacao dinamica sobre 2*posto; controle normal assintotico sem correcao de continuidade)",
+    "nota_semente": "A semente so atua no Moran; LOO, remocao de extremos e Wilcoxon sao deterministicos."
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "5d1d1423ecde34b282d929c9d0f5bc35766285050431ed82d20788c53cc1c9ad",
+  "sha256": "5d1d1423ecde34b282d929c9d0f5bc35766285050431ed82d20788c53cc1c9ad",
+  "linhas": 8
+}

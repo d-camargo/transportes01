@@ -1,0 +1,113 @@
+{
+  "fonte_url": "https://servicos.dnit.gov.br/dadospnct-api/api/v1/downloads/file?path=Volume%20M%C3%A9dio%20Di%C3%A1rio%20Anual%20%28VMDa%29/2024/VMDa%202024.xlsx",
+  "fonte_data_acesso": "2026-09-07",
+  "arquivo_origem": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+    "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db"
+  },
+  "recorte": "PNCT VMDa 2024, modelo rede_exp, bloco_oficial=todos; comparadores euclid_c2, euclid_exp; esquemas loocv, bloco_corredor, cobertura_ciclo; recortes principal_ge240, estrito_ge300, todos_ge7; 4 combinações com delta_geh e IC 95% preenchidos",
+  "dados_plotados": [
+    {
+      "serie": "euclid_c2",
+      "x": "principal_ge240",
+      "y": -2.5748,
+      "esquema": "loocv",
+      "campo": "delta_geh"
+    },
+    {
+      "serie": "euclid_c2",
+      "x": "principal_ge240",
+      "y": -3.9332,
+      "esquema": "loocv",
+      "campo": "ic_inf"
+    },
+    {
+      "serie": "euclid_c2",
+      "x": "principal_ge240",
+      "y": -1.1898,
+      "esquema": "loocv",
+      "campo": "ic_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "x": "principal_ge240",
+      "y": -2.5789,
+      "esquema": "loocv",
+      "campo": "delta_geh"
+    },
+    {
+      "serie": "euclid_exp",
+      "x": "principal_ge240",
+      "y": -3.9368,
+      "esquema": "loocv",
+      "campo": "ic_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "x": "principal_ge240",
+      "y": -1.1943,
+      "esquema": "loocv",
+      "campo": "ic_sup"
+    },
+    {
+      "serie": "euclid_c2",
+      "x": "principal_ge240",
+      "y": -2.9598,
+      "esquema": "bloco_corredor",
+      "campo": "delta_geh"
+    },
+    {
+      "serie": "euclid_c2",
+      "x": "principal_ge240",
+      "y": -4.4526,
+      "esquema": "bloco_corredor",
+      "campo": "ic_inf"
+    },
+    {
+      "serie": "euclid_c2",
+      "x": "principal_ge240",
+      "y": -1.5595,
+      "esquema": "bloco_corredor",
+      "campo": "ic_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "x": "principal_ge240",
+      "y": -2.7537,
+      "esquema": "bloco_corredor",
+      "campo": "delta_geh"
+    },
+    {
+      "serie": "euclid_exp",
+      "x": "principal_ge240",
+      "y": -4.136,
+      "esquema": "bloco_corredor",
+      "campo": "ic_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "x": "principal_ge240",
+      "y": -1.4724,
+      "esquema": "bloco_corredor",
+      "campo": "ic_sup"
+    }
+  ],
+  "grafico": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/erro_pareado_2024.png",
+    "sha256": "964765ffb4d8a95e5e5b13f8188a6e6283454e5162f870b02a8e56719e0b36cb"
+  },
+  "grafico_pdf": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/erro_pareado_2024.pdf",
+    "sha256": "c7a58b7c9bae5b324591129936ed518b0e802c12b4ad822adf0cabb0752b7ea1"
+  },
+  "alt_sugerido": "Gráfico de pontos horizontal com a diferença de GEH (rede menos euclidiano) e seu intervalo de confiança de 95%, por esquema de validação (LOOCV, bloco corredor, cobertura) e recorte, para dois comparadores euclidianos; 4 de 4 intervalos não incluem o zero.",
+  "entradas": {
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "gerado_em": "2026-11-07T23:52:45.029719+00:00",
+  "script": "bin/fig_erro_pareado_2024.py"
+}

@@ -1,0 +1,115 @@
+{
+  "script": "bin/pnct_pracas_contexto.py",
+  "gerado_em": "2026-11-07T00:17:23.526353+00:00",
+  "nota": "Praças de pedágio ANTT e ARTESP são apenas contexto: não entram em nenhum modelo nem métrica.",
+  "entradas": {
+    "casamento_praca_2024_antt": {
+      "caminho": "/home/diego/projects/dados/bases/antt-volume-pedagio/resultados/casamento_praca_2024.csv"
+    },
+    "casamento_praca_2024_artesp": null
+  },
+  "constantes": {
+    "limite_malha_m": 200.0,
+    "tolerancia_por_coord_origem_antt_m": {
+      "csv_bruto": 1000.0
+    },
+    "tol_dup_m": 1.0,
+    "crs_metrico": "EPSG:5880"
+  },
+  "contagens": {
+    "lidas": 174,
+    "entram": 119,
+    "fora": 48,
+    "duplicatas": 7,
+    "entram_por_origem": {
+      "ANTT": 119,
+      "ARTESP": 0
+    },
+    "entram_com_tolerancia_ampliada": 5,
+    "por_br": [
+      {
+        "br": "040",
+        "n_entram": 11,
+        "n_entram_antt": 11,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      },
+      {
+        "br": "060",
+        "n_entram": 2,
+        "n_entram_antt": 2,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      },
+      {
+        "br": "101",
+        "n_entram": 25,
+        "n_entram_antt": 25,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      },
+      {
+        "br": "116",
+        "n_entram": 34,
+        "n_entram_antt": 34,
+        "n_entram_artesp": 0,
+        "n_fora": 2
+      },
+      {
+        "br": "153",
+        "n_entram": 15,
+        "n_entram_antt": 15,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      },
+      {
+        "br": "163",
+        "n_entram": 15,
+        "n_entram_antt": 15,
+        "n_entram_artesp": 0,
+        "n_fora": 1
+      },
+      {
+        "br": "262",
+        "n_entram": 5,
+        "n_entram_antt": 5,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      },
+      {
+        "br": "364",
+        "n_entram": 1,
+        "n_entram_antt": 1,
+        "n_entram_artesp": 0,
+        "n_fora": 7
+      },
+      {
+        "br": "376",
+        "n_entram": 1,
+        "n_entram_antt": 1,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      },
+      {
+        "br": "381",
+        "n_entram": 10,
+        "n_entram_antt": 10,
+        "n_entram_artesp": 0,
+        "n_fora": 0
+      }
+    ]
+  },
+  "cadastro_bruto": {
+    "csv": "/home/diego/projects/dados/raw/antt-volume-pedagio/dados-dos-praas-de-pedgio.csv",
+    "kmz": "/home/diego/projects/dados/raw/antt-volume-pedagio/praca-de-pedagio.kmz",
+    "sha256": {
+      "dados-dos-praas-de-pedgio.csv": "e551d99f3e64fa53f1fa8542915bae1990a50602c0c4eaadee99d6878caa0489",
+      "praca-de-pedagio.kmz": "43497bf86f109baab3797a73a58cf557c6f9c0722f3ddf22ffa119beaf8e419b"
+    },
+    "sem_coordenada_no_casamento": 23,
+    "recuperadas": 19
+  },
+  "csv_sha256": "a6465ae35413ca3ee23ce31e2b5e0f3969c0b6e656454f44384c8e958ae4a82f",
+  "sha256": "a6465ae35413ca3ee23ce31e2b5e0f3969c0b6e656454f44384c8e958ae4a82f",
+  "linhas": 174
+}

@@ -1,0 +1,42 @@
+{
+  "script": "bin/fig_semivariogramas_2024.py",
+  "gerado_em": "2026-11-07T23:52:46.702049+00:00",
+  "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "recorte": "principal_ge240",
+    "n_classes": 10,
+    "min_pares": 30,
+    "tol_pepita": 0.0001,
+    "tol_patamar": 0.0001,
+    "tol_alcance_m": 1.0,
+    "largura_cm": 16.0,
+    "altura_cm": 8.6,
+    "n_postos_esperado": 100
+  },
+  "versoes": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.6.3"
+  },
+  "csv_sha256": "8f526a6d11a70e88c27d251468df15c05466be0c7535d0ee3e8e8063da20696a",
+  "sha256": "8f526a6d11a70e88c27d251468df15c05466be0c7535d0ee3e8e8063da20696a",
+  "linhas": 20
+}

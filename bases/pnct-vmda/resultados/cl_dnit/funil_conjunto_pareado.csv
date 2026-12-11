@@ -1,0 +1,9 @@
+bloco,ordem,etapa,criterio_2024,criterio_2025,n_2024,n_2025,fonte
+justo_principal_ge240,1,medição na janela,postos contínuos com linha na janela (fontes_continua_janelas),postos contínuos com linha na janela (fontes_continua_janelas),699,699,kriging_benchmark_justo_funil.csv:ordem=1
+justo_principal_ge240,2,casados na rede VGeo,casamento a link da camada do ano (pnct_postos_casamento),casamento a link da camada do ano (pnct_postos_casamento),687,687,kriging_benchmark_justo_funil.csv:ordem=2
+justo_principal_ge240,3,nas 10 BRs da Decisão B,"link pertence ao corredor de alguma das 10 BRs (Regra A: codigo_br próprio em jurisdição federal/estadual, ou trecho coincidente no SNV)","link pertence ao corredor de alguma das 10 BRs (Regra A: codigo_br próprio em jurisdição federal/estadual, ou trecho coincidente no SNV)",317,317,kriging_benchmark_justo_funil.csv:ordem=3
+justo_principal_ge240,4,≥ 240 dias,dias válidos na janela ≥ 240,dias válidos na janela ≥ 240,100,94,kriging_benchmark_justo_funil.csv:ordem=4
+justo_principal_ge240,5,1 posto por link,"mais dias; empate, menor id_posto","mais dias; empate, menor id_posto",100,94,kriging_benchmark_justo_funil.csv:ordem=5
+justo_principal_ge240,6,projetado na rede,snap ≤ 50 m e componente principal (c01),snap ≤ 50 m e componente principal (c01),100,94,kriging_benchmark_justo_funil.csv:ordem=6
+justo_principal_ge240,7,par rede × euclid_c2 no loocv,postos com delta_geh_rede_vs_euclid_c2 preenchido,postos com delta_geh_rede_vs_euclid_c2 preenchido,100,94,"kriging_benchmark_justo.csv:esquema=loocv,recorte=principal_ge240"
+justo_principal_ge240,8,par rede × euclid_c2 no bloco_corredor,postos com delta_geh_rede_vs_euclid_c2 preenchido,postos com delta_geh_rede_vs_euclid_c2 preenchido,100,94,"kriging_benchmark_justo.csv:esquema=bloco_corredor,recorte=principal_ge240"

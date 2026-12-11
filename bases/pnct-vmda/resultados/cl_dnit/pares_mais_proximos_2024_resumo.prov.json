@@ -1,0 +1,28 @@
+{
+  "script": "bin/pares_mais_proximos.py",
+  "gerado_em": "2026-11-07T23:52:44.153949+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "recorte": "principal_ge240",
+    "esquema": "loocv",
+    "componente": "c01",
+    "n_postos_esperado": 100,
+    "frac_proximos": 0.2
+  },
+  "csv_sha256": "a709825429de73dd73b0c156adde056e1d871d18a1cf8e7f33c2d6d9c12e78cf",
+  "sha256": "a709825429de73dd73b0c156adde056e1d871d18a1cf8e7f33c2d6d9c12e78cf",
+  "linhas": 3
+}

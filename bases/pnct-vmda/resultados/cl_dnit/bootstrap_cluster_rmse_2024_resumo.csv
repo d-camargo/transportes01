@@ -1,0 +1,2 @@
+ano_base,esquema,recorte,tipo,modelo_a,modelo_b,n_postos,n_unidades,rmse_rede_exp,rmse_euclid_c2,delta_rmse,ic95_inf,ic95_sup,unidade_reamostragem,r_boot,semente,metodo_ic,estimando,n_corredores_delta_positivo
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,100,9,11530.96,11810.79,-279.82,-477.44,-129.07,corredor,2000,20261021,percentil,rmse_agregado_sobre_postos,1

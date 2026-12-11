@@ -1,0 +1,13 @@
+recorte_pedido,esquema,modelo,motivo,n_dobras_total,n_dobras_descartadas,n_postos_total,n_postos_sem_predicao,checagem_pd
+2024_consolidado,loocv,rede_exp,nenhum,100,0,100,0,sim
+2024_consolidado,loocv,euclid_exp,nenhum,100,0,100,0,sim
+2024_consolidado,loocv,euclid_c2,sem_checagem,100,,100,,nao
+2024_consolidado,bloco_corredor,rede_exp,nenhum,9,0,100,0,sim
+2024_consolidado,bloco_corredor,euclid_exp,nenhum,9,0,100,0,sim
+2024_consolidado,bloco_corredor,euclid_c2,sem_checagem,9,,100,,nao
+2025_preliminar,loocv,rede_exp,nenhum,33,0,33,0,sim
+2025_preliminar,loocv,euclid_exp,nenhum,33,0,33,0,sim
+2025_preliminar,loocv,euclid_c2,sem_checagem,33,,33,,nao
+2025_preliminar,bloco_corredor,rede_exp,nenhum,9,0,33,0,sim
+2025_preliminar,bloco_corredor,euclid_exp,nenhum,9,0,33,0,sim
+2025_preliminar,bloco_corredor,euclid_c2,sem_checagem,9,,33,,nao

@@ -1,0 +1,19 @@
+ano,esquema,id_posto,id_pnct,br,uf,bloco_oficial,classifica_link,motivo_fora,vmda_medido,vmda_oficial,vmda_rede_exp,vmda_euclid_exp,geh_oficial,geh_rede_exp,geh_euclid_exp
+2024,loocv,26662438-293e-46d2-a0bb-1db215f851c6,31629,116,RJ,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,17768.58,21338.00,18180.0199,18281.4277,25.5263,3.0689,3.8199
+2024,loocv,8030b58e-79c1-4b78-bc9c-ba5699a190ad,21747,262,MS,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,1342.44,3528.00,4269.6252,4256.4245,44.2888,55.2591,55.0747
+2024,loocv,ba3feee3-61e4-44dd-932d-07ebec19361b,19442,381,MG,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,23361.85,23467.00,18237.2340,17752.6700,0.6872,35.5332,39.1216
+2024,loocv,bcb3b03d-8f54-43d7-ae79-69ef103f9269,17492,116,MG,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,5076.14,7988.00,6293.8996,6662.1738,36.0284,16.1509,20.7026
+2024,loocv,c4a3f126-44ef-42a8-a14e-1a1d8acca788,2467,262,MG,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,36794.18,14421.00,17684.6997,16635.1494,139.8117,115.7843,123.3374
+2024,loocv,f2070872-aba9-4715-90a2-65fcdf27073d,36933,153,TO,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,9947.80,6045.00,3917.7957,3790.6631,43.6445,72.4208,74.2890
+2024,bloco_corredor,26662438-293e-46d2-a0bb-1db215f851c6,31629,116,RJ,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,17768.58,21338.00,16327.3469,16787.5593,25.5263,11.0382,7.4633
+2024,bloco_corredor,8030b58e-79c1-4b78-bc9c-ba5699a190ad,21747,262,MS,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,1342.44,3528.00,4176.0693,4219.3280,44.2888,53.9445,54.5546
+2024,bloco_corredor,ba3feee3-61e4-44dd-932d-07ebec19361b,19442,381,MG,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,23361.85,23467.00,13118.9842,14523.9438,0.6872,75.8410,64.2135
+2024,bloco_corredor,bcb3b03d-8f54-43d7-ae79-69ef103f9269,17492,116,MG,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,5076.14,7988.00,5511.8096,6204.7836,36.0284,5.9878,15.0279
+2024,bloco_corredor,c4a3f126-44ef-42a8-a14e-1a1d8acca788,2467,262,MG,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,36794.18,14421.00,18514.5724,16745.0273,139.8117,109.9221,122.5392
+2024,bloco_corredor,f2070872-aba9-4715-90a2-65fcdf27073d,36933,153,TO,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,9947.80,6045.00,3428.1493,3398.1664,43.6445,79.7218,80.1783
+2025_nt,loocv,8fce453c-4ec6-4f3c-8e9c-254e9a8635c0,21470,163,MS,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,3151.53,5922.00,6461.1412,6264.6873,41.1320,47.7386,45.3709
+2025_nt,loocv,b627ab23-f3b3-4d81-942f-ab0d92be6603,31609,116,RJ,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,27114.77,34203.00,16280.5866,17021.7759,40.4818,73.5512,67.9416
+2025_nt,loocv,f2070872-aba9-4715-90a2-65fcdf27073d,36933,153,TO,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,9741.44,9584.00,4348.7611,4168.9737,1.6016,64.2482,66.8178
+2025_nt,bloco_corredor,8fce453c-4ec6-4f3c-8e9c-254e9a8635c0,21470,163,MS,fora_amostra,-,link_sem_classificacao_fora_da_amostra_de_ajuste,3151.53,5922.00,4617.9821,4532.4573,41.1320,23.5281,22.2788
+2025_nt,bloco_corredor,b627ab23-f3b3-4d81-942f-ab0d92be6603,31609,116,RJ,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,27114.77,34203.00,12458.7292,13780.2870,40.4818,104.1908,93.2515
+2025_nt,bloco_corredor,f2070872-aba9-4715-90a2-65fcdf27073d,36933,153,TO,excluir,Não Simulável,link_classificado_nao_simulavel_no_modelo_dnit,9741.44,9584.00,3427.3468,3362.8071,1.6016,77.8132,78.8019

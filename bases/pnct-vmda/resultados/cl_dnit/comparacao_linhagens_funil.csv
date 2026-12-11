@@ -1,0 +1,15 @@
+ano_base,tipo,ordem,etapa,regra,aplicado_sobre,n_postos_legado,n_postos_novo,delta_postos,n_links_legado,n_links_novo,delta_links,n_br_legado,n_br_novo,delta_br
+2024,continua,1,medição na janela,postos contínuos com linha na janela (fontes_continua_janelas),,699,699,0,699,699,0,0,0,0
+2024,continua,2,casados na rede VGeo,casamento a link da camada do ano (pnct_postos_casamento),,687,687,0,443,443,0,90,90,0
+2024,continua,3,nas 10 BRs da Decisão B,"link pertence ao corredor de alguma das 10 BRs (Regra A: codigo_br próprio em jurisdição federal/estadual, ou trecho coincidente no SNV)",,317,317,0,210,210,0,10,10,0
+2024,continua,4,≥ 240 dias,dias válidos na janela ≥ 240,,100,100,0,100,100,0,9,9,0
+2024,continua,5,1 posto por link,"mais dias; empate, menor id_posto",,100,100,0,100,100,0,9,9,0
+2024,continua,6,projetado na rede,snap ≤ 50 m e componente principal (c01),,100,100,0,100,100,0,9,9,0
+2024,continua,11,ramo_principal_ge240,"alvos do recorte principal (≥ 240 dias, 1 posto/link, 10 BRs da Decisão B, rede VGeo)",projetado na rede,100,100,0,100,100,0,9,9,0
+2025_nt,continua,1,medição na janela,postos contínuos com linha na janela (fontes_continua_janelas),,699,699,0,699,699,0,0,0,0
+2025_nt,continua,2,casados na rede VGeo,casamento a link da camada do ano (pnct_postos_casamento),,687,687,0,443,443,0,90,90,0
+2025_nt,continua,3,nas 10 BRs da Decisão B,"link pertence ao corredor de alguma das 10 BRs (Regra A: codigo_br próprio em jurisdição federal/estadual, ou trecho coincidente no SNV)",,317,317,0,210,210,0,10,10,0
+2025_nt,continua,4,≥ 240 dias,dias válidos na janela ≥ 240,,94,94,0,94,94,0,10,10,0
+2025_nt,continua,5,1 posto por link,"mais dias; empate, menor id_posto",,94,94,0,94,94,0,10,10,0
+2025_nt,continua,6,projetado na rede,snap ≤ 50 m e componente principal (c01),,94,94,0,94,94,0,10,10,0
+2025_nt,continua,11,ramo_principal_ge240,"alvos do recorte principal (≥ 240 dias, 1 posto/link, 10 BRs da Decisão B, rede VGeo)",projetado na rede,94,94,0,94,94,0,10,10,0

@@ -1,0 +1,693 @@
+{
+  "script": "bin/sensibilidade_limiar_criterio_b.py",
+  "gerado_em": "2026-12-02T23:02:05.808396+00:00",
+  "commit": "cea1decd316c57f04de17bc6f825d812a7c33cb6",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db"
+    },
+    "vies_criterio_b_resumo_euclid_exp": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv",
+      "sha256": "8f7184db69ee11e515d25d434951a9253da019584ff5a4e8f6c5dcc459e8cc9f"
+    },
+    "vies_criterio_b_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv",
+      "sha256": "5d4231fc4d580a62eae56da9f9cce765619ec73f2e4b23c0a7b5b508e7c68a9d"
+    },
+    "baseline_media_global": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv",
+      "sha256": "13cc1f8e9303434c67c39eec81c6721145f5335c40e6722db89a2969ca42807c"
+    },
+    "avaliacao_2025_principal_baseline": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv",
+      "sha256": "62d6b904a296b3206f97f92e13b5c10b381d97125b7b34b26622c16ec4619fac"
+    },
+    "me_tabela2_euclid_exp": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv",
+      "sha256": "ece66979d933dd6ae88d3b4a78ebb1786a0b91fc03e85dc32001d6218b430ef5"
+    }
+  },
+  "constantes": {
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "limiares_pct": [
+      1,
+      2,
+      2.5,
+      3,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "limiar_referencia_pct": 5,
+    "n_esperados": {
+      "2024": 100,
+      "2025_nt": 94
+    },
+    "adotado": "a_posteriori"
+  },
+  "media_vmda_medido": {
+    "2024": {
+      "exata": "12789.2252",
+      "exata_4casas": "12789.2252",
+      "numerador": 31973063,
+      "denominador": 2500,
+      "publicadas": {
+        "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv": [
+          "12789.23"
+        ],
+        "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv": [
+          "12789.23"
+        ]
+      }
+    },
+    "2025_nt": {
+      "exata": "13627.115",
+      "exata_4casas": "13627.1150",
+      "numerador": 2725423,
+      "denominador": 200,
+      "publicadas": {
+        "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv": [
+          "13627.11"
+        ],
+        "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv": [
+          "13627.12"
+        ]
+      }
+    }
+  },
+  "gates": {
+    "R1": {
+      "aprovado": true,
+      "n_itens": 10,
+      "itens": [
+        {
+          "chave": "2024/loocv/oficial/nao_se_aplica",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:7",
+          "esperado": "-195.74",
+          "obtido": "-195.74",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:2",
+          "esperado": "-1679.06",
+          "obtido": "-1679.06",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:6",
+          "esperado": "-1824.93",
+          "obtido": "-1824.93",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:24",
+          "esperado": "-3035.06",
+          "obtido": "-3035.06",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:28",
+          "esperado": "-2969.65",
+          "obtido": "-2969.65",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/oficial/nao_se_aplica",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:51",
+          "esperado": "17.25",
+          "obtido": "17.25",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:46",
+          "esperado": "-1646.00",
+          "obtido": "-1646.00",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:50",
+          "esperado": "-1858.75",
+          "obtido": "-1858.75",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:68",
+          "esperado": "-3172.50",
+          "obtido": "-3172.50",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:72",
+          "esperado": "-3132.30",
+          "obtido": "-3132.30",
+          "aprovado": true
+        }
+      ]
+    },
+    "R2": {
+      "aprovado": true,
+      "n_itens": 32,
+      "itens": [
+        {
+          "chave": "2024/loocv/rede_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:10",
+          "me_esperado": "-1679.06",
+          "me_obtido": "-1679.06",
+          "me_relativo_esperado": "-0.1313",
+          "me_relativo_obtido": "-0.1313",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/rede_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:11",
+          "me_esperado": "-1679.06",
+          "me_obtido": "-1679.06",
+          "me_relativo_esperado": "-0.1313",
+          "me_relativo_obtido": "-0.1313",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/rede_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:14",
+          "me_esperado": "-4460.32",
+          "me_obtido": "-4460.32",
+          "me_relativo_esperado": "-0.3488",
+          "me_relativo_obtido": "-0.3488",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/rede_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:15",
+          "me_esperado": "-4460.32",
+          "me_obtido": "-4460.32",
+          "me_relativo_esperado": "-0.3488",
+          "me_relativo_obtido": "-0.3488",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/euclid_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:12",
+          "me_esperado": "-1824.93",
+          "me_obtido": "-1824.93",
+          "me_relativo_esperado": "-0.1427",
+          "me_relativo_obtido": "-0.1427",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/euclid_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:13",
+          "me_esperado": "-1824.93",
+          "me_obtido": "-1824.93",
+          "me_relativo_esperado": "-0.1427",
+          "me_relativo_obtido": "-0.1427",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/euclid_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:16",
+          "me_esperado": "-4610.67",
+          "me_obtido": "-4610.67",
+          "me_relativo_esperado": "-0.3605",
+          "me_relativo_obtido": "-0.3605",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/euclid_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:17",
+          "me_esperado": "-4610.67",
+          "me_obtido": "-4610.67",
+          "me_relativo_esperado": "-0.3605",
+          "me_relativo_obtido": "-0.3605",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/rede_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:2",
+          "me_esperado": "-3035.06",
+          "me_obtido": "-3035.06",
+          "me_relativo_esperado": "-0.2373",
+          "me_relativo_obtido": "-0.2373",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/rede_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:3",
+          "me_esperado": "-3035.06",
+          "me_obtido": "-3035.06",
+          "me_relativo_esperado": "-0.2373",
+          "me_relativo_obtido": "-0.2373",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/rede_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:6",
+          "me_esperado": "-5513.58",
+          "me_obtido": "-5513.58",
+          "me_relativo_esperado": "-0.4311",
+          "me_relativo_obtido": "-0.4311",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/rede_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:7",
+          "me_esperado": "-5513.58",
+          "me_obtido": "-5513.58",
+          "me_relativo_esperado": "-0.4311",
+          "me_relativo_obtido": "-0.4311",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/euclid_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:4",
+          "me_esperado": "-2969.65",
+          "me_obtido": "-2969.65",
+          "me_relativo_esperado": "-0.2322",
+          "me_relativo_obtido": "-0.2322",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/euclid_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:5",
+          "me_esperado": "-2969.65",
+          "me_obtido": "-2969.65",
+          "me_relativo_esperado": "-0.2322",
+          "me_relativo_obtido": "-0.2322",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/euclid_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:8",
+          "me_esperado": "-5483.96",
+          "me_obtido": "-5483.96",
+          "me_relativo_esperado": "-0.4288",
+          "me_relativo_obtido": "-0.4288",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/euclid_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:9",
+          "me_esperado": "-5483.96",
+          "me_obtido": "-5483.96",
+          "me_relativo_esperado": "-0.4288",
+          "me_relativo_obtido": "-0.4288",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:26",
+          "me_esperado": "-1646.00",
+          "me_obtido": "-1646.00",
+          "me_relativo_esperado": "-0.1208",
+          "me_relativo_obtido": "-0.1208",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:27",
+          "me_esperado": "-1646.00",
+          "me_obtido": "-1646.00",
+          "me_relativo_esperado": "-0.1208",
+          "me_relativo_obtido": "-0.1208",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:30",
+          "me_esperado": "-4596.90",
+          "me_obtido": "-4596.90",
+          "me_relativo_esperado": "-0.3373",
+          "me_relativo_obtido": "-0.3373",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:31",
+          "me_esperado": "-4596.90",
+          "me_obtido": "-4596.90",
+          "me_relativo_esperado": "-0.3373",
+          "me_relativo_obtido": "-0.3373",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/euclid_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:28",
+          "me_esperado": "-1858.75",
+          "me_obtido": "-1858.75",
+          "me_relativo_esperado": "-0.1364",
+          "me_relativo_obtido": "-0.1364",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/euclid_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:29",
+          "me_esperado": "-1858.75",
+          "me_obtido": "-1858.75",
+          "me_relativo_esperado": "-0.1364",
+          "me_relativo_obtido": "-0.1364",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/euclid_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:32",
+          "me_esperado": "-4822.04",
+          "me_obtido": "-4822.04",
+          "me_relativo_esperado": "-0.3539",
+          "me_relativo_obtido": "-0.3539",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/euclid_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:33",
+          "me_esperado": "-4822.04",
+          "me_obtido": "-4822.04",
+          "me_relativo_esperado": "-0.3539",
+          "me_relativo_obtido": "-0.3539",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:18",
+          "me_esperado": "-3172.50",
+          "me_obtido": "-3172.50",
+          "me_relativo_esperado": "-0.2328",
+          "me_relativo_obtido": "-0.2328",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:19",
+          "me_esperado": "-3172.50",
+          "me_obtido": "-3172.50",
+          "me_relativo_esperado": "-0.2328",
+          "me_relativo_obtido": "-0.2328",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:22",
+          "me_esperado": "-5790.53",
+          "me_obtido": "-5790.53",
+          "me_relativo_esperado": "-0.4249",
+          "me_relativo_obtido": "-0.4249",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:23",
+          "me_esperado": "-5790.53",
+          "me_obtido": "-5790.53",
+          "me_relativo_esperado": "-0.4249",
+          "me_relativo_obtido": "-0.4249",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/euclid_exp/media_lognormal/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:20",
+          "me_esperado": "-3132.30",
+          "me_obtido": "-3132.30",
+          "me_relativo_esperado": "-0.2299",
+          "me_relativo_obtido": "-0.2299",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/euclid_exp/media_lognormal/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:21",
+          "me_esperado": "-3132.30",
+          "me_obtido": "-3132.30",
+          "me_relativo_esperado": "-0.2299",
+          "me_relativo_obtido": "-0.2299",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/euclid_exp/mediana/corredor",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:24",
+          "me_esperado": "-5794.76",
+          "me_obtido": "-5794.76",
+          "me_relativo_esperado": "-0.4252",
+          "me_relativo_obtido": "-0.4252",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/euclid_exp/mediana/posto",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv:25",
+          "me_esperado": "-5794.76",
+          "me_obtido": "-5794.76",
+          "me_relativo_esperado": "-0.4252",
+          "me_relativo_obtido": "-0.4252",
+          "aprovado": true
+        }
+      ]
+    },
+    "R3": {
+      "aprovado": true,
+      "n_itens": 9,
+      "itens": [
+        {
+          "chave": "2024/loocv/oficial/nao_se_aplica",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:2",
+          "esperado": "-195.74",
+          "obtido": "-195.74",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:3",
+          "esperado": "-1824.93",
+          "obtido": "-1824.93",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:4",
+          "esperado": "-1858.75",
+          "obtido": "-1858.75",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:5",
+          "esperado": "-1646.00",
+          "obtido": "-1646.00",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:6",
+          "esperado": "-3172.50",
+          "obtido": "-3172.50",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/euclid_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:7",
+          "esperado": "-3132.30",
+          "obtido": "-3132.30",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:8",
+          "esperado": "-199.17",
+          "obtido": "-199.17",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:9",
+          "esperado": "-245.72",
+          "obtido": "-245.72",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/euclid_exp/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/me_tabela2_euclid_exp.csv:10",
+          "esperado": "-5483.96",
+          "obtido": "-5483.96",
+          "aprovado": true
+        }
+      ]
+    },
+    "R4": {
+      "aprovado": true,
+      "n_itens": 8,
+      "itens": [
+        {
+          "chave": "2024/loocv/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv:9",
+          "esperado": "-258.14",
+          "obtido": "-258.14",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv:10",
+          "esperado": "-258.14",
+          "obtido": "-258.14",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/media_global/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv:42",
+          "esperado": "-4387.57",
+          "obtido": "-4387.57",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/loocv/media_global/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv:13",
+          "esperado": "-4387.57",
+          "obtido": "-4387.57",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv:75",
+          "esperado": "-361.75",
+          "obtido": "-361.75",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv:4",
+          "esperado": "-361.75",
+          "obtido": "-361.75",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/media_global/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv:108",
+          "esperado": "-4431.21",
+          "obtido": "-4431.21",
+          "aprovado": true
+        },
+        {
+          "chave": "2024/bloco_corredor/media_global/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv:7",
+          "esperado": "-4431.21",
+          "obtido": "-4431.21",
+          "aprovado": true
+        }
+      ]
+    },
+    "R5": {
+      "aprovado": true,
+      "n_itens": 8,
+      "itens": [
+        {
+          "chave": "2025_nt/loocv/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:2",
+          "esperado": "-199.17",
+          "obtido": "-199.17",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/media_global/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:5",
+          "esperado": "-4941.08",
+          "obtido": "-4941.08",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:3",
+          "esperado": "-1646.00",
+          "obtido": "-1646.00",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/loocv/rede_exp/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:6",
+          "esperado": "-4596.90",
+          "obtido": "-4596.90",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/media_global/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:8",
+          "esperado": "-245.72",
+          "obtido": "-245.72",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/media_global/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:11",
+          "esperado": "-4933.32",
+          "obtido": "-4933.32",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/media_lognormal",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:9",
+          "esperado": "-3172.50",
+          "obtido": "-3172.50",
+          "aprovado": true
+        },
+        {
+          "chave": "2025_nt/bloco_corredor/rede_exp/mediana",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv:12",
+          "esperado": "-5790.53",
+          "obtido": "-5790.53",
+          "aprovado": true
+        }
+      ]
+    },
+    "R6": {
+      "aprovado": true,
+      "n_itens": 4,
+      "itens": [
+        {
+          "ano_base": "2024",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv",
+          "esperado_exata": "12789.2252",
+          "obtido_publicada": "12789.23",
+          "diferenca_exata": "0.0048",
+          "aprovado": true
+        },
+        {
+          "ano_base": "2024",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv",
+          "esperado_exata": "12789.2252",
+          "obtido_publicada": "12789.23",
+          "diferenca_exata": "0.0048",
+          "aprovado": true
+        },
+        {
+          "ano_base": "2025_nt",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_baseline.csv",
+          "esperado_exata": "13627.1150",
+          "obtido_publicada": "13627.11",
+          "diferenca_exata": "0.005",
+          "aprovado": true
+        },
+        {
+          "ano_base": "2025_nt",
+          "fonte": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo_euclid_exp.csv",
+          "esperado_exata": "13627.1150",
+          "obtido_publicada": "13627.12",
+          "diferenca_exata": "0.005",
+          "aprovado": true
+        }
+      ]
+    }
+  },
+  "csv_sha256": "d4bb9f6a859ffb4476aa173d14b380cbf579171914d6592b57cccaf7bf92ceed",
+  "sha256": "d4bb9f6a859ffb4476aa173d14b380cbf579171914d6592b57cccaf7bf92ceed",
+  "linhas": 26,
+  "ressalva": "limiar adotado a posteriori; a sensibilidade descreve a estabilidade da classificação, não valida o limiar"
+}

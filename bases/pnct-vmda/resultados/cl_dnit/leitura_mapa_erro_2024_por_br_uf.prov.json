@@ -1,0 +1,54 @@
+{
+  "script": "bin/leitura_mapa_erro_2024.py",
+  "gerado_em": "2026-11-17T14:05:54.570932+00:00",
+  "git_commit": "aeaea503530cb8b59d01ff915295a3d7b06a8775",
+  "entradas": {
+    "vmda_links_modelos_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vmda_links_modelos_2024.csv",
+      "sha256": "9a25edcf670f6ed1d5612d13609b3b7ed7603a9bc10d17bf3ef4788590e561b2"
+    },
+    "links_uf_regiao_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/links_uf_regiao_2024.csv",
+      "sha256": "21c8919faf2ecdb305f11072584d6f5a1e83fb41f0f075afb4f86abc6ae3a40e"
+    },
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db"
+    },
+    "erro_modelos_por_corredor_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/erro_modelos_por_corredor_2024.csv",
+      "sha256": "342c23accac00f70d8b5e85cb9adbfcc7396baf823239d3b2f9502735194caaa"
+    }
+  },
+  "saida": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/leitura_mapa_erro_2024_por_br_uf.csv",
+    "sha256": "7f4c1cf0c22af291dc6adc2d4005209ed36b3247ac4769b760f26bddc4cba94e"
+  },
+  "constantes": {
+    "modelos": [
+      "rede_exp",
+      "euclid_exp"
+    ],
+    "niveis": [
+      "br",
+      "uf",
+      "regiao",
+      "br_uf",
+      "total"
+    ],
+    "km_min_ranking": 100.0,
+    "n_min_postos": 5,
+    "n_linhas": 194,
+    "regras": [
+      "Decisao 5",
+      "Decisao 6",
+      "Decisao 7",
+      "Decisao 8",
+      "Decisao 9"
+    ]
+  }
+}

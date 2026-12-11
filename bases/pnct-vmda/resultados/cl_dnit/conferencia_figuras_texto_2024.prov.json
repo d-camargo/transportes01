@@ -1,0 +1,40 @@
+{
+  "script": "bin/confere_figuras_texto_2024.py",
+  "gerado_em": "2026-11-17T19:07:21.575981+00:00",
+  "commit_declarado": "a737043",
+  "entradas": {
+    "curva_calibracao_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024.csv",
+      "sha256": "244c1342500fa1ce6416d0922fb386593450524f26348784abbc25a63363f0b7"
+    },
+    "cobertura_teste_criterio_b": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/cobertura_teste_criterio_b.csv",
+      "sha256": "e36d2b3218996a6e074d2eb32717c6b2c7bc84a45b9a706007945a04b32d45c5"
+    },
+    "avaliacao_2025_principal_cobertura": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_cobertura.csv",
+      "sha256": "f53d01488ce1c37ab0e725fdd8481bdfd2099cc083d32dc935068c27e4817d8f"
+    },
+    "semivariograma_empirico_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/semivariograma_empirico_2024.csv",
+      "sha256": "8f526a6d11a70e88c27d251468df15c05466be0c7535d0ee3e8e8063da20696a"
+    },
+    "mapa_area_estudo_2024_postos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_postos.csv",
+      "sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a"
+    },
+    "calibracao_2024_prov": {
+      "caminho": "bases/pnct-vmda/graficos/cl_dnit/calibracao_2024.prov.json",
+      "sha256": "16e9acb39d8ce400d949f9941b0b4e136cd2c39d7b6e7aa628af7e8f2f70fb70"
+    },
+    "semivariogramas_2024_prov": {
+      "caminho": "bases/pnct-vmda/graficos/cl_dnit/semivariogramas_2024.prov.json",
+      "sha256": "abf59768fb4c537638deea4d506644cf3f4af3e27adfe95c1931399bacd3f17b"
+    }
+  },
+  "csv_sha256": "ca7573c476e96c4a9cf12e2fb31c40a75fd8bd1b448b0f09787e682a4a9cd99c",
+  "sha256": "ca7573c476e96c4a9cf12e2fb31c40a75fd8bd1b448b0f09787e682a4a9cd99c",
+  "linhas": 44,
+  "itens_conferem": 44,
+  "itens_total": 44
+}

@@ -1,0 +1,39 @@
+{
+  "script": "bin/pnct_cl_dnit_fontes.py",
+  "gerado_em": "2026-11-06T14:27:51.475813+00:00",
+  "commit": "9a12ff9a4c3e0a4463cf8caa9cd5c540feb60ad9",
+  "entradas": {
+    "manifest_contagens": {
+      "caminho": "raw/pnct-contagens/manifest.json",
+      "sha256": "f155e0b7553438233dc97e9568f5e556f39509b2fa8e1e9eabb66d57be15fdbd"
+    }
+  },
+  "constantes": {
+    "janelas": {
+      "2024": {
+        "inicio": "2024-01-01",
+        "fim": "2024-12-31"
+      },
+      "2025_nt": {
+        "inicio": "2024-07-01",
+        "fim": "2025-06-30"
+      }
+    },
+    "vmda_continua": "media ponderada por dias do VMDm mensal (_vmdm.csv), nunca do _vtd.csv (FONTE.md)",
+    "dias_validos": "soma de No Dias das linhas Total do _vmdm.csv dentro da janela",
+    "maior_seq_consecutiva": "maior corrida de dias consecutivos com linha Total no _vtd.csv dentro da janela; regra das NTs: minimo 7",
+    "cobertura_min_dias": 6,
+    "cobertura_na_janela": "pela data de inicio da coleta; coleta iniciada em jul-dez/2024 pertence as duas janelas",
+    "guarda_ficha_2024": "janela 2024 reproduz a ficha fisica (dias exatos, tolerancia 4.0) quando a ficha existe",
+    "ficha_2025": "nao trazida: cobre jan-out/2025, janela diversa da 2025_nt (FONTE.md)",
+    "postos_continua": 699,
+    "postos_cobertura": 224,
+    "ciclos_cobertura": 428
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "f979e7906bb953379b69667a535f0eb1ffb1a1a474382ee5e633ac439ae36ce0",
+  "sha256": "f979e7906bb953379b69667a535f0eb1ffb1a1a474382ee5e633ac439ae36ce0",
+  "linhas": 1398
+}

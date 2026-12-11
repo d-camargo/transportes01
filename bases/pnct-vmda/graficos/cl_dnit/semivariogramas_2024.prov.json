@@ -1,0 +1,291 @@
+{
+  "conferencia_texto": {
+    "commit_declarado": "a737043",
+    "csv": "bases/pnct-vmda/resultados/cl_dnit/conferencia_figuras_texto_2024.csv",
+    "csv_sha256": "ca7573c476e96c4a9cf12e2fb31c40a75fd8bd1b448b0f09787e682a4a9cd99c",
+    "itens": 12,
+    "itens_conferem": 12,
+    "regerado_byte_identico": true,
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "matplotlib": "3.6.3",
+    "conferido_em": "2026-11-17T19:07:22.781391+00:00"
+  },
+  "fonte_url": "https://servicos.dnit.gov.br/dadospnct-api/api/v1/downloads/file?path=Volume%20M%C3%A9dio%20Di%C3%A1rio%20Anual%20%28VMDa%29/2024/VMDa%202024.xlsx",
+  "fonte_data_acesso": "2026-09-07",
+  "arquivo_origem": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/semivariograma_empirico_2024.csv",
+    "sha256": "8f526a6d11a70e88c27d251468df15c05466be0c7535d0ee3e8e8063da20696a"
+  },
+  "recorte": "PNCT VMDa 2024, recorte principal_ge240 (>= 240 dias de medição), 100 postos, y = ln(VMDa medido); 10 classes de distância, MIN_PARES = 30; curvas: ajuste global calculado neste script (linhagem cl_dnit: o CSV de variogramas do benchmark não tem linhas globais)",
+  "dados_plotados": [
+    {
+      "serie": "euclidiana",
+      "x": "113.26",
+      "y": 0.385269,
+      "classe": 1
+    },
+    {
+      "serie": "euclidiana",
+      "x": "272.866",
+      "y": 0.69942,
+      "classe": 2
+    },
+    {
+      "serie": "euclidiana",
+      "x": "448.691",
+      "y": 0.565973,
+      "classe": 3
+    },
+    {
+      "serie": "euclidiana",
+      "x": "628.342",
+      "y": 0.740586,
+      "classe": 4
+    },
+    {
+      "serie": "euclidiana",
+      "x": "810.898",
+      "y": 0.895268,
+      "classe": 5
+    },
+    {
+      "serie": "euclidiana",
+      "x": "985.902",
+      "y": 0.853586,
+      "classe": 6
+    },
+    {
+      "serie": "euclidiana",
+      "x": "1164.575",
+      "y": 0.734582,
+      "classe": 7
+    },
+    {
+      "serie": "euclidiana",
+      "x": "1341.625",
+      "y": 0.573398,
+      "classe": 8
+    },
+    {
+      "serie": "euclidiana",
+      "x": "1517.457",
+      "y": 0.804556,
+      "classe": 9
+    },
+    {
+      "serie": "euclidiana",
+      "x": "1699.77",
+      "y": 0.961942,
+      "classe": 10
+    },
+    {
+      "serie": "rede",
+      "x": "137.761",
+      "y": 0.350355,
+      "classe": 1
+    },
+    {
+      "serie": "rede",
+      "x": "347.113",
+      "y": 0.693235,
+      "classe": 2
+    },
+    {
+      "serie": "rede",
+      "x": "570.562",
+      "y": 0.570695,
+      "classe": 3
+    },
+    {
+      "serie": "rede",
+      "x": "796.872",
+      "y": 0.777644,
+      "classe": 4
+    },
+    {
+      "serie": "rede",
+      "x": "1028.341",
+      "y": 0.831631,
+      "classe": 5
+    },
+    {
+      "serie": "rede",
+      "x": "1252.543",
+      "y": 0.863857,
+      "classe": 6
+    },
+    {
+      "serie": "rede",
+      "x": "1477.609",
+      "y": 0.705114,
+      "classe": 7
+    },
+    {
+      "serie": "rede",
+      "x": "1712.854",
+      "y": 0.636406,
+      "classe": 8
+    },
+    {
+      "serie": "rede",
+      "x": "1935.126",
+      "y": 0.861229,
+      "classe": 9
+    },
+    {
+      "serie": "rede",
+      "x": "2158.678",
+      "y": 0.917173,
+      "classe": 10
+    }
+  ],
+  "grafico": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/semivariogramas_2024.png",
+    "sha256": "64d0787333b0334f486a1f39818e502946e2f2be421dd1473bb107540e1e2337"
+  },
+  "grafico_pdf": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/semivariogramas_2024.pdf",
+    "sha256": "38c3b48ca7d69307642e9b4a3dc9d1b9b08057da8e503273daba5f1dc7a417de"
+  },
+  "alt_sugerido": "Dois painéis com o semivariograma empírico de ln(VMDa) de 100 postos do PNCT 2024, por distância euclidiana e por distância em rede, com o modelo exponencial ajustado sobreposto (20 de 20 classes com pelo menos 30 pares).",
+  "parametros_ajustados": {
+    "euclid_exp": {
+      "familia": "exponencial",
+      "pepita": 0.09848913222547259,
+      "patamar": 0.7499996677157867,
+      "alcance_m": 554519.3273873191
+    },
+    "rede_exp": {
+      "familia": "exponencial",
+      "pepita": 0.07610410186196898,
+      "patamar": 0.7698796441398668,
+      "alcance_m": 774144.4712994138
+    }
+  },
+  "guarda_consistencia": {
+    "euclid_exp": {
+      "csv": null,
+      "recalculado": {
+        "pepita": 0.09848913222547259,
+        "patamar": 0.7499996677157867,
+        "alcance_m": 554519.3273873191
+      },
+      "ok": true,
+      "nota": "linhagem cl_dnit: sem linhas globais em kriging_benchmark_justo_variogramas.csv; ajuste global calculado neste script e registrado no .prov.json"
+    },
+    "rede_exp": {
+      "csv": null,
+      "recalculado": {
+        "pepita": 0.07610410186196898,
+        "patamar": 0.7698796441398668,
+        "alcance_m": 774144.4712994138
+      },
+      "ok": true,
+      "nota": "linhagem cl_dnit: sem linhas globais em kriging_benchmark_justo_variogramas.csv; ajuste global calculado neste script e registrado no .prov.json"
+    }
+  },
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    }
+  },
+  "gerado_em": "2026-11-13T22:02:31.475023+00:00",
+  "script": "bin/fig_semivariogramas_2024.py",
+  "leitura": [
+    {
+      "tipo": "estrutura",
+      "frase": "No modelo euclid_exp, o semivariograma ajustado apresenta efeito pepita de 0,10, patamar de 0,75, alcance prático de 555 km e razão pepita/patamar de 0,13.",
+      "numeros": [
+        0.09848913222547259,
+        0.7499996677157867,
+        554.5193273873191,
+        0.13131890114756045
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/semivariogramas_2024_parametros.csv",
+        "sha256": "e1fb207e57fbf01dffef7ebae8c773749c305f9408e8870107eca7405ce98b92",
+        "celulas": [
+          {
+            "coluna": "pepita",
+            "filtro": {
+              "modelo": "euclid_exp"
+            }
+          },
+          {
+            "coluna": "patamar",
+            "filtro": {
+              "modelo": "euclid_exp"
+            }
+          },
+          {
+            "coluna": "alcance_km",
+            "filtro": {
+              "modelo": "euclid_exp"
+            }
+          },
+          {
+            "coluna": "razao_pepita_patamar",
+            "filtro": {
+              "modelo": "euclid_exp"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "No modelo rede_exp, o semivariograma ajustado apresenta efeito pepita de 0,08, patamar de 0,77, alcance prático de 774 km e razão pepita/patamar de 0,10.",
+      "numeros": [
+        0.07610410186196898,
+        0.7698796441398668,
+        774.1444712994138,
+        0.09885194710790779
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/semivariogramas_2024_parametros.csv",
+        "sha256": "e1fb207e57fbf01dffef7ebae8c773749c305f9408e8870107eca7405ce98b92",
+        "celulas": [
+          {
+            "coluna": "pepita",
+            "filtro": {
+              "modelo": "rede_exp"
+            }
+          },
+          {
+            "coluna": "patamar",
+            "filtro": {
+              "modelo": "rede_exp"
+            }
+          },
+          {
+            "coluna": "alcance_km",
+            "filtro": {
+              "modelo": "rede_exp"
+            }
+          },
+          {
+            "coluna": "razao_pepita_patamar",
+            "filtro": {
+              "modelo": "rede_exp"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "leitura_script": "bin/fig_semivariogramas_2024.py",
+  "leitura_gerada_em": "2026-11-17T14:51:52.705931+00:00"
+}

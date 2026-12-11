@@ -1,0 +1,80 @@
+{
+  "script": "bin/vies_criterio_b.py",
+  "gerado_em": "2026-11-07T23:53:50.458349+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025": {
+      "caminho": "bases/pnct-vmda/resultados/network_kriging_benchmark_2025.csv",
+      "sha256": "48f2517f8d7e6da524d695bbd3e134ab6b0196b44d6008637dbf301fb6d0ad80",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/network_kriging_benchmark_2025_metricas.csv",
+      "sha256": "fabe45aad111a85309ecf79159a0ab560fa8fbb91b33ad1475d00fe5f0a268d0",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "baseline_media_global": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv",
+      "sha256": "13cc1f8e9303434c67c39eec81c6721145f5335c40e6722db89a2969ca42807c",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "r_boot": 2000,
+    "semente": 20261021,
+    "origem_constantes": "importadas de bin.bootstrap_cluster_corredor",
+    "convencao_erro": "e_i = pred_i - medido_i (negativo = subestima)",
+    "formulas": {
+      "me": "mean(e)",
+      "media_vmda_medido": "mean(medido)",
+      "me_relativo": "me / media_vmda_medido (fracao)",
+      "mse": "mean(e^2)",
+      "u_m": "me^2 / mse",
+      "erro_mediano": "median(e)"
+    },
+    "limiar_poucos_corredores": 8,
+    "anos_base": [
+      "2024",
+      "2025"
+    ],
+    "esquemas": [
+      "bloco_corredor",
+      "loocv"
+    ],
+    "retransformacoes": [
+      "media_lognormal",
+      "mediana"
+    ],
+    "modelos": [
+      "rede_exp",
+      "euclid_c2",
+      "media_global"
+    ],
+    "n_esperados": {
+      "2024_bloco_corredor": 100,
+      "2024_loocv": 100,
+      "2025_loocv": 32,
+      "2025_bloco_corredor": 16
+    },
+    "n_corredores_esperados": {
+      "2024_bloco_corredor": 9,
+      "2024_loocv": 9,
+      "2025_loocv": 9,
+      "2025_bloco_corredor": 6
+    }
+  },
+  "versoes": {},
+  "csv_sha256": "5e2db3b9c6b56907a44ed63b7cebf9dcd9dac4c46fef4e4ad7a692800751ac59",
+  "sha256": "5e2db3b9c6b56907a44ed63b7cebf9dcd9dac4c46fef4e4ad7a692800751ac59",
+  "linhas": 198
+}

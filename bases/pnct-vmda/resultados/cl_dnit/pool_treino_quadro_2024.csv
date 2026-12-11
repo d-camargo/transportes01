@@ -1,0 +1,6 @@
+linhagem,ano_base,fonte,n_pool,n_dentro_quadro,n_fora_quadro,ids_fora_quadro,ufs_fora_quadro,brs_fora_quadro,quadro_lon_min,quadro_lat_min,quadro_lon_max,quadro_lat_max
+cl_dnit,2024,antt,113,113,0,,,,-69.067453,-33.699861,-33.764942,-1.188272
+cl_dnit,2024,artesp,111,111,0,,,,-69.067453,-33.699861,-33.764942,-1.188272
+cl_dnit,2024,pnct_cobertura,42,42,0,,,,-69.067453,-33.699861,-33.764942,-1.188272
+cl_dnit,2024,pnct_continua,324,323,1,pnct_c:b7d8dbab-4476-4fab-8ee7-1080382f3e19,RR,174,-69.067453,-33.699861,-33.764942,-1.188272
+cl_dnit,2024,todas,590,589,1,pnct_c:b7d8dbab-4476-4fab-8ee7-1080382f3e19,RR,174,-69.067453,-33.699861,-33.764942,-1.188272

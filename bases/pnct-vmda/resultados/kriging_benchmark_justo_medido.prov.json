@@ -1,0 +1,69 @@
+{
+  "script": "bin/kriging_benchmark_justo.py",
+  "gerado_em": "2026-10-21T18:46:01.035391+00:00",
+  "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645",
+  "entradas": {
+    "snv_corredores": {
+      "caminho": "/home/diego/projects/dados/raw/geo-referencia/dnit_snv_corredores_202507a.geojson",
+      "sha256": "9c04a08dbbb7c737a7bfd7f6dba90510ce67cfe1371423b41273bf917e72036b",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "c1": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/resultados_kriging_benchmark_2025.csv",
+      "sha256": "098126eb3517d4fab133324274f4598d10956438287d570007e3dade4e8d4a7a",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "casamento": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "comparacao": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_vmda_comparacao.csv",
+      "sha256": "0fe3fc0fff33e223022c9743f2612fc6ed9fa289e26069bc6c47997f9ef2ec78",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "vgeo_2024": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "vgeo_2025": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2025.zip",
+      "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "xlsx_2024": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/VMDa_2024.xlsx",
+      "sha256": "fbd4bdb3cc57a3c1387a1f454dbc07680401d31870dff610fca7057245f8586c",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    },
+    "xlsx_2025": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/VMDa_2025.xlsx",
+      "sha256": "8f61db4bc59a34dea90ef4903ca73fba7e348c278af9ce60003af06742020cde",
+      "commit": "ef5dad6e7bbe96ebf91455cd2467880e3e1b4645"
+    }
+  },
+  "constantes": {
+    "n_classes": 10,
+    "min_pares": 30,
+    "r_boot": 2000,
+    "semente": 20261021,
+    "n_min": 10,
+    "tol_pd": 1e-09,
+    "tol_proj_m": 50.0,
+    "dias_min_dnit": 7,
+    "dias_principal": 240,
+    "dias_estrito": 300,
+    "tol_ficha": 4.0,
+    "crs_trabalho": "EPSG:5880"
+  },
+  "versoes": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pyproj": "3.8.0"
+  },
+  "csv_sha256": "c9ddad9efeb58a14f316c23cd83e4d53434bed1664a736742dc6c941b4b0da76",
+  "sha256": "c9ddad9efeb58a14f316c23cd83e4d53434bed1664a736742dc6c941b4b0da76",
+  "linhas": 1398
+}

@@ -1,0 +1,39 @@
+{
+  "script": "bin/pnct_casamento_postos.py",
+  "gerado_em": "2026-10-18T19:09:58.263367+00:00",
+  "entradas": {
+    "zip_2024": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e"
+    },
+    "zip_2025": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2025.zip",
+      "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63"
+    },
+    "manifest_raw": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-contagens/manifest.json",
+      "sha256": "f155e0b7553438233dc97e9568f5e556f39509b2fa8e1e9eabb66d57be15fdbd"
+    },
+    "c1_csv": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/resultados_kriging_benchmark_2025.csv",
+      "sha256": "098126eb3517d4fab133324274f4598d10956438287d570007e3dade4e8d4a7a"
+    },
+    "detalhes_digest": {
+      "contagem": 923,
+      "sha256": "cb5eb7068e613bef9b52f09fe315aa5ac79aeabd956b0a5ba28247d360fcc979"
+    }
+  },
+  "csv_sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+  "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+  "parametros": {
+    "tol_m": 200.0,
+    "crs_trabalho": "EPSG:5880"
+  },
+  "versoes": {
+    "geopandas": "1.1.4",
+    "shapely": "2.1.2",
+    "pyogrio": "0.13.0",
+    "gdal": "3.12.4"
+  },
+  "linhas": 1846
+}

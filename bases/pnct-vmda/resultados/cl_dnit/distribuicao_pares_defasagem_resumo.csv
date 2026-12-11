@@ -1,0 +1,5 @@
+ano_base,tipo_distancia,n_postos,n_pares,d_min_km,d_mediana_km,d_max_km,n_classes,n_classes_vazias,n_classes_ge30
+2024,euclidiana,100,4950,12.47,1070.75,3589.13,144,6,71
+2024,rede,100,4950,14.32,1334.92,4559.63,183,12,80
+2025,euclidiana,94,4371,12.09,1013.83,3545.41,142,8,64
+2025,rede,94,4371,14.32,1270.71,4559.63,183,12,65

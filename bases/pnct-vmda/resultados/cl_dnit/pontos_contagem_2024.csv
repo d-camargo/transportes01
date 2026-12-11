@@ -1,0 +1,674 @@
+id,fonte,prioridade,dias,janela,vmda,id_pnct,classifica,jurisdicao,uf,br,corredores,snap_m,componente,selecionado_primaria,motivo_descarte,lon,lat,pareada_sentido
+pnct_c:00b7f256-25fa-4fd6-b9b0-026e9cf0ece8,pnct_continua,1,258,2024,10382.14,6162,Referencial,Federal,PE,101,101,11.35,c01,1,,-35.332639,-8.438389,
+pnct_c:00cb80fd-8878-4d56-95a1-bd0e922819c0,pnct_continua,3,152,2024,5968.26,7147,Referencial,Federal,PR,373,373,6.57,c01,1,,-52.056306,-25.597111,
+pnct_c:00f6dd80-022e-44bd-adf8-66528a615fd4,pnct_continua,1,290,2024,2520.29,25076,Referencial,Federal,PA,222,222,6.60,c01,1,,-47.582933,-4.301161,
+pnct_c:01365ffa-9bc1-4f69-9969-1831204a5c07,pnct_continua,1,310,2024,10644.92,14612,Referencial,Federal,ES,262,262,8.18,c01,1,,-40.498975,-20.384308,
+pnct_c:02068ab6-8c61-4b8b-addd-4023f58e5254,pnct_continua,1,328,2024,8354.99,31985,Referencial,Federal,RJ,393,393,6.16,c01,1,,-43.754842,-22.426328,
+pnct_c:02ab42ab-8425-46f0-a23d-6a2adc831f70,pnct_continua,1,311,2024,4332.28,19283,Referencial,Federal,MG,354,354,8.27,c01,1,,-45.247186,-20.914878,
+pnct_c:02e29e2e-5902-4318-88b3-94991b7d34fc,pnct_continua,1,364,2024,14241.65,7140,Referencial,Federal,PR,369,369;376;466,2.73,c01,1,,-51.564278,-23.585228,
+pnct_c:04156cad-2f66-40d2-9cfe-88b5a2610840,pnct_continua,1,310,2024,2255.78,2237,Referencial,Federal,CE,116,116,3.20,c01,1,,-38.654025,-6.083028,
+pnct_c:08808f18-5288-4474-9db4-e994c9965427,pnct_continua,1,272,2024,23877.37,27561,Referencial,Federal,PE,232,232,16.98,c01,1,,-35.798361,-8.269389,
+pnct_c:091c70ea-1d9d-4a2f-ba76-fa0771b3a136,pnct_continua,1,309,2024,2618.23,16715,Referencial,Federal,GO,364,364,8.58,c01,1,,-50.952292,-18.725514,
+pnct_c:0a2dba77-94cf-4056-af44-df0516920345,pnct_continua,1,362,2024,5416.65,28231,Referencial,Federal,PR,369,369,3.15,c01,1,,-50.007972,-23.010361,
+pnct_c:0af13e9c-7d57-474d-808f-61be5991761a,pnct_continua,1,353,2024,25222.21,7162,Referencial,Federal,PR,376,376,20.03,c01,1,,-49.869667,-25.321417,
+pnct_c:0be9f75a-8cc7-4d1f-8d2c-83f2ce8b585a,pnct_continua,1,308,2024,1490.33,3371,Referencial,Federal,GO,158,158,3.82,c01,1,,-51.794000,-16.883611,
+pnct_c:0bf85267-a368-4b7c-8267-c9b2c102570b,pnct_continua,3,180,2024,3209.71,18870,Referencial,Federal,MG,262,262,2.23,c01,0,perdeu_maior_prioridade,-47.400383,-19.612236,
+pnct_c:0de512db-7591-4207-91b9-1206ff44cf55,pnct_continua,1,289,2024,4451.78,18206,Referencial,Federal,MG,352,352;354,10.42,c01,1,,-46.253200,-19.003239,
+pnct_c:0ea53146-84a7-42ee-90f3-05bbd73d8984,pnct_continua,1,296,2024,35044.49,35611,Referencial,Federal,RS,290,290,0.39,c01,1,,-50.569139,-29.884167,
+pnct_c:0f968317-6ee9-47eb-bd56-1017ff62c26c,pnct_continua,3,159,2024,7114.02,36935,Referencial,Federal,TO,153,153,3.15,c01,1,,-49.071033,-11.693397,
+pnct_c:0fea6aaa-c2ae-4483-ac4b-5a2a411911b1,pnct_continua,1,351,2024,5088.67,35251,Referencial,Federal,RS,153,153;290,2.27,c01,1,,-53.051333,-30.249667,
+pnct_c:11818a0c-c905-4678-81f6-0bc13219cc47,pnct_continua,1,363,2024,2959.11,34948,Referencial,Federal,RS,116,116,0.33,c01,1,,-53.016833,-32.199861,
+pnct_c:11868f1d-6587-4446-b706-374604d91bb8,pnct_continua,1,269,2024,3240.01,11293,Referencial,Federal,MA,316,316,5.88,c01,1,,-45.594667,-3.554528,
+pnct_c:1267c938-027b-409c-a510-a39e2c278e40,pnct_continua,1,252,2024,2493.89,37329,Referencial,Federal,AM,174,174,1.01,c01,1,,-60.000492,-2.145467,
+pnct_c:1324c339-1fa8-4c90-a5f0-be8180e34222,pnct_continua,1,343,2024,4636.27,19991,Referencial,Federal,PA,155,155,4.33,c01,1,,-49.075653,-5.532444,
+pnct_c:14cc1034-828a-450c-a2ce-ac2f848e7037,pnct_continua,1,365,2024,4757.77,3817,Referencial,Federal,SC,116,116,8.43,c01,1,,-50.431778,-27.367333,
+pnct_c:15d1d4e8-60d3-40d6-b2a9-3e5acd267282,pnct_continua,4,30,2024,49571.00,37237,Referencial,Federal,MG,381,381,10.76,c01,1,,-44.240928,-20.033203,
+pnct_c:15db03cb-9402-4b9f-b51f-2dced047d1fa,pnct_continua,1,242,2024,2916.14,7934,Referencial,Federal,RO,364,364,2.99,c01,1,,-63.980150,-8.944747,
+pnct_c:1654d420-a4b0-413c-8d2f-4ef59dd52eb0,pnct_continua,1,358,2024,7445.18,18022,Referencial,Federal,RS,285,285,3.01,c01,1,,-53.970250,-28.394750,
+pnct_c:166103ba-baf0-4fed-a3cd-baf5f0529e93,pnct_continua,1,300,2024,23730.45,3851,Referencial,Federal,MG,040,040;135,8.42,c01,1,,-44.196222,-19.663750,
+pnct_c:16812b93-41a9-4a78-82e6-e22d351305c8,pnct_continua,3,137,2024,6255.45,16937,Referencial,Federal,MG,262,262;464,3.55,c01,1,,-48.030336,-19.761242,
+pnct_c:169dfead-1c2e-4cf8-88a9-7534f45359ae,pnct_continua,1,244,2024,5268.95,8163,Referencial,Federal,RS,158,158,0.05,c01,1,,-53.677417,-29.436417,
+pnct_c:17007060-2be2-4840-95e1-2c5a96dfee07,pnct_continua,3,212,2024,34388.49,24553,Referencial,Federal,SC,101,101,10.33,c01,0,perdeu_maior_prioridade,-49.480194,-28.907250,
+pnct_c:170f3a04-3b99-42cd-89c8-bdaad3c3701e,pnct_continua,3,157,2024,9976.87,28649,Referencial,Federal,PI,226,226;343,5.10,c01,1,,-42.606039,-5.063747,
+pnct_c:172dca54-73ce-4e43-8c2f-98bbdd3b9269,pnct_continua,4,30,2024,11994.00,17227,-,Federal,MG,040,040,0.55,c01,0,link_nao_referencial,-43.796233,-20.715178,
+pnct_c:17fd7375-74ff-44f9-b019-7300c0ac3cfd,pnct_continua,1,309,2024,9597.82,18471,Referencial,Federal,MG,381,381,2.75,c01,1,,-42.716339,-19.573811,
+pnct_c:1847ed40-98bb-4251-acb8-7acc75702d63,pnct_continua,4,74,2024,25586.22,34367,Referencial,Federal,SP,116,116;478,30.57,c01,0,perdeu_maior_prioridade,-47.759517,-24.414889,
+pnct_c:18fb7d24-d42d-4f0e-8044-edc63a6f4632,pnct_continua,1,357,2024,2945.27,35620,Referencial,Federal,RS,290,290;293,4.53,c01,1,,-56.913000,-29.853889,
+pnct_c:19421435-ac50-4fb2-9f8e-98528f5b40f1,pnct_continua,1,340,2024,3561.08,20090,Referencial,Estadual,MG,497,497,0.36,c01,1,,-48.554100,-19.052819,
+pnct_c:1b2efb0f-0f92-44bc-abcb-57c80da5583b,pnct_continua,1,349,2024,1463.44,17734,Referencial,Federal,MA,230,230,10.84,c01,1,,-45.366480,-6.956506,
+pnct_c:1b7c3bcc-335d-4ca3-86d7-3bb83eee0783,pnct_continua,1,338,2024,3700.86,25963,Referencial,Federal,PB,230,230,8.07,c01,1,,-37.019139,-6.912722,
+pnct_c:1bb96d10-2fcb-4932-9bb6-3afa41f86d12,pnct_continua,1,280,2024,4884.14,21746,Referencial,Federal,MS,262,262,5.47,c01,1,,-54.906585,-20.428406,
+pnct_c:1bfec391-7c05-4397-90ed-a01741747b44,pnct_continua,1,279,2024,7132.56,28907,Referencial,Federal,PI,343,343;402,5.15,c01,1,,-41.763667,-2.987583,
+pnct_c:1dc8905f-cf0c-48f4-9949-04e718972a46,pnct_continua,1,257,2024,6128.64,6211,Referencial,Federal,PE,122,122;428,1.63,c01,1,,-40.289861,-9.033611,
+pnct_c:1e4e2433-908f-413c-940b-fc2d887f4da0,pnct_continua,1,280,2024,4914.34,10907,Referencial,Federal,BA,407,407,2.31,c01,1,,-40.453700,-9.524997,
+pnct_c:1e85e7da-4d54-4b25-b37f-3016c4297b98,pnct_continua,1,365,2024,3826.18,33222,Referencial,Federal,RS,290,290,6.00,c01,1,,-54.433667,-30.295722,
+pnct_c:1f55a6fd-8993-409f-8480-b3c837258d01,pnct_continua,1,328,2024,23221.97,27966,Referencial,Federal,PE,408,408,4.41,c01,1,,-35.145306,-7.927972,
+pnct_c:1feb393e-a400-45f1-a085-9135d6f1a370,pnct_continua,1,315,2024,10907.52,4407,Referencial,Federal,MG,365,365,3.39,c01,1,,-48.763461,-18.865003,
+pnct_c:21391d85-a772-4f9b-8d72-701091963356,pnct_continua,1,247,2024,12960.76,18372,Referencial,Federal,MG,153,153;452,21.54,c01,1,,-49.190278,-18.435361,
+pnct_c:22219ce1-c929-4a4b-8f1e-6fe9fb053013,pnct_continua,1,334,2024,3716.35,12565,Referencial,Federal,CE,222,222,0.90,c01,1,,-40.710932,-3.750207,
+pnct_c:224485a2-fdd9-425d-87e1-b414553cb909,pnct_continua,1,348,2024,4360.88,31669,Referencial,Federal,RJ,116,116,0.53,c01,1,,-42.834467,-22.172850,
+pnct_c:2418324e-dd7d-46ce-a6de-76b16b1fecbc,pnct_continua,1,338,2024,5540.67,37264,Referencial,Federal,RJ,101,101;459,3.11,c01,1,,-44.558067,-23.036411,
+pnct_c:24261684-5925-4868-aa1f-792cdbe15556,pnct_continua,4,116,2024,11246.04,24511,Referencial,Federal,SE,101,101;349,10.01,c01,1,,-36.970346,-10.586862,
+pnct_c:256bb17b-3f82-406b-80d4-a05c60fceb33,pnct_continua,4,60,2024,5113.50,3647,Referencial,Federal,MA,010,010,8.23,c01,1,,-47.536677,-5.161165,
+pnct_c:260f841f-cd90-49f6-996a-2798b0a137a5,pnct_continua,4,58,2024,29355.21,34882,-,Federal,RS,101,101,6.38,c01,0,link_nao_referencial,-50.031528,-29.544778,
+pnct_c:261d24dd-980f-4ee4-b38f-5ad6ee180409,pnct_continua,1,339,2024,3310.28,19355,Referencial,Federal,MG,365,365,15.53,c01,1,,-44.462553,-17.215528,
+pnct_c:262fe4ec-4d12-49c6-a150-ca9020b5a660,pnct_continua,1,333,2024,6739.91,8240,Referencial,Federal,RS,290,290,3.12,c01,1,,-52.274833,-30.170361,
+pnct_c:26662438-293e-46d2-a0bb-1db215f851c6,pnct_continua,1,324,2024,17768.58,31629,Não Simulável,Federal,RJ,116,116,4.79,c01,0,link_nao_referencial,-43.009939,-22.577247,
+pnct_c:2711cb32-80a2-4918-81a6-a1d8d261f943,pnct_continua,1,362,2024,36125.23,29801,Referencial,Federal,PR,277,277;376,29.15,c01,1,,-49.681528,-25.470611,
+pnct_c:297821df-7005-41af-9fe2-f84a60c78376,pnct_continua,1,284,2024,2178.06,6787,Referencial,Federal,PI,407,407,2.36,c01,1,,-41.150311,-7.336514,
+pnct_c:2ad6c5ec-5a49-4e58-a8d2-5b580ca6f65c,pnct_continua,1,361,2024,62992.80,29285,Referencial,Federal,PR,116,116,2.22,c01,1,,-49.316528,-25.620417,
+pnct_c:2b624f4b-6652-4003-bd59-8a1fbfafd510,pnct_continua,3,195,2024,9269.52,4953,Referencial,Federal,MS,163,163,10.91,c01,0,perdeu_maior_prioridade,-54.566194,-20.645361,
+pnct_c:2d488cd1-1ee8-4cb5-b509-857d73b94d0d,pnct_continua,1,246,2024,13406.61,31537,Referencial,Federal,RJ,101,101,2.56,c01,1,,-41.411139,-21.830556,
+pnct_c:2d8558b0-f5ab-44d1-be11-a5397110ff05,pnct_continua,1,258,2024,5113.96,15956,Referencial,Federal,GO,154,154;452;483,3.29,c01,1,,-49.304733,-18.399645,
+pnct_c:2dcba5d4-e759-4a4f-a893-b1da00f6f53e,pnct_continua,1,307,2024,5835.79,18058,Referencial,Federal,MG,116,116,7.14,c01,1,,-41.567219,-17.992461,
+pnct_c:2ed39c7a-85ba-40c5-bb0b-3de37770ea2c,pnct_continua,3,204,2024,3741.43,33809,Referencial,Federal,RS,470,470,19.62,c01,1,,-51.506694,-29.400778,
+pnct_c:2f0772fc-87af-4038-861d-fb8aa086e54e,pnct_continua,1,333,2024,6278.47,9683,Referencial,Federal,BA,101,101;367,11.71,c01,1,,-39.587986,-16.293383,
+pnct_c:2f633a11-bd17-47b1-80c5-cb40e1e8027c,pnct_continua,3,218,2024,40668.84,31625,Referencial,Federal,RJ,116,116;493,2.64,c01,1,,-43.172381,-22.649892,
+pnct_c:2f79ec2a-5854-4135-be61-dbde1c149271,pnct_continua,1,333,2024,6689.29,5144,Referencial,Federal,SC,470,470,6.93,c01,1,,-50.583056,-27.312028,
+pnct_c:2fc8f0f7-1d2c-401e-9f7a-c8fbec5a4b22,pnct_continua,1,313,2024,17845.32,13653,Referencial,Federal,DF,060,060,28.18,c01,1,,-48.253453,-16.027217,
+pnct_c:300ebe82-3b06-4998-9888-649e18eac867,pnct_continua,3,193,2024,60569.31,17711,Referencial,Federal,MG,040,040;135,12.75,c01,1,,-44.072258,-19.856386,
+pnct_c:31671e51-a3a7-4bfe-83a7-e34784bbaa81,pnct_continua,1,340,2024,2512.82,9007,Referencial,Federal,AL,423,423,4.89,c01,1,,-37.756065,-9.272894,
+pnct_c:31eedc4f-96bc-4473-9885-3d96f3c8b388,pnct_continua,3,181,2024,42401.31,17602,Referencial,Federal,MG,040,040;356,5.58,c01,1,,-43.975389,-20.095000,
+pnct_c:322d0d57-d671-4531-9b91-4536c34d24e5,pnct_continua,1,277,2024,1659.80,6449,Referencial,Federal,PI,230,230,0.19,c01,1,,-42.165689,-7.012003,
+pnct_c:3263e7d0-76f0-4d9a-9969-4e11946a5216,pnct_continua,3,204,2024,26089.25,27743,Referencial,Federal,PR,277,277,8.57,c01,1,,-48.681028,-25.544750,
+pnct_c:32ae3bdd-be70-4049-a10e-43fcbb9d71d4,pnct_continua,1,242,2024,1257.46,6499,Referencial,Federal,PE,316,316,7.97,c01,1,,-38.561167,-8.617414,
+pnct_c:32ba7cd9-4fbe-4073-89ff-b92752660d7d,pnct_continua,3,140,2024,15339.79,12665,Referencial,Federal,MG,050,050,16.82,c01,0,perdeu_maior_prioridade,-48.247625,-18.811769,
+pnct_c:337dc50e-c21c-4778-aa5a-aae8d8491894,pnct_continua,1,283,2024,2692.79,9840,Referencial,Federal,BA,110,110,11.79,c01,1,,-38.247994,-9.770011,
+pnct_c:33ad1456-d2fc-406c-b9b1-8b26bb9b9132,pnct_continua,3,186,2024,10234.62,24914,Referencial,Federal,PA,010,010;308;316,4.95,c01,1,,-47.611083,-1.333694,
+pnct_c:33d45d7b-912c-4984-b4ed-14dbd42da501,pnct_continua,1,363,2024,20852.32,28146,Referencial,Federal,PR,369,369,5.74,c01,1,,-51.008028,-23.260083,
+pnct_c:33f7056c-15a1-4f98-9a6e-ea03f24c5e3b,pnct_continua,1,297,2024,5322.10,19282,Referencial,Federal,MG,354,354,2.26,c01,1,,-44.966939,-22.174244,
+pnct_c:3593bd7e-3503-4782-ab7b-d39f1d1cf14d,pnct_continua,3,198,2024,2513.01,24896,Referencial,Federal,PA,010,010,2.98,c01,1,,-47.478269,-3.082731,
+pnct_c:3871202d-0c61-4d1f-86fe-7457d289f19d,pnct_continua,1,366,2024,7339.11,30185,Referencial,Federal,PR,369,369,11.41,c01,1,,-53.173222,-24.581472,
+pnct_c:38af3b78-a39f-4bd9-b7d1-e20d3b76f044,pnct_continua,1,289,2024,8434.00,13708,Referencial,Federal,ES,101,101,4.35,c01,1,,-40.287114,-19.689161,
+pnct_c:38b4b4f9-7630-4663-b9e6-66b3ab72e80e,pnct_continua,1,271,2024,12917.92,17485,Referencial,Federal,MG,040,040,18.50,c01,1,,-43.689083,-21.244083,
+pnct_c:390bb47b-57b4-4a61-80c3-f1c8c734d067,pnct_continua,3,175,2024,13089.97,37258,Referencial,Federal,MG,050,050,3.75,c01,1,,-47.983736,-19.708533,
+pnct_c:396d6927-56f8-453c-8bc3-2e9e2e6d5b33,pnct_continua,1,366,2024,14233.53,36426,Referencial,Federal,SC,470,470,6.49,c01,1,,-49.722389,-27.262500,
+pnct_c:39747fc2-5553-4609-9ab4-e401c87c12ce,pnct_continua,1,303,2024,2616.96,21806,Referencial,Federal,MS,267,267,1.63,c01,1,,-53.228472,-21.761944,
+pnct_c:39845a5f-1106-4a0a-ba8c-8adee8deaf63,pnct_continua,3,221,2024,10937.08,26894,Referencial,Federal,PI,316,316;343,8.71,c01,1,,-42.728000,-5.263425,
+pnct_c:39c0deb1-1306-41dd-bf11-04557291afc3,pnct_continua,1,363,2024,3119.58,6891,Referencial,Federal,PR,153,153,0.02,c01,1,,-50.639278,-25.269000,
+pnct_c:3db0c94a-ba1d-4b56-9259-6e8dcfe1bc88,pnct_continua,1,366,2024,6033.16,26433,Referencial,Federal,SC,116,116,7.61,c01,1,,-50.450639,-27.256194,
+pnct_c:3f09669a-eba5-4964-996e-3c2c90f1aaa7,pnct_continua,3,234,2024,2975.40,9541,Referencial,Estadual,BA,052,122,26.62,c01,1,,-41.189167,-11.535944,
+pnct_c:401e78c1-8a73-4788-9eab-d341108950e8,pnct_continua,3,236,2024,3371.37,4556,Referencial,Estadual,MG,460,460,5.03,c01,1,,-44.982336,-22.146767,
+pnct_c:4079a680-f470-4da5-9b40-ef8bc807ff1d,pnct_continua,1,288,2024,3950.32,16895,Referencial,Federal,MA,316,316,2.80,c01,1,,-43.423958,-4.862292,
+pnct_c:40a1ef29-64f0-40d0-ae7d-1b682fa4e22b,pnct_continua,1,304,2024,19911.68,14969,Referencial,Federal,GO,153,153,6.72,c01,1,,-49.254260,-16.903144,
+pnct_c:40a41f05-7f04-4e84-8305-ff76069ec6d6,pnct_continua,1,315,2024,3119.91,28035,Referencial,Federal,PE,423,423,10.60,c01,1,,-36.878189,-9.016667,
+pnct_c:4169cf71-f2c3-4886-96b6-ae640a99f7c1,pnct_continua,1,273,2024,10261.66,34831,Referencial,Federal,SC,282,282,6.94,c01,1,,-48.885194,-27.719806,
+pnct_c:41ef6da8-bbd9-4448-af9f-2081a25b8a26,pnct_continua,1,362,2024,8304.44,35962,Referencial,Federal,RS,386,386,5.64,c01,1,,-52.843056,-28.159889,
+pnct_c:426e646d-800a-4a62-ae52-a3183c2422d8,pnct_continua,1,282,2024,3823.09,18028,Referencial,Federal,MG,116,116,12.35,c01,1,,-42.731958,-21.752178,
+pnct_c:427c26c6-597d-4c97-ba0f-d46fe3def89c,pnct_continua,1,261,2024,4530.90,8231,Referencial,Federal,RS,285,285;377,2.41,c01,1,,-52.994583,-28.373139,
+pnct_c:4302aec3-1e03-437e-892d-519ba038dc14,pnct_continua,3,181,2024,20640.19,17215,Referencial,Federal,MG,040,040;135,24.64,c01,1,,-44.337778,-19.427083,
+pnct_c:4343fb97-df64-4334-b8b0-de14b8751880,pnct_continua,1,273,2024,13316.48,31389,Referencial,Federal,RJ,040,040,1.24,c01,1,,-43.130072,-22.217556,
+pnct_c:43fb0ca4-4fad-4b4d-a3af-82dda410c72d,pnct_continua,1,366,2024,5157.29,8723,Referencial,Federal,SC,283,283;470,6.51,c01,1,,-51.252583,-27.453333,
+pnct_c:4458e06e-601e-42dc-b6ab-c47683de1264,pnct_continua,1,331,2024,4832.37,7007,Referencial,Federal,PR,272,272,8.40,c01,1,,-54.188167,-24.088028,
+pnct_c:4787d7ed-ff74-4953-93a5-4fd8994c603e,pnct_continua,1,340,2024,2715.68,3805,Referencial,Federal,MA,222,222,8.88,c01,1,,-45.504778,-3.835273,
+pnct_c:47b2cff3-d5e6-4228-a6db-b5dfef05b9a6,pnct_continua,3,231,2024,24973.57,33444,Referencial,Federal,RS,386,386,3.23,c01,0,perdeu_maior_prioridade,-51.396111,-29.815694,
+pnct_c:498338eb-f13b-44e3-a48c-7b7d1673c8b6,pnct_continua,1,311,2024,5112.60,3235,Referencial,Federal,GO,153,153,10.68,c01,1,,-49.352833,-14.908194,
+pnct_c:4a866872-98bd-45f9-9242-74ffe7d1b562,pnct_continua,3,224,2024,5815.42,23201,-,Federal,MT,163,163,1.59,c01,0,link_nao_referencial,-55.822528,-12.713889,
+pnct_c:4a890137-795f-4032-84da-9ea6681c01ce,pnct_continua,1,343,2024,5794.44,7598,Referencial,Federal,RJ,393,393,2.54,c01,1,,-42.951286,-22.011869,
+pnct_c:4b6b9750-7593-401a-9180-b3ba309e8c08,pnct_continua,4,106,2024,3449.30,3943,Referencial,Federal,MG,116,116,9.82,c01,0,perdeu_maior_prioridade,-42.009394,-19.121258,
+pnct_c:4b9a6d79-5700-4b5a-b16d-2f9392772236,pnct_continua,1,276,2024,8080.12,34060,Referencial,Federal,RO,364,364,6.39,c01,1,,-62.021978,-10.804725,
+pnct_c:4bab51a3-1f23-42d8-a021-40b11589e1ef,pnct_continua,1,309,2024,7963.45,9712,Referencial,Federal,BA,116,116,7.56,c01,1,,-40.664806,-14.743194,
+pnct_c:4c187787-ec15-4818-a809-cbf20ee6ea04,pnct_continua,1,279,2024,31276.58,15449,Referencial,Federal,GO,060,060;153,4.12,c01,1,,-49.085686,-16.478364,
+pnct_c:4c70bdc6-19fd-4b60-ace2-362bf51a4e9b,pnct_continua,1,329,2024,4325.12,22738,Referencial,Federal,MT,070,070,4.16,c01,1,,-56.371953,-15.691061,
+pnct_c:4d15d302-0851-45c6-a6ce-39454539acac,pnct_continua,1,333,2024,1535.66,31333,Referencial,Federal,RS,472,472,5.30,c01,1,,-56.577806,-29.249694,
+pnct_c:4d6be021-5105-49d1-9748-90500791ce85,pnct_continua,3,120,2024,1225.78,21711,-,Estadual,PE,264,110,1.13,c01,0,link_nao_referencial,-37.253256,-7.558950,
+pnct_c:4e115063-4716-4f30-a40d-fd5d2c86968b,pnct_continua,1,345,2024,4753.49,25997,Referencial,Federal,PB,230,230,4.23,c01,1,,-38.627389,-6.882250,
+pnct_c:4f63f0f3-35b5-4db0-bd22-d39264fd226d,pnct_continua,3,221,2024,4307.44,17706,Referencial,Federal,MA,226,226,1.42,c01,1,,-46.103500,-5.792333,
+pnct_c:4fae97c5-49b4-48e6-9c71-44ff7e30900f,pnct_continua,1,362,2024,7422.12,27383,Referencial,Federal,PR,153,153;280,8.61,c01,1,,-51.180306,-26.276278,
+pnct_c:4fb4d93e-48a0-489f-b9cb-c3bc74d7ee6f,pnct_continua,1,346,2024,4835.11,4055,Referencial,Federal,MG,116,116,11.10,c01,1,,-42.142111,-20.005306,
+pnct_c:4fc1fc6a-4473-4124-b217-5c65f3782b62,pnct_continua,1,315,2024,4627.13,4056,Referencial,Federal,MG,116,116,14.19,c01,1,,-42.156214,-20.420353,
+pnct_c:50a71689-06cd-4c26-9a39-19729becb4c1,pnct_continua,1,273,2024,4716.53,8208,Referencial,Federal,RO,364,364,0.59,c01,1,,-61.249279,-11.591930,
+pnct_c:511e4602-5b95-4589-96b3-f9a4823981a2,pnct_continua,1,256,2024,6736.65,18869,Referencial,Federal,MG,262,262;354,8.68,c01,1,,-46.039119,-19.686619,
+pnct_c:537e35b2-2e81-4e8e-9556-16459d6bc116,pnct_continua,3,224,2024,11121.14,29377,Referencial,Estadual,PR,158,480,14.61,c01,1,,-52.747750,-26.261083,
+pnct_c:538c6362-7a33-483f-9a85-55d177c35769,pnct_continua,1,345,2024,4956.20,28636,Referencial,Federal,SP,153,153,5.80,c01,1,,-49.780369,-21.504978,
+pnct_c:5491b0ef-5576-4f8f-986a-0836c49b1abc,pnct_continua,3,138,2024,7558.00,8670,Referencial,Federal,AL,101,101,2.01,c01,1,,-36.385250,-9.888083,
+pnct_c:54efcb49-bcd2-483a-8ea3-8e9e2977b4e2,pnct_continua,1,339,2024,1822.84,15492,Referencial,Federal,GO,070,070,11.44,c01,1,,-49.685750,-15.979417,
+pnct_c:551fdb25-bbaa-490f-801b-2262f6afbda4,pnct_continua,1,341,2024,6023.39,1309,Referencial,Federal,AL,104,104,4.17,c01,1,,-36.032200,-9.213253,
+pnct_c:55e81ca9-b75e-4ced-ab0f-9499d1bf3d44,pnct_continua,1,336,2024,11607.09,6920,Referencial,Federal,PR,163,163;467,23.10,c01,1,,-53.822167,-24.658028,
+pnct_c:561fcab2-e56e-49fe-9fb5-4a6c8cc03394,pnct_continua,1,283,2024,4296.99,12278,Referencial,Federal,PE,116,116,41.09,c01,1,,-39.124286,-8.111303,
+pnct_c:5686cc98-4e6e-41ec-bea6-199df048a79e,pnct_continua,1,331,2024,3430.02,35644,Referencial,Federal,RS,293,293,4.91,c01,1,,-53.762833,-31.402056,
+pnct_c:56957ff9-ebf3-4fa2-9c2d-f358113bdfb6,pnct_continua,1,259,2024,1733.46,5585,Referencial,Federal,MT,364,364,3.71,c01,1,,-57.934744,-13.516114,
+pnct_c:574a2cc1-31ea-4402-8299-0c26b0214002,pnct_continua,3,223,2024,5437.53,30240,Referencial,Estadual,SP,055,101,10.62,c01,1,,-47.250669,-24.275803,
+pnct_c:57a6bac0-264e-45d1-9211-11ca3bfc8ec9,pnct_continua,1,286,2024,6648.92,15410,Referencial,Federal,GO,060,060,6.07,c01,1,,-51.646022,-17.879458,
+pnct_c:58adbb46-33b1-47c4-b8c8-d6fe3cb7c612,pnct_continua,1,340,2024,3183.68,18032,Referencial,Federal,MG,267,267,4.61,c01,1,,-42.709401,-21.570677,
+pnct_c:598f4a58-de00-465e-89f0-66029db22c4c,pnct_continua,1,310,2024,4921.50,4945,Referencial,Federal,MS,163,163;267,1.58,c01,1,,-54.427806,-21.631944,
+pnct_c:5a3821b3-c722-4655-acc8-a944cbb49d5e,pnct_continua,1,307,2024,11802.31,15940,Referencial,Federal,SE,101,101,19.48,c01,1,,-37.422761,-11.225869,
+pnct_c:5a6f3825-29ec-4500-85ee-f7f295776bc9,pnct_continua,1,289,2024,2860.65,18836,Referencial,Federal,MG,262,262,3.48,c01,1,,-41.828050,-20.252703,
+pnct_c:5b2e4d99-d015-4e3d-96c9-ad552c59f3be,pnct_continua,4,58,2024,13486.93,12505,Referencial,Federal,MG,050,050,21.91,c01,0,perdeu_maior_prioridade,-48.168500,-19.144111,
+pnct_c:5c148079-a462-4aa2-97c1-9b418f42c3af,pnct_continua,1,291,2024,4445.88,18276,Referencial,Estadual,MG,135,135,1.23,c01,1,,-43.942278,-16.570067,
+pnct_c:5c912358-9e95-44de-938f-0d38e0c43bdf,pnct_continua,3,233,2024,13589.22,32005,Referencial,Federal,RJ,493,493,0.34,c01,0,perdeu_maior_prioridade,-42.989431,-22.666633,
+pnct_c:5d2b0096-100e-42f4-b023-d421e82aa11f,pnct_continua,1,310,2024,9409.35,12601,Referencial,Federal,CE,222,222,11.64,c01,1,,-38.888056,-3.692778,
+pnct_c:5daa9146-4a2a-43ba-b21e-6391776474e4,pnct_continua,3,233,2024,36080.40,31661,Referencial,Federal,RJ,116,116,0.27,c01,1,,-44.514444,-22.469222,
+pnct_c:5dc0a279-d94d-49b2-854b-59db9ad7eabe,pnct_continua,3,168,2024,2135.93,23609,Referencial,Federal,PA,316,316,9.38,c01,1,,-46.490886,-1.790931,
+pnct_c:5eff05fb-6d54-4f45-a62c-9cafe552805f,pnct_continua,3,239,2024,6476.26,36217,Referencial,Federal,SC,282,282,8.22,c01,1,,-53.088111,-26.825611,
+pnct_c:6188401b-8b84-420a-9f0a-8d3fc0a7ec66,pnct_continua,3,209,2024,34953.17,23712,Referencial,Federal,SC,101,101,24.66,c01,1,,-49.070444,-28.618000,
+pnct_c:62938ad0-617e-4095-9ecf-ecf4697d5091,pnct_continua,1,334,2024,18074.75,35911,Referencial,Federal,RS,386,386,1.26,c01,1,,-51.870333,-29.567528,
+pnct_c:63223f5f-8259-403e-b3e3-ff2d3f385aa0,pnct_continua,1,278,2024,14075.59,19323,Referencial,Federal,MG,356,356,0.31,c01,1,,-43.922700,-20.177456,
+pnct_c:640ee8d6-0556-4618-aa29-e434ff876933,pnct_continua,1,280,2024,12817.79,19496,Referencial,Federal,MG,381,381,17.36,c01,1,,-43.468753,-19.758550,
+pnct_c:642583d9-b953-4568-8633-b3fab35cc0f0,pnct_continua,1,314,2024,14266.37,31464,Referencial,Federal,RJ,101,101,7.36,c01,1,,-41.750483,-22.203925,
+pnct_c:66602dc5-065a-4868-bce1-13772c565ea0,pnct_continua,1,297,2024,33604.96,25906,Referencial,Federal,PE,232,232,2.26,c01,1,,-35.133000,-8.113167,
+pnct_c:6893eb62-d6fe-4b6e-a75f-8243090dec7d,pnct_continua,3,239,2024,8590.90,15858,Referencial,Federal,GO,153,153,28.27,c01,1,,-49.214662,-17.829576,
+pnct_c:68a58d81-48c4-4bbc-9f9b-040600eaca28,pnct_continua,1,265,2024,7654.63,6901,Referencial,Federal,PR,373,373;487,3.40,c01,1,,-50.372583,-25.079083,
+pnct_c:68b18009-364f-4476-9203-78a3bdaaf697,pnct_continua,3,196,2024,2065.16,33516,Referencial,Federal,RS,392,392,4.28,c01,1,,-53.190194,-30.753250,
+pnct_c:6ab3da84-073c-47fe-86c4-3259e4fdf1df,pnct_continua,1,366,2024,3281.46,35621,Referencial,Federal,RS,293,293,4.10,c01,1,,-54.642389,-30.980389,
+pnct_c:6ac5b3ec-eb5c-4923-8410-f2e8feda0745,pnct_continua,1,284,2024,2211.13,4387,Referencial,Federal,MG,354,354,9.49,c01,1,,-44.931286,-22.059911,
+pnct_c:6b7e4683-5165-4bb5-bd96-b01bc02f08a4,pnct_continua,4,77,2024,38038.86,13128,-,Federal,SP,381,381,7.79,c01,0,link_nao_referencial,-46.379711,-22.881294,
+pnct_c:6d0eca17-3992-4522-b3b9-e055daaa6ce7,pnct_continua,3,217,2024,4714.03,36963,Referencial,Federal,TO,153,153,5.94,c01,1,,-48.486000,-8.360167,
+pnct_c:6d932ee6-3ffe-4dc9-b048-1eaa8d78a7fd,pnct_continua,4,55,2024,2393.69,33506,Referencial,Federal,RS,392,392,6.18,c01,1,,-53.086906,-30.944128,
+pnct_c:6df8da86-4d44-40fc-8427-96d3806b50e6,pnct_continua,1,306,2024,8953.97,8168,Referencial,Federal,RS,158,158;386,6.65,c01,1,,-53.416722,-27.440722,
+pnct_c:6fa9702f-b55e-4abb-a671-63b9a65f7905,pnct_continua,1,251,2024,3074.04,35461,Referencial,Federal,RS,285,285,3.13,c01,1,,-55.161056,-28.471000,
+pnct_c:713efa34-7677-4fe4-a587-d8cb67094b4d,pnct_continua,1,355,2024,10476.99,29475,Referencial,Federal,PR,163,163,9.99,c01,1,,-53.601306,-25.185778,
+pnct_c:72510d25-f9a6-40a4-ad17-8cdbfe7505a7,pnct_continua,1,249,2024,2490.95,33824,Referencial,Federal,RN,406,406,13.63,c01,1,,-36.068969,-5.382981,
+pnct_c:73096b54-89de-4c0e-b207-a663c016d4d0,pnct_continua,3,174,2024,11277.70,14978,Referencial,Federal,MT,163,163;364,27.94,c01,1,,-54.770019,-16.274758,
+pnct_c:73363dbc-8900-4278-ac59-b61934988be9,pnct_continua,1,361,2024,59108.24,2398,Referencial,Federal,SC,101,101,20.57,c01,1,,-48.681889,-26.787361,
+pnct_c:7358f3db-157b-4ef6-935e-aaf5f6128256,pnct_continua,1,271,2024,237.19,4977,Não Pavimentada,Federal,MS,419,419,0.88,c01,0,link_nao_referencial,-54.962089,-19.219158,
+pnct_c:73d5bdb3-8a27-4929-bbdf-462535628790,pnct_continua,1,365,2024,32732.15,30283,Referencial,Federal,PR,376,376,24.67,c01,1,,-52.048472,-23.375917,
+pnct_c:73f6b1f5-7d3d-4ecd-ad32-930a3826ab19,pnct_continua,1,346,2024,2627.16,10464,Referencial,Federal,BA,242,242,2.34,c01,1,,-40.264339,-12.521147,
+pnct_c:73fdb991-c2a2-4f09-afe8-21a993ac8dea,pnct_continua,3,133,2024,10870.69,12604,Referencial,Federal,CE,222,222,0.71,c01,1,,-38.860042,-3.702108,
+pnct_c:76316531-cd90-463c-81bb-013b6f9345ad,pnct_continua,1,366,2024,28380.99,30277,Referencial,Federal,PR,376,376,19.79,c01,1,,-51.748694,-23.503750,
+pnct_c:776a92d4-7a43-4eb2-870e-9d53c9d9e2cd,pnct_continua,4,74,2024,24665.58,37280,-,Federal,SP,116,116,24.22,c01,0,link_nao_referencial,-46.979319,-23.888142,
+pnct_c:78b82573-a646-4725-a1a2-957c402026ec,pnct_continua,3,146,2024,10137.84,3975,Referencial,Federal,MG,040,040,12.87,c01,1,,-43.461694,-21.585750,
+pnct_c:79aee183-9382-4a04-96e9-7445a40fa200,pnct_continua,1,360,2024,9332.28,6893,Referencial,Federal,PR,153,153,4.61,c01,1,,-50.063889,-23.372444,
+pnct_c:7a506817-522d-49da-9078-950479d2e287,pnct_continua,3,120,2024,5562.78,35656,Referencial,Federal,SP,153,153,4.13,c01,1,,-49.303300,-20.483928,
+pnct_c:7b14f10a-b04a-44a3-af05-b183d494ae51,pnct_continua,1,365,2024,5012.35,35444,Referencial,Federal,RS,285,285,7.57,c01,1,,-51.010944,-28.434583,
+pnct_c:7b428592-9f54-44f5-b627-d00be3ccaa44,pnct_continua,1,289,2024,6003.21,21468,Referencial,Federal,MS,163,163,30.26,c01,1,,-54.513583,-19.458083,
+pnct_c:7b979a4f-48bc-431d-ab1f-c36a83b6433d,pnct_continua,1,285,2024,4436.56,13770,Referencial,Federal,DF,251,251,8.67,c01,1,,-47.621967,-15.941947,
+pnct_c:7bc897d3-f137-4f51-8432-49093e1dcadd,pnct_continua,3,213,2024,11269.49,21800,Referencial,Federal,MT,163,163,14.43,c01,1,,-54.662936,-16.531258,
+pnct_c:7bd428c3-90ea-44e4-b5d4-d20fd6b51140,pnct_continua,1,341,2024,4485.52,25677,Referencial,Federal,SP,153,153,2.03,c01,1,,-49.921150,-22.275078,
+pnct_c:7d6fa323-c6ac-4194-a40a-80f88a17875e,pnct_continua,3,188,2024,11084.48,31432,Referencial,Federal,RJ,040,040,1.26,c01,1,,-43.250931,-22.011547,
+pnct_c:7dc6ae36-ebe8-4c71-b681-0e438ac26662,pnct_continua,4,103,2024,3752.00,21387,Referencial,Federal,MS,158,158,3.90,c01,1,,-51.217472,-19.606417,
+pnct_c:7e06182b-5ab9-4c38-8d28-6feaa91f96b1,pnct_continua,4,100,2024,44506.24,19135,Referencial,Federal,SP,116,116,16.95,c01,1,,-45.639861,-23.069039,
+pnct_c:7e537fbf-307b-45e3-8989-f145b388f692,pnct_continua,1,310,2024,3530.93,19392,Referencial,Federal,MG,365,365,13.64,c01,1,,-45.016861,-17.403250,
+pnct_c:7e9004f3-420b-4743-ad7b-59911477cf11,pnct_continua,1,335,2024,9829.20,35990,Referencial,Federal,SC,158,158;282,3.77,c01,1,,-53.186111,-26.803944,
+pnct_c:7eba87dc-7a34-415a-94b6-175a7fdcba1d,pnct_continua,3,207,2024,14415.92,5818,Referencial,Federal,PB,104,104,4.50,c01,1,,-35.896833,-7.326889,
+pnct_c:8030b58e-79c1-4b78-bc9c-ba5699a190ad,pnct_continua,1,249,2024,1342.44,21747,-,Federal,MS,262,262,0.47,c01,0,link_nao_referencial,-56.687778,-20.132944,
+pnct_c:805f46e7-d1a6-4151-8670-564b279a47ce,pnct_continua,1,267,2024,9672.02,18875,Referencial,Federal,MG,262,262,3.28,c01,1,,-45.158817,-19.790342,
+pnct_c:81167136-7a3b-47dd-8639-b00ff1dbc604,pnct_continua,1,362,2024,8782.27,27851,Referencial,Federal,PR,277,277,3.85,c01,1,,-50.355389,-25.465222,
+pnct_c:81e67e55-a578-49a0-8faf-ee8858d17d6c,pnct_continua,1,338,2024,2075.07,14708,Referencial,Federal,ES,342,342,6.56,c01,1,,-40.527775,-18.611731,
+pnct_c:82b14610-c1dc-4216-a638-444c028be032,pnct_continua,1,292,2024,8709.68,30325,Referencial,Federal,PR,376,376,2.38,c01,1,,-51.261139,-23.839139,
+pnct_c:842c220c-6ccd-4e1a-8ad7-4f307728f7fb,pnct_continua,1,363,2024,1768.00,8429,Referencial,Federal,RS,153,153,2.57,c01,1,,-53.939667,-31.312417,
+pnct_c:8498c92d-2b9d-4a7a-920f-575ca237a3cf,pnct_continua,1,364,2024,8054.26,6871,Referencial,Federal,PR,369,369,4.15,c01,1,,-52.457417,-24.143250,
+pnct_c:85d371c9-c942-49d4-9cf1-5a108fb2e889,pnct_continua,3,228,2024,7899.83,13976,Referencial,Federal,ES,259,259,6.24,c01,1,,-40.596158,-19.519411,
+pnct_c:86438e7b-989a-4ff6-b3e4-e6bd6c46b60c,pnct_continua,1,357,2024,19552.35,13240,Referencial,Federal,SC,280,280,1.75,c01,1,,-48.700750,-26.370833,
+pnct_c:866732fa-1dc7-4f6d-963e-4f56a3552b06,pnct_continua,1,289,2024,3107.33,24047,Referencial,Federal,MT,364,364,8.77,c01,1,,-56.237728,-14.480372,
+pnct_c:87eea2bf-cb4d-4217-9190-4ac42027a48e,pnct_continua,1,344,2024,1285.39,36365,Referencial,Federal,TO,153,153,7.13,c01,1,,-48.530008,-6.423047,
+pnct_c:8924a409-997f-4c52-a478-260c13cb9272,pnct_continua,3,230,2024,6709.52,4105,Referencial,Federal,MG,122,122;251,10.01,c01,1,,-43.699333,-16.640139,
+pnct_c:8a41d84a-d708-4929-8b4b-9ae59224eac7,pnct_continua,1,253,2024,7751.31,20101,Referencial,Federal,MS,060,060;163,5.83,c01,1,,-54.387750,-19.983833,
+pnct_c:8ac6afac-d8e1-447c-bbf2-51fefaafec57,pnct_continua,1,316,2024,2395.21,11852,Referencial,Federal,CE,020,020,2.99,c01,1,,-40.302711,-6.022936,
+pnct_c:8b6fffb1-fc76-47c9-a30c-ff3d5a8f6b2a,pnct_continua,1,332,2024,3031.88,16243,Referencial,Estadual,GO,213,490,7.57,c01,1,,-49.032836,-17.720042,
+pnct_c:8ca5f275-fc36-48a7-ac79-3f242bd173f2,pnct_continua,3,143,2024,48817.57,9785,Referencial,Federal,SP,116,116;459,4.58,c01,1,,-45.158236,-22.789097,
+pnct_c:8d76d2f2-8b23-447f-8491-d511cbccdd86,pnct_continua,1,339,2024,3330.62,1622,Referencial,Federal,BA,101,101,10.73,c01,1,,-39.496675,-13.841850,
+pnct_c:8d886287-8240-4627-84b1-bbcfa26bf1e5,pnct_continua,1,365,2024,5466.00,31282,Referencial,Federal,SC,282,282,6.26,c01,1,,-51.804361,-26.979417,
+pnct_c:8dbf34e8-e836-499e-a3e1-8180b80603e2,pnct_continua,1,356,2024,12439.61,34979,Referencial,Federal,RS,116,116,22.66,c01,1,,-51.406059,-30.259863,
+pnct_c:8e6838b1-a16d-4fb4-aebf-de5aa45fb391,pnct_continua,3,225,2024,22476.12,9866,Referencial,Federal,BA,116,116;324,3.22,c01,1,,-38.965917,-12.144594,
+pnct_c:8fb03510-4ca1-4e32-9b34-273e51183a0d,pnct_continua,3,201,2024,4662.20,6750,Referencial,Federal,PI,343,343,3.21,c01,1,,-41.786222,-4.324417,
+pnct_c:8fce453c-4ec6-4f3c-8e9c-254e9a8635c0,pnct_continua,3,216,2024,3401.22,21470,-,Federal,MS,163,163,9.84,c01,0,link_nao_referencial,-54.685000,-17.933861,
+pnct_c:906bccab-a2b7-41b3-9108-28adcaf0adcf,pnct_continua,1,362,2024,27429.33,36430,Referencial,Federal,SC,470,470,2.20,c01,1,,-48.892139,-26.893611,
+pnct_c:90ec25b8-3ae2-48f1-955b-6e7869b58108,pnct_continua,3,190,2024,482.68,21772,Referencial,Federal,MS,267,267,1.02,c01,1,,-56.910306,-21.736222,
+pnct_c:934061d0-5c7a-4e70-95ca-18b68c8110cb,pnct_continua,1,366,2024,7786.61,11216,Referencial,Federal,SC,153,153,7.70,c01,1,,-51.933694,-27.187583,
+pnct_c:948d7680-27e7-4c81-b979-fb7b0cd9f1c3,pnct_continua,1,278,2024,1717.78,24414,Referencial,Federal,PA,163,163,4.76,c01,1,,-54.871100,-2.688272,
+pnct_c:94e830ab-289f-42a9-9a4b-9989c35dd8c5,pnct_continua,1,333,2024,11319.76,15150,Referencial,Estadual,GO,020,352,4.64,c01,1,,-49.072734,-16.795537,
+pnct_c:96017e90-d930-46ac-9268-84a642daf9a9,pnct_continua,1,316,2024,5376.29,3233,Referencial,Federal,GO,153,153,11.75,c01,1,,-49.057383,-16.071142,
+pnct_c:96f2c0a6-01f8-4cb0-ba54-24c62f54303d,pnct_continua,1,332,2024,1410.35,12587,-,Federal,CE,226,226,7.69,c01,0,link_nao_referencial,-39.733508,-5.447322,
+pnct_c:979e0672-9db8-4205-874d-9cc268e3c1bd,pnct_continua,1,330,2024,3870.55,9767,Referencial,Federal,BA,116,116,2.81,c01,1,,-38.898669,-11.236800,
+pnct_c:97a255b2-95e0-4152-9703-67954f3118cf,pnct_continua,1,278,2024,1699.95,17569,Referencial,Federal,MA,135,135,14.69,c01,1,,-44.207756,-6.053397,
+pnct_c:97cac463-8438-45d6-85b4-8f7e10466590,pnct_continua,1,332,2024,1309.75,37043,Referencial,Federal,TO,230,230,0.89,c01,1,,-47.933278,-5.899564,
+pnct_c:9808750b-b067-451c-bd56-0b7b99b04910,pnct_continua,1,285,2024,2596.86,18491,Referencial,Estadual,MG,383,383,3.19,c01,1,,-44.066725,-20.873339,
+pnct_c:986cedd9-009c-4cfd-acbf-623fc6198044,pnct_continua,1,254,2024,1740.46,28517,Referencial,Federal,PI,135,135,1.31,c01,1,,-45.295628,-10.040567,
+pnct_c:9895ff30-9d1b-41ef-b8d7-04572545061a,pnct_continua,1,319,2024,5333.43,24916,Referencial,Federal,PA,010,010,8.28,c01,1,,-47.560033,-2.100824,
+pnct_c:999b5e62-05fa-4b29-85af-b1a5c166a79d,pnct_continua,1,361,2024,42269.13,24668,Referencial,Federal,SC,101,101,28.04,c01,1,,-48.698750,-28.205083,
+pnct_c:9a6b06c6-4b6a-46b8-9ef1-41bba325e8f0,pnct_continua,1,275,2024,2258.51,21406,Referencial,Federal,MS,158,158,9.55,c01,1,,-51.743583,-20.636111,
+pnct_c:9ab6547c-5076-4ae4-8624-ac11ed40e1b6,pnct_continua,1,362,2024,9786.64,34949,Referencial,Federal,RS,116,116,4.40,c01,1,,-51.511722,-30.545722,
+pnct_c:9c7b7930-84c6-4772-a00f-b1473f1653c6,pnct_continua,1,307,2024,8266.66,3023,Referencial,Federal,ES,262,262,1.12,c01,1,,-41.084064,-20.356788,
+pnct_c:9d1a1290-f4ff-44a0-91b6-456776c18f46,pnct_continua,3,145,2024,5461.77,17074,Referencial,Federal,SC,153,153,11.10,c01,1,,-51.567258,-26.690167,
+pnct_c:9d5e37b2-eb15-4f2f-8841-ccfd86e6f7af,pnct_continua,1,332,2024,2116.54,15023,Referencial,Federal,RS,471,471,4.75,c01,1,,-52.471833,-32.226583,
+pnct_c:9ec8af3d-cd3a-4820-ba2e-54d2dea78fb8,pnct_continua,1,312,2024,3817.99,22032,Referencial,Federal,MT,174,174,6.12,c01,1,,-58.020750,-15.822394,
+pnct_c:9f1a516a-bf4b-4f21-9c45-44102ba5278e,pnct_continua,1,313,2024,13960.73,2846,Referencial,Federal,ES,101,101,2.08,c01,1,,-40.501219,-20.592917,
+pnct_c:a1123c6c-727b-4080-ac15-592961370122,pnct_continua,1,289,2024,12320.84,12176,Referencial,Federal,CE,116,116,2.90,c01,1,,-38.493056,-4.277500,
+pnct_c:a13d9739-07cb-415f-a57d-c6e02a22384b,pnct_continua,3,237,2024,13096.33,19329,Referencial,Federal,MG,381,381,3.48,c01,0,perdeu_maior_prioridade,-44.960281,-20.994211,
+pnct_c:a161d78c-9dbd-44ba-8163-878ab1081120,pnct_continua,1,327,2024,12648.14,35975,Referencial,Federal,RS,392,392;471,3.88,c01,1,,-52.298556,-31.974583,
+pnct_c:a1e27654-8030-4aff-8806-76df9080ee17,pnct_continua,1,286,2024,2181.49,521,Referencial,Federal,AC,364,364,4.05,c01,1,,-67.567453,-10.074139,
+pnct_c:a5b4de5d-82d5-4921-9993-8679c4cb3831,pnct_continua,1,310,2024,8793.18,8939,Referencial,Federal,AL,424,424,12.11,c01,1,,-35.869061,-9.616469,
+pnct_c:a7cad83c-11e8-462e-93d0-bc34c516c4eb,pnct_continua,1,340,2024,2558.91,1786,Referencial,Federal,BA,242,242,1.80,c01,1,,-42.622731,-12.304411,
+pnct_c:a7f978c6-e03e-4ca9-8acf-f19028d58028,pnct_continua,3,155,2024,1931.24,21228,Referencial,Federal,MS,060,060,7.45,c01,1,,-54.984861,-20.987278,
+pnct_c:a8c78a7a-81bc-47df-8f65-cb616e138b6c,pnct_continua,1,257,2024,4545.16,9509,Referencial,Federal,BA,101,101,0.94,c01,1,,-39.558600,-17.069200,
+pnct_c:a92410f9-a82d-4e33-ba84-a5561ec426a3,pnct_continua,1,364,2024,3509.97,17107,Referencial,Federal,SC,282,282,1.63,c01,1,,-50.955250,-27.495694,
+pnct_c:a97a1e73-e44c-44e3-8259-35bf34d7847c,pnct_continua,1,344,2024,3026.37,26212,Referencial,Federal,PB,361,361,4.51,c01,1,,-37.335789,-7.040781,
+pnct_c:a9c45d79-bc24-4171-98f7-56fa7461e41c,pnct_continua,4,76,2024,15072.61,14124,-,Federal,MG,381,381,0.91,c01,0,link_nao_referencial,-45.149292,-21.294628,
+pnct_c:a9e6b3af-6d22-49e8-a818-3febe71734e4,pnct_continua,1,349,2024,2178.31,35297,Referencial,Federal,RS,158,158,4.89,c01,1,,-54.563111,-30.030278,
+pnct_c:aa7d4dfc-2511-47b4-99e1-aab5a7e93850,pnct_continua,1,305,2024,11552.60,4448,Referencial,Federal,MG,381,381,4.66,c01,1,,-43.293311,-19.851237,
+pnct_c:aa89e790-9fd3-4e78-afac-894b1e79f278,pnct_continua,1,333,2024,2378.41,14504,Referencial,Federal,SP,459,459,6.61,c01,1,,-45.191528,-22.585514,
+pnct_c:aa8eb905-b333-4bab-978b-05e7f80d64a5,pnct_continua,4,74,2024,3395.66,21667,Referencial,Federal,MS,262,262,8.42,c01,1,,-51.799500,-20.819889,
+pnct_c:aad0dd07-19a7-49ca-b0ad-e4801e317f3d,pnct_continua,3,181,2024,8025.77,35922,Referencial,Federal,RS,392,392,3.40,c01,1,,-53.783500,-29.780083,
+pnct_c:ab4f8454-fdc4-40d8-86ed-d77b73fc268b,pnct_continua,1,346,2024,1729.63,28849,Referencial,Federal,PI,343,343,6.76,c01,1,,-43.056444,-6.812275,
+pnct_c:abbb7a00-79e5-4487-9697-7dcaab8dc4bf,pnct_continua,1,293,2024,5006.33,4941,Referencial,Federal,MS,163,163,3.70,c01,1,,-54.796889,-22.408556,
+pnct_c:ad9181f7-01cf-4cca-b40b-d1576b3f81ab,pnct_continua,1,300,2024,5625.20,31521,Referencial,Federal,RJ,101,101,8.98,c01,1,,-41.339972,-21.462511,
+pnct_c:ae54cf39-3d3e-42c5-9f00-a626aeee4b33,pnct_continua,3,215,2024,14105.91,37284,Referencial,Federal,MA,135,135,10.45,c01,1,,-44.374047,-2.787442,
+pnct_c:ae6b1442-f49c-4a10-8b5c-b0ec7b496aee,pnct_continua,1,334,2024,3624.96,17657,Referencial,Federal,MA,222,222,13.76,c01,1,,-44.883825,-3.507249,
+pnct_c:aed0b32f-eacc-4197-883e-1978befb63c1,pnct_continua,1,248,2024,3984.95,22716,Referencial,Federal,MT,070,070,9.93,c01,1,,-55.061989,-15.488378,
+pnct_c:af9be5c4-0d9d-47c4-be58-fd619a96a60d,pnct_continua,3,138,2024,17694.19,22269,-,Estadual,SP,310,364,0.16,c01,0,link_nao_referencial,-48.316194,-21.708194,
+pnct_c:aff10de5-a5b0-4a5b-a095-9ce81926391e,pnct_continua,3,187,2024,9473.45,17586,Referencial,Federal,MA,135,135,3.64,c01,1,,-44.344372,-3.176845,
+pnct_c:b0fb0d25-6153-458e-a1a6-7931c813acfd,pnct_continua,1,267,2024,1853.24,35472,Referencial,Federal,RS,287,287,2.34,c01,1,,-54.923472,-29.094194,
+pnct_c:b137e264-6708-4c29-b342-c6c55736e2a3,pnct_continua,1,309,2024,5590.72,17465,-,Estadual,MG,135,135,14.30,c01,0,link_nao_referencial,-44.189817,-18.018208,
+pnct_c:b2b6c9a2-1e82-4f95-b907-2f6a549577c6,pnct_continua,1,311,2024,19837.65,15474,Referencial,Federal,GO,060,060,20.71,c01,1,,-48.380032,-16.117736,
+pnct_c:b34ff6ad-5135-4a51-a5f2-e62ad6957a6a,pnct_continua,1,319,2024,18086.62,2933,Referencial,Federal,ES,101,101,0.03,c01,1,,-40.386417,-20.048772,
+pnct_c:b4bfcf1b-73bd-4b5f-8763-f64217baf454,pnct_continua,1,341,2024,5827.52,26092,Referencial,Federal,PE,316,316,3.30,c01,1,,-40.491964,-7.599200,
+pnct_c:b5d128c1-29c2-495a-b1c2-67b35a9e05bd,pnct_continua,3,194,2024,7143.77,19354,Referencial,Federal,MG,365,365,0.52,c01,1,,-47.044111,-18.909806,
+pnct_c:b627ab23-f3b3-4d81-942f-ab0d92be6603,pnct_continua,3,123,2024,26401.93,31609,Não Simulável,Federal,RJ,116,116,12.65,c01,0,link_nao_referencial,-44.091958,-22.588006,
+pnct_c:b6af8b1a-6d93-43db-bf61-68dbc29d44f8,pnct_continua,1,364,2024,3228.57,8446,Referencial,Federal,RS,158,158,4.85,c01,1,,-53.553222,-28.442250,
+pnct_c:b6b1ef20-0ab9-414e-b71e-eeb42b59dbeb,pnct_continua,1,243,2024,27226.84,8673,Referencial,Federal,AL,104,104,27.67,c01,1,,-35.814958,-9.490936,
+pnct_c:b71c1527-fd7a-4b86-b85b-8ffafc0cade2,pnct_continua,1,365,2024,14882.45,7183,Referencial,Federal,PR,376,376,5.41,c01,1,,-50.415389,-24.913056,
+pnct_c:b7b4d26f-cd7d-417d-9236-3db7559fc38e,pnct_continua,3,147,2024,1357.32,20081,Referencial,Estadual,MG,496,496,6.87,c01,1,,-44.534597,-18.150969,
+pnct_c:b7d8dbab-4476-4fab-8ee7-1080382f3e19,pnct_continua,1,338,2024,3091.07,8294,Referencial,Federal,RR,174,174,0.55,c01,1,,-60.879671,2.518471,
+pnct_c:ba3feee3-61e4-44dd-932d-07ebec19361b,pnct_continua,1,247,2024,23361.85,19442,-,Federal,MG,381,381,25.14,c01,0,link_nao_referencial,-45.841881,-22.180850,
+pnct_c:ba93a36e-bb74-46cf-a4f4-ad848461c7a9,pnct_continua,1,290,2024,2038.07,5979,Referencial,Federal,PB,412,412,0.81,c01,1,,-36.598383,-7.451914,
+pnct_c:bad4e77a-cda1-4b4c-a0bb-55cbcbab46d0,pnct_continua,1,364,2024,7746.13,7029,Referencial,Federal,PR,277,277,2.50,c01,1,,-52.450417,-25.367972,
+pnct_c:bb2deb6e-746b-4d33-a302-f1e20efcbf10,pnct_continua,3,152,2024,4991.56,4467,Referencial,Federal,SC,153,153,1.19,c01,1,,-51.816306,-26.934889,
+pnct_c:bb39a24c-0e6d-4319-bf9b-ac7d25a42788,pnct_continua,1,295,2024,2851.00,6498,Referencial,Federal,PI,343,343,7.50,c01,1,,-41.784639,-4.162556,
+pnct_c:bcb3b03d-8f54-43d7-ae79-69ef103f9269,pnct_continua,1,283,2024,5076.14,17492,-,Federal,MG,116,116;342,2.19,c01,0,link_nao_referencial,-41.503167,-17.761219,
+pnct_c:bce346e0-c3b1-424f-9693-2c28a05fdba9,pnct_continua,1,340,2024,5695.50,20058,Referencial,Federal,MG,494,494,2.84,c01,1,,-44.921419,-20.264247,
+pnct_c:bf8dec9e-4edb-45f4-916a-38d2ed7222a1,pnct_continua,1,287,2024,2778.70,28797,Referencial,Federal,PI,316,316,3.64,c01,1,,-41.749711,-6.437378,
+pnct_c:bfc5f45d-3365-4a77-89ec-f31592277463,pnct_continua,1,267,2024,34662.01,33011,Referencial,Federal,RN,101,101,7.88,c01,1,,-35.264942,-5.960708,
+pnct_c:bfd2bc23-1b9a-429c-a534-94836ddd5bbe,pnct_continua,3,171,2024,5638.82,18376,Referencial,Federal,MG,153,153;262;364,1.47,c01,1,,-48.963603,-19.845031,
+pnct_c:c07d871a-00ad-435d-8bd4-4c2106df11f9,pnct_continua,1,308,2024,1360.61,10671,Referencial,Federal,BA,420,420,1.93,c01,1,,-39.927583,-13.432675,
+pnct_c:c083d074-88db-459a-a12f-45043e8418c5,pnct_continua,3,223,2024,43323.17,31391,Referencial,Federal,RJ,040,040,3.04,c01,1,,-43.286803,-22.625178,
+pnct_c:c0f513bb-3e29-4ee3-979d-1af641df1bf3,pnct_continua,3,217,2024,19029.36,19499,Referencial,Federal,MG,381,381,10.13,c01,1,,-43.789625,-19.809408,
+pnct_c:c286af1d-9191-4e0a-b63a-2a881b7a14a4,pnct_continua,1,256,2024,31721.44,3654,Referencial,Federal,SP,116,116,4.53,c01,1,,-46.187603,-23.352031,
+pnct_c:c3472d22-0d3f-4bf1-af26-76f8bc0b0537,pnct_continua,1,336,2024,14183.09,36216,Referencial,Federal,SC,282,282;480,7.71,c01,1,,-52.469892,-26.909227,
+pnct_c:c43b94c7-29e7-498d-8545-a6f70286f9c1,pnct_continua,1,363,2024,2632.09,35482,Referencial,Federal,RS,290,290,5.92,c01,1,,-55.634250,-29.861139,
+pnct_c:c4783e4d-4574-475f-a2b0-d0b76f89bff8,pnct_continua,3,189,2024,3002.56,3164,Referencial,Federal,GO,080,080,2.83,c01,1,,-48.230261,-15.472433,
+pnct_c:c4a3f126-44ef-42a8-a14e-1a1d8acca788,pnct_continua,1,272,2024,36794.18,2467,Não Simulável,Federal,MG,262,262,27.97,c01,0,link_nao_referencial,-44.299736,-19.972717,
+pnct_c:c59fff40-4f39-484a-a2ac-88ad4f6bb7dc,pnct_continua,3,218,2024,8025.51,14230,Referencial,Federal,ES,101,101,1.11,c01,1,,-39.867081,-18.670122,
+pnct_c:c5dea4a7-0c9f-44f2-ac5d-a6898916e4ec,pnct_continua,1,285,2024,9432.16,28755,Referencial,Federal,SE,235,235,8.49,c01,1,,-37.172669,-10.867303,
+pnct_c:c606e53b-3bb1-4e04-a714-ac78bcf2ed35,pnct_continua,3,229,2024,4075.21,19346,Referencial,Federal,MG,365,365,8.30,c01,1,,-49.086417,-18.879269,
+pnct_c:c666075d-77dd-475c-9fb7-9595c6a900a2,pnct_continua,1,364,2024,19233.01,28943,Referencial,Estadual,SC,486,486,20.76,c01,1,,-48.808361,-26.987722,
+pnct_c:c68330be-bbe5-401f-a5d2-45cff30a5c43,pnct_continua,1,344,2024,478.46,9277,Não Pavimentada,Federal,BA,235,235,0.20,c01,0,link_nao_referencial,-42.312956,-9.623839,
+pnct_c:c7771417-040f-4c77-9248-59f43a1e7f02,pnct_continua,1,287,2024,8289.04,32002,Referencial,Federal,RJ,493,493,27.87,c01,1,,-43.811828,-22.853675,
+pnct_c:c7e84d29-273a-4b37-a604-7a347265085b,pnct_continua,1,265,2024,1057.28,37057,Referencial,Federal,TO,242,242,3.80,c01,1,,-48.529642,-12.100486,
+pnct_c:c849f92e-b7ba-4cf6-a947-70353d912703,pnct_continua,3,164,2024,5625.18,8661,Referencial,Federal,AL,101,101,4.70,c01,1,,-35.674092,-8.977131,
+pnct_c:ca7e9258-ab77-4ed2-8abd-f8c9ae2fea9d,pnct_continua,1,363,2024,45590.63,32242,Referencial,Federal,SC,101,101,8.31,c01,1,,-48.907389,-26.169889,
+pnct_c:caa0ab68-6c86-4a8c-9b65-ffa0bf344a38,pnct_continua,1,361,2024,79718.57,30159,Referencial,Federal,SC,101,101,3.78,c01,1,,-48.600000,-27.079139,
+pnct_c:cbcd3d3e-8869-4eee-8586-88f79ac058e1,pnct_continua,1,315,2024,1695.10,33767,Referencial,Federal,RN,405,405,3.34,c01,1,,-37.955361,-5.817561,
+pnct_c:cc3a6994-0aff-4a24-a6da-42e29f46bca5,pnct_continua,3,219,2024,1515.91,37273,Referencial,Federal,BA,116,116,9.99,c01,1,,-39.168531,-9.902550,
+pnct_c:cc4b15ac-2a54-47bb-b9f4-58b09aea6dac,pnct_continua,1,241,2024,17943.51,19893,Referencial,Federal,SE,101,101;349,11.56,c01,1,,-37.140444,-10.803111,
+pnct_c:cca3ce65-8eb6-4dbb-80e7-b5a2d8945e4e,pnct_continua,1,362,2024,2912.56,36323,Referencial,Federal,RS,468,468,6.68,c01,1,,-53.639444,-27.764389,
+pnct_c:cd6853b3-99a7-4234-8e73-5c5395fd43e4,pnct_continua,1,301,2024,5970.86,29934,Referencial,Federal,RJ,356,356,3.27,c01,1,,-41.996342,-21.176706,
+pnct_c:ce40690d-cd1e-434a-9947-15ff319e9a26,pnct_continua,1,335,2024,1741.70,28226,Referencial,Estadual,PE,604,122,8.92,c01,1,,-40.333417,-8.256333,
+pnct_c:ceedaf87-1286-4382-9f8e-f6377344ff26,pnct_continua,1,299,2024,6144.59,34759,Referencial,Federal,SC,158,158,8.63,c01,1,,-53.164833,-26.874500,
+pnct_c:cfe8c2ee-3e8b-4f74-b079-59434bb1ed9a,pnct_continua,3,198,2024,12771.09,9656,Referencial,Federal,BA,101,101;110,1.42,c01,1,,-38.412504,-12.160285,
+pnct_c:d032ffc8-694f-4649-bc4c-02bcd84c6292,pnct_continua,1,268,2024,6320.27,7021,Referencial,Federal,PR,476,476,2.28,c01,1,,-50.302194,-25.892083,
+pnct_c:d093c084-5091-4420-be1f-38d333e5b233,pnct_continua,3,217,2024,6719.55,1296,Referencial,Federal,AL,101,101,6.29,c01,1,,-36.740047,-10.117997,
+pnct_c:d260d49b-5922-42a3-a32b-2a09fd54d97f,pnct_continua,1,335,2024,4944.15,19898,Referencial,Estadual,MG,452,452,5.92,c01,1,,-47.606817,-19.289814,
+pnct_c:d2b4e2e7-e4eb-4189-bb81-49e04ea2eb77,pnct_continua,3,197,2024,4310.56,15876,Referencial,Federal,GO,153,153;414,8.89,c01,1,,-49.136000,-13.469528,
+pnct_c:d3960e9e-192b-4fb7-985d-de46eaf44e10,pnct_continua,1,325,2024,6364.22,14500,Referencial,Federal,GO,040,040;050,6.13,c01,1,,-47.692703,-16.699408,
+pnct_c:d3b2ed24-523a-43b5-8538-9a3a731d8ffa,pnct_continua,3,130,2024,38856.78,31470,Referencial,Federal,RJ,101,101,16.93,c01,1,,-43.724461,-22.881661,
+pnct_c:d425210a-5520-49e8-acfe-e3beed205d4c,pnct_continua,1,294,2024,3316.87,33135,Referencial,Federal,RN,110,110,9.13,c01,1,,-37.292336,-5.180933,
+pnct_c:d479bbb6-c3d8-4072-a27b-04d416cd3664,pnct_continua,1,352,2024,834.24,3961,-,Estadual,MG,120,120,0.05,c01,0,link_nao_referencial,-42.937203,-20.192397,
+pnct_c:d5029cf8-f595-49ad-ac8f-ff150c736bbf,pnct_continua,1,351,2024,4106.60,18121,Referencial,Estadual,MG,120,120,6.50,c01,1,,-42.869483,-20.603336,
+pnct_c:d5651b8f-ce9a-4c2e-a62a-71933ddb24dc,pnct_continua,1,249,2024,3630.87,9833,Referencial,Federal,MG,040,040,6.94,c01,1,,-46.135950,-17.791831,
+pnct_c:d6075069-c6b4-4696-95b9-31ba0c7f6e3c,pnct_continua,1,244,2024,2914.65,15584,Referencial,Federal,GO,070,070,0.44,c01,1,,-51.368719,-15.941056,
+pnct_c:d7d157e8-7c70-4858-ba12-4b2a43ee578c,pnct_continua,1,296,2024,22962.14,29287,Referencial,Federal,PR,116,116,3.54,c01,1,,-48.743722,-25.107972,
+pnct_c:d7f71261-be37-4020-886b-fc72c9a67248,pnct_continua,1,363,2024,24346.62,29815,Referencial,Federal,PR,277,277,6.45,c01,1,,-53.529694,-25.007333,
+pnct_c:d8883184-5427-4bba-bee5-afc11041ee83,pnct_continua,1,306,2024,5391.21,8955,Referencial,Federal,AL,316,316,5.24,c01,1,,-36.335617,-9.578914,
+pnct_c:d92b8fe5-2069-4167-a9cd-ca34d77752d5,pnct_continua,1,316,2024,5595.26,9642,Referencial,Federal,BA,101,101,4.04,c01,1,,-39.310047,-14.756550,
+pnct_c:da0da532-2204-45e9-95bb-8bba10386ac0,pnct_continua,1,343,2024,1103.06,5023,Referencial,Federal,MS,267,267,12.70,c01,1,,-56.036250,-21.412944,
+pnct_c:daedb42d-e05d-4611-bf1f-75ee7055e34b,pnct_continua,1,344,2024,3653.35,6458,Referencial,Federal,PE,232,232,2.44,c01,1,,-39.082875,-8.051119,
+pnct_c:dc828ca7-abde-49a6-9937-1e2ec703f383,pnct_continua,1,265,2024,40427.99,29290,Referencial,Federal,PR,116,116,3.07,c01,1,,-49.120833,-25.501472,
+pnct_c:de112592-eb2f-4f8a-96d9-4673404b883b,pnct_continua,1,363,2024,5268.53,34634,Referencial,Federal,SC,116,116,1.01,c01,1,,-50.488806,-27.959389,
+pnct_c:de1a8923-b09b-4765-8ce7-ff31fc8fb873,pnct_continua,1,329,2024,5435.04,15880,Referencial,Federal,GO,414,414,1.18,c01,1,,-48.852733,-16.087960,
+pnct_c:de96d506-c5c9-4e8f-889b-98e6ed9038b8,pnct_continua,1,340,2024,2900.04,17578,Referencial,Federal,MA,135,135,1.39,c01,1,,-44.330464,-4.697603,
+pnct_c:e28203a9-632f-4b2c-b663-1df4dbad4af0,pnct_continua,1,344,2024,4413.96,19019,Referencial,Federal,MG,267,267;354;383,7.26,c01,1,,-44.843681,-21.932969,
+pnct_c:e286783e-a037-4d8a-bc67-43c2daba52ff,pnct_continua,1,305,2024,11974.36,16594,Referencial,Federal,SC,282,282;475,1.65,c01,1,,-50.248611,-27.781444,
+pnct_c:e3101603-99b0-44b2-a657-50418a799dab,pnct_continua,1,339,2024,4816.90,3130,Referencial,Federal,ES,482,482,1.96,c01,1,,-41.463767,-20.751756,
+pnct_c:e3406c16-0604-41a1-a5ec-e1e54a86a6d1,pnct_continua,3,208,2024,3066.47,3635,Referencial,Federal,GO,452,452,5.67,c01,1,,-50.471528,-17.968666,
+pnct_c:e518daaa-1c6d-4f8e-a74f-5d8d06ca555e,pnct_continua,3,131,2024,2548.03,37305,Referencial,Federal,PA,163,163,7.79,c01,1,,-54.962922,-8.841639,
+pnct_c:e51ab269-1ade-4421-bcb1-fdbff1bf42b2,pnct_continua,1,337,2024,8007.82,33385,Referencial,Federal,RN,226,226,6.23,c01,1,,-35.495881,-5.893111,
+pnct_c:e5f7ff1b-ea73-49de-a90c-02326614d0ac,pnct_continua,1,315,2024,4462.36,18872,Referencial,Federal,MG,262,262,5.95,c01,1,,-46.461236,-19.585102,
+pnct_c:e60d991e-3b0c-46c5-9aaf-0259de1069b1,pnct_continua,1,260,2024,14225.34,32681,Referencial,Federal,RS,116,116,8.36,c01,1,,-51.114778,-29.599500,
+pnct_c:e74d7fa8-93a7-40bb-b57b-bc07e9c6cca0,pnct_continua,3,132,2024,11032.84,18375,Referencial,Federal,MG,153,153,19.41,c01,1,,-49.059753,-18.873961,
+pnct_c:e80493fa-bddb-4013-b208-cb2691e26c55,pnct_continua,1,347,2024,3109.20,35240,Referencial,Federal,RS,158,158,3.90,c01,1,,-54.995222,-30.308889,
+pnct_c:e8068895-d463-4dd3-9c1b-8ec4286d22d0,pnct_continua,4,30,2024,5602.00,11795,Referencial,Federal,CE,116,116,7.66,c01,1,,-38.025972,-4.873306,
+pnct_c:e848ab18-a913-404d-b8cf-42f8e7847011,pnct_continua,1,291,2024,2857.57,18330,Referencial,Federal,MG,365,365,1.48,c01,1,,-45.760750,-18.152289,
+pnct_c:e8b028cb-66a8-45fd-81c0-27fdf1514886,pnct_continua,1,283,2024,1138.14,2364,Referencial,Federal,CE,230,230,3.48,c01,1,,-39.127361,-6.755114,
+pnct_c:e9691372-8613-4aab-872a-c22c680f2317,pnct_continua,1,281,2024,5732.42,27698,Referencial,Federal,PE,232,232,2.32,c01,1,,-37.247031,-8.385178,
+pnct_c:eb2811b3-0d98-4a35-8e89-6a76c33b31bd,pnct_continua,3,174,2024,42471.02,7509,Referencial,Federal,RJ,101,101,17.23,c01,1,,-42.662503,-22.708019,
+pnct_c:ecf73513-82f5-407b-aefc-d73cff1fb81a,pnct_continua,3,147,2024,12127.65,15431,Referencial,Federal,GO,060,060,6.81,c01,1,,-49.594811,-16.854781,
+pnct_c:ef5e143e-8121-4810-b43d-bfa8a3ad4b53,pnct_continua,1,345,2024,2531.12,16674,Referencial,Federal,MG,259,259,3.88,c01,1,,-41.500278,-19.103417,
+pnct_c:efd016b0-b411-4350-80cd-e8435085f954,pnct_continua,1,245,2024,5067.94,18859,Referencial,Federal,MG,262,262,4.14,c01,1,,-42.631500,-20.230411,
+pnct_c:f08a90bf-e98d-478b-aee8-e93b6f2b4fe4,pnct_continua,1,364,2024,2340.03,7324,Referencial,Federal,PR,487,487,4.50,c01,1,,-52.894028,-23.860583,
+pnct_c:f0ea0a51-b9d8-44a2-bba4-d0451f6626de,pnct_continua,3,133,2024,4729.87,23978,Referencial,Federal,MT,364,364,12.68,c01,1,,-54.514608,-16.589083,
+pnct_c:f128d605-3695-44f5-ba6d-d34bd995674d,pnct_continua,3,232,2024,29909.97,10638,Referencial,Federal,BA,324,324;420,36.99,c01,1,,-38.504231,-12.601111,
+pnct_c:f1c4682a-4002-46ae-b343-b5dd824e07f6,pnct_continua,1,258,2024,2774.65,37432,Referencial,Federal,AL,316,316,6.89,c01,1,,-37.028464,-9.393161,
+pnct_c:f2070872-aba9-4715-90a2-65fcdf27073d,pnct_continua,1,256,2024,9947.80,36933,Não Simulável,Federal,TO,153,153,10.24,c01,0,link_nao_referencial,-48.249189,-7.223497,
+pnct_c:f2ad1416-8c47-4a45-8f01-5dd950fd6384,pnct_continua,1,363,2024,8487.06,13241,Referencial,Federal,SC,280,280,3.16,c01,1,,-49.795639,-26.199361,
+pnct_c:f2d36575-8089-4031-8af0-7f1abcb40215,pnct_continua,1,261,2024,4014.99,3175,Referencial,Federal,GO,070,070,6.33,c01,1,,-48.464861,-15.772639,
+pnct_c:f31c5dd2-0c61-4159-9004-d7e9d4e4e415,pnct_continua,1,336,2024,10252.91,15184,Referencial,Federal,GO,020,020;030,2.58,c01,1,,-47.234911,-15.568575,
+pnct_c:f4e5b60d-7917-42f3-9a72-094657ab3c3b,pnct_continua,1,336,2024,7308.01,18463,Referencial,Federal,MG,381,381,18.66,c01,1,,-42.057589,-18.940136,
+pnct_c:f5c00fa4-f6c8-44ea-afd8-2f3fa34559de,pnct_continua,1,258,2024,5905.96,11858,Referencial,Federal,CE,020,020,1.74,c01,1,,-38.706111,-3.791944,
+pnct_c:f6b46e9f-c4f9-4d8a-875c-7edfc1bbef92,pnct_continua,1,285,2024,1226.16,10190,Referencial,Federal,BA,135,135,5.55,c01,1,,-44.644603,-13.304119,
+pnct_c:f733054f-cc0d-439c-807d-e093e67c3043,pnct_continua,1,262,2024,2260.16,37295,Referencial,Federal,MT,158,158,9.08,c01,1,,-52.221753,-15.078808,
+pnct_c:f74054a4-e4e6-4fc1-a7fe-8adab02bdbac,pnct_continua,1,250,2024,4938.58,22130,Referencial,Federal,MS,376,376,5.47,c01,1,,-54.659833,-22.231889,
+pnct_c:fa09c670-a94e-469d-ab97-61a95de67288,pnct_continua,1,317,2024,4536.91,36951,Referencial,Federal,TO,153,153,24.29,c01,1,,-49.165847,-12.148836,
+pnct_c:fb3eae33-ce6e-4328-b444-8b9a69fcbca7,pnct_continua,3,137,2024,35076.27,30244,-,Federal,PR,376,376,2.62,c01,0,link_nao_referencial,-49.113583,-25.831472,
+pnct_c:fcd90ac4-5482-41db-a255-1fb6de2114ce,pnct_continua,4,100,2024,6418.06,4799,Referencial,Federal,MS,163,163,13.01,c01,1,,-54.668158,-22.176239,
+pnct_c:fe43a3a9-ee76-48e7-8665-1d1b3088e976,pnct_continua,1,339,2024,6081.87,33565,Referencial,Federal,RN,304,304,4.21,c01,1,,-35.510150,-5.885469,
+pnct_c:fe6c8f86-7326-4ca8-a83c-695995039947,pnct_continua,1,351,2024,11531.99,27849,Referencial,Federal,PR,277,277;373,2.58,c01,1,,-51.674278,-25.415083,
+pnct_c:ff56f1ea-e0b5-411b-aa80-8717e8cfee7a,pnct_continua,1,251,2024,2736.30,17998,Referencial,Federal,MG,265,265,3.02,c01,1,,-44.726128,-21.296136,
+pnct_c:ffa8f2ed-877a-4243-8e58-35d4bcc58cba,pnct_continua,1,345,2024,2759.74,15653,Referencial,Federal,GO,080,080,3.00,c01,1,,-49.167706,-14.649183,
+pnct_k:0edc1990-9966-4275-89d2-642cb8b3ce96:4,pnct_cobertura,5,7,2024,1923.71,17593,Referencial,Estadual,MG,120,120,1.69,c01,1,,-43.073378,-19.350763,
+pnct_k:1016aaea-f9a3-4b7b-9ae0-48ba03fb4c5b:3,pnct_cobertura,5,6,2024,4074.33,36895,Referencial,Estadual,TO,080,,99.70,c01,1,,-48.615237,-10.190052,
+pnct_k:1058953c-03a1-4460-8d9c-bc3758546dde:4,pnct_cobertura,5,6,2024,1103.67,28520,Referencial,Federal,PI,135,135;235,1.40,c01,1,,-45.074996,-9.620647,
+pnct_k:10d8466e-15cc-4577-b8e3-03b4f62c4810:4,pnct_cobertura,5,6,2024,5500.17,26780,Referencial,Estadual,RS,287,287,10.62,c01,1,,-53.328360,-29.716379,
+pnct_k:276cdbd4-9510-4595-80b9-3a6332587d37:4,pnct_cobertura,5,6,2024,4227.33,9705,Referencial,Federal,BA,101,101,2.79,c01,1,,-39.463430,-16.705123,
+pnct_k:28682f8c-4bd4-43b7-b838-4deafbeca13c:4,pnct_cobertura,5,6,2024,2190.67,27122,Referencial,Federal,PE,104,104,0.75,c01,1,,-36.024364,-8.747419,
+pnct_k:2b0e6492-63eb-4eb3-94d5-9b7bac30fc47:4,pnct_cobertura,5,6,2024,1517.83,10213,Referencial,Estadual,BA,142,407,3.18,c01,1,,-41.151719,-14.541984,
+pnct_k:2fc8c3fb-e5f7-4e25-8e12-2d855e477740:4,pnct_cobertura,5,6,2024,4472.00,1305,Referencial,Federal,AL,101,101,3.77,c01,1,,-35.934908,-9.516508,
+pnct_k:33934b0b-8fd2-46e1-a219-5057f185c397:3,pnct_cobertura,5,7,2024,1853.57,23478,Referencial,Federal,PA,230,230,10.37,c01,1,,-55.864689,-4.381402,
+pnct_k:4555bf43-6659-4cea-9e60-cf256cf2bd75:4,pnct_cobertura,5,6,2024,2184.17,12174,Referencial,Federal,CE,116,116,2.25,c01,1,,-38.308392,-5.431191,
+pnct_k:46c8e78b-cc36-40f0-a84e-de30e4460f23:3,pnct_cobertura,5,6,2024,14074.00,25686,Referencial,Federal,PB,101,101,10.78,c01,1,,-35.081533,-6.971019,
+pnct_k:5185c4af-5075-4646-9058-c703feba73d5:4,pnct_cobertura,5,6,2024,3319.00,9708,Referencial,Federal,BA,101,101,2.09,c01,1,,-39.517229,-15.801461,
+pnct_k:54ab2012-98ad-41dd-b847-b11a241651fc:4,pnct_cobertura,5,7,2024,4004.14,18754,Referencial,Federal,MG,262,262,6.93,c01,1,,-42.725620,-20.047314,
+pnct_k:5c5b3120-5532-4d25-b865-459d48821537:3,pnct_cobertura,5,6,2024,4131.00,31893,Referencial,Estadual,RJ,186,393,4.94,c01,1,,-42.232970,-21.599888,
+pnct_k:5cbf9768-6788-476c-8474-64873d6ac634:4,pnct_cobertura,5,6,2024,3366.67,1644,Referencial,Federal,BA,101,101;251,1.24,c01,1,,-39.378795,-15.134364,
+pnct_k:5fb7efde-e2cb-4e7f-a2bd-2d7fbf0f737f:4,pnct_cobertura,5,6,2024,1912.17,3644,Referencial,Federal,MA,010,010;230,1.62,c01,1,,-47.456239,-6.949804,
+pnct_k:63207813-f34b-4ef5-8f57-aef3a09fc0ef:4,pnct_cobertura,5,6,2024,5336.00,18834,Referencial,Federal,MG,262,262,1.27,c01,1,,-41.949112,-20.246932,
+pnct_k:633352fc-6805-4a72-b4bb-8b4629d5eecd:4,pnct_cobertura,5,6,2024,1518.67,8128,Referencial,Federal,RN,427,427,0.38,c01,1,,-36.691665,-6.553529,
+pnct_k:679b884d-43db-4250-abf4-9f0c6732d56a:3,pnct_cobertura,5,6,2024,2082.83,23015,-,Federal,MT,158,158,12.14,c01,0,link_nao_referencial,-52.040317,-13.792532,
+pnct_k:6b8c0f3c-a8ba-4ae3-b907-e7de498aec01:4,pnct_cobertura,5,6,2024,3202.00,10739,Referencial,Federal,BA,330,330,4.74,c01,1,,-39.792651,-14.065200,
+pnct_k:72bbb685-530d-45fb-9ec6-bbb46e9d01cc:4,pnct_cobertura,5,7,2024,1686.00,17716,Referencial,Federal,MA,230,230,2.57,c01,1,,-46.712676,-7.426750,
+pnct_k:7ce236a9-0644-42e8-951c-f4884c91a0d2:4,pnct_cobertura,5,7,2024,3667.14,1535,Referencial,Federal,BA,030,030,4.47,c01,1,,-41.805499,-14.260015,
+pnct_k:7df96d8a-5827-42da-a3de-51d0b6983c4b:4,pnct_cobertura,5,6,2024,2662.83,18599,Referencial,Federal,SE,235,235,3.49,c01,1,,-37.655107,-10.498016,
+pnct_k:7e28937c-5f90-4a4a-9a2b-b89d2e0c46f3:4,pnct_cobertura,5,6,2024,20746.50,24234,Referencial,Federal,PB,230,230,8.14,c01,1,,-35.174152,-7.194995,
+pnct_k:7e46bc0e-3d95-44e2-b845-9583140f50a9:4,pnct_cobertura,5,6,2024,1012.17,11845,Referencial,Federal,CE,020,020,3.03,c01,1,,-39.836026,-5.257708,
+pnct_k:7f885007-e437-4fdf-bf45-9f305866fa42:4,pnct_cobertura,5,6,2024,3246.33,30643,-,Estadual,PR,466,466,3.07,c01,0,link_nao_referencial,-51.628945,-24.935854,
+pnct_k:895a4395-d451-4c06-8b18-312eb6ea1b19:4,pnct_cobertura,5,6,2024,2178.50,10567,Referencial,Federal,BA,430,430,2.68,c01,1,,-42.862863,-13.686177,
+pnct_k:8a15431a-bfb8-4798-afbb-33b24af7e87e:4,pnct_cobertura,5,6,2024,10044.50,25301,Referencial,Federal,PE,101,101,11.20,c01,1,,-35.496334,-8.581591,
+pnct_k:8e5afb89-1b94-4b7f-bef9-33c17d8119b2:3,pnct_cobertura,5,6,2024,2618.33,14364,Referencial,Estadual,GO,010,457,2.96,c01,1,,-48.844046,-16.619176,
+pnct_k:8f66578c-88e1-410e-99f5-3ed2b339feec:3,pnct_cobertura,5,7,2024,2096.43,1807,Referencial,Federal,GO,414,414,2.07,c01,1,,-48.676878,-15.643536,
+pnct_k:8fe52aae-c3da-4dca-b2b1-8d520eda7563:4,pnct_cobertura,5,7,2024,3615.71,33152,Referencial,Federal,RS,287,287,0.69,c01,1,,-54.512003,-29.657145,
+pnct_k:aeaf6e9c-b4cf-4612-8124-c09a98db73d1:4,pnct_cobertura,5,6,2024,4357.17,36977,Referencial,Federal,TO,153,153,6.01,c01,1,,-48.317930,-7.339258,
+pnct_k:aecb5051-a58d-445a-b71e-7cd04b5c7a11:4,pnct_cobertura,5,6,2024,5093.83,10824,-,Federal,BA,367,367,2.76,c01,0,link_nao_referencial,-39.354854,-16.388588,
+pnct_k:aefa9552-2676-4a92-9da1-0d7456ba0f81:4,pnct_cobertura,5,6,2024,4807.33,37522,Referencial,Federal,PR,476,476,3.90,c01,1,,-49.144118,-25.283225,
+pnct_k:b0bb94fa-7cf4-4e74-9f12-dc1e4c50256f:4,pnct_cobertura,5,6,2024,5284.17,8899,Referencial,Federal,AL,316,316;424,3.50,c01,1,,-36.059814,-9.503500,
+pnct_k:bb2dc4a2-a5f3-4cb4-b3b7-dbf1d89f10de:3,pnct_cobertura,5,6,2024,2536.17,3265,Referencial,Federal,GO,070,070,4.73,c01,1,,-50.712981,-15.841876,
+pnct_k:bfa15301-30f6-4498-a406-7d539dd9b629:4,pnct_cobertura,5,6,2024,4944.17,31308,Referencial,Federal,RN,226,226,11.26,c01,1,,-35.850939,-6.240486,
+pnct_k:c132428c-acdf-4fd9-bcff-1e5f470d6fc5:3,pnct_cobertura,5,6,2024,4313.67,36366,Referencial,Federal,TO,153,153,3.20,c01,1,,-48.884488,-10.302668,
+pnct_k:c850bcbf-30a9-459c-a7b2-14c7f9e9f6ed:4,pnct_cobertura,5,7,2024,3962.71,18851,Referencial,Federal,MG,262,262,1.39,c01,1,,-42.975337,-19.927828,
+pnct_k:ca07e651-60e7-4672-a6a3-d20445a267d7:4,pnct_cobertura,5,6,2024,2829.50,33392,Referencial,Federal,RN,226,226,1.49,c01,1,,-36.392788,-6.201674,
+pnct_k:ccdedb51-8f6c-48dd-b3e1-369aa80c034c:4,pnct_cobertura,5,6,2024,5477.50,26312,Referencial,Federal,PE,423,423,3.92,c01,1,,-36.290913,-8.594274,
+pnct_k:d4d2b16a-1a60-4eba-8aa3-65ff7089b042:4,pnct_cobertura,5,6,2024,15361.67,24236,Referencial,Federal,PB,230,230;408,14.10,c01,1,,-35.707135,-7.260654,
+pnct_k:e0a60b14-0a1f-49f7-96a3-ee9095bf1271:4,pnct_cobertura,5,6,2024,2083.17,6892,Referencial,Federal,PR,153,153,2.41,c01,1,,-50.245234,-24.096771,
+pnct_k:e3b6ef91-1850-4a17-a0d4-cfbd7f448266:3,pnct_cobertura,5,7,2024,3298.14,31642,Referencial,Federal,RJ,116,116,0.13,c01,1,,-42.763901,-22.009845,
+pnct_k:e8b720a2-d15e-4cbf-b171-a728eaf57007:4,pnct_cobertura,5,6,2024,4320.83,27992,Referencial,Federal,PE,408,408,2.24,c01,1,,-35.252979,-7.646934,
+antt:AUTOPISTA FERNÃO DIAS|2 (Vargem),antt,2,366,2024,38515.72,36542,Referencial,Federal,SP,381,381,49.27,c01,1,,-46.424877,-22.908685,0
+antt:AUTOPISTA FERNÃO DIAS|3 (Cambuí),antt,2,366,2024,25934.95,4440,Referencial,Federal,MG,381,381,21.36,c01,1,,-46.077890,-22.628487,0
+antt:AUTOPISTA FERNÃO DIAS|4 (São Gonçalo),antt,2,366,2024,20974.33,4439,Referencial,Federal,MG,381,381,22.19,c01,1,,-45.631188,-21.970441,0
+antt:AUTOPISTA FERNÃO DIAS|5 (Carmo da Cachoeira),antt,2,366,2024,19898.73,19441,Referencial,Federal,MG,381,381,13.79,c01,1,,-45.240203,-21.545700,0
+antt:AUTOPISTA FERNÃO DIAS|6 (Santo Antônio do Amparo),antt,2,366,2024,17348.70,19329,Referencial,Federal,MG,381,381,30.62,c01,1,,-44.966967,-21.000367,0
+antt:AUTOPISTA FERNÃO DIAS|7 (Carmópolis de Minas),antt,2,366,2024,17118.84,19452,Referencial,Federal,MG,381,381,42.13,c01,1,,-44.701506,-20.591486,0
+antt:AUTOPISTA FERNÃO DIAS|8 (Itatiaiuçu),antt,2,366,2024,19125.98,19456,Referencial,Federal,MG,381,381,42.74,c01,1,,-44.423711,-20.268346,0
+antt:AUTOPISTA FLUMINENSE|Casimiro de Abreu,antt,2,366,2024,19786.37,31488,Referencial,Federal,RJ,101,101,78.21,c01,1,,-42.088519,-22.476441,0
+antt:AUTOPISTA FLUMINENSE|Conselheiro Josino,antt,2,366,2024,6965.06,7517,Referencial,Federal,RJ,101,101,25.43,c01,1,,-41.331597,-21.552594,0
+antt:AUTOPISTA FLUMINENSE|Rio Bonito,antt,2,366,2024,18274.60,31489,Referencial,Federal,RJ,101,101,57.23,c01,1,,-42.539855,-22.687469,0
+antt:AUTOPISTA FLUMINENSE|Serrinha,antt,2,366,2024,12757.11,31505,Referencial,Federal,RJ,101,101,81.18,c01,1,,-41.685157,-22.049750,0
+antt:AUTOPISTA LITORAL SUL|P1,antt,2,366,2024,35676.21,6894,Referencial,Federal,PR,376,376,9.22,c01,1,,-49.129655,-25.747708,0
+antt:AUTOPISTA LITORAL SUL|P2,antt,2,366,2024,32592.40,34389,Referencial,Federal,SC,101,101;376,33.33,c01,1,,-48.881469,-25.991898,0
+antt:AUTOPISTA LITORAL SUL|P3,antt,2,366,2024,43190.15,32095,Referencial,Federal,SC,101,101,68.61,c01,1,,-48.722079,-26.591635,0
+antt:AUTOPISTA LITORAL SUL|P4,antt,2,366,2024,51258.93,30157,Não Simulável,Federal,SC,101,101,8.70,c01,0,link_nao_referencial,-48.612362,-27.185065,0
+antt:AUTOPISTA LITORAL SUL|P5,antt,2,366,2024,28933.20,34428,Referencial,Federal,SC,101,101,10.45,c01,1,,-48.647677,-27.885105,0
+antt:AUTOPISTA PLANALTO SUL|FAZENDA RIO GRANDE,antt,2,366,2024,14480.41,29291,Referencial,Federal,PR,116,116,22.02,c01,1,,-49.318037,-25.713458,0
+antt:AUTOPISTA PLANALTO SUL|MONTE CASTELO,antt,2,366,2024,5380.88,1567,Referencial,Federal,SC,116,116,25.45,c01,1,,-50.221795,-26.570363,0
+antt:AUTOPISTA PLANALTO SUL|RIO NEGRO,antt,2,366,2024,7073.77,29293,Referencial,Federal,PR,116,116,4.11,c01,1,,-49.739911,-26.070580,0
+antt:AUTOPISTA REGIS BITTENCOURT|Barra do Turvo,antt,2,366,2024,22630.25,8478,Referencial,Federal,SP,116,116,15.77,c01,1,,-48.412000,-24.964044,0
+antt:AUTOPISTA REGIS BITTENCOURT|Cajati,antt,2,366,2024,26912.46,8478,Referencial,Federal,SP,116,116,52.69,c01,0,perdeu_desempate_id,-48.082580,-24.722483,0
+antt:AUTOPISTA REGIS BITTENCOURT|Campina Grande do Sul,antt,2,366,2024,25055.90,6858,Referencial,Federal,PR,116,116,37.38,c01,1,,-48.933841,-25.289252,0
+antt:AUTOPISTA REGIS BITTENCOURT|Juquiá,antt,2,366,2024,27239.10,34367,Referencial,Federal,SP,116,116;478,13.42,c01,1,,-47.722391,-24.389325,0
+antt:AUTOPISTA REGIS BITTENCOURT|Miracatu,antt,2,366,2024,24104.40,34369,Referencial,Federal,SP,116,116,24.78,c01,1,,-47.326280,-24.157869,0
+antt:AUTOPISTA REGIS BITTENCOURT|São Lourenço da Serra,antt,2,366,2024,30820.52,8526,Referencial,Federal,SP,116,116,100.29,c01,1,,-46.913922,-23.787647,0
+antt:CONCEBRA|P1 ALEXÂNIA,antt,2,366,2024,16424.92,3227,Referencial,Federal,GO,060,060,18.81,c01,1,,-48.589240,-16.115707,0
+antt:CONCEBRA|P10 PERDIZES,antt,2,366,2024,3159.95,18870,Referencial,Federal,MG,262,262,3.91,c01,1,,-47.346547,-19.617614,0
+antt:CONCEBRA|P11 CAMPO FLORIDO,antt,2,366,2024,2172.29,4257,Referencial,Federal,MG,262,262,4.54,c01,1,,-48.458219,-19.776951,0
+antt:CONCEBRA|P2 GOIANÁPOLIS,antt,2,366,2024,32340.83,15468,Referencial,Federal,GO,060,060;153,39.92,c01,1,,-49.019137,-16.438631,0
+antt:CONCEBRA|P3 PROF JAMIL,antt,2,366,2024,13279.51,3313,-,Federal,GO,153,153,3.52,c01,0,link_nao_referencial,-49.212582,-17.163180,0
+antt:CONCEBRA|P4 ITUMBIARA,antt,2,366,2024,9977.71,3309,Referencial,Federal,GO,153,153,2.63,c01,1,,-49.245811,-18.268544,0
+antt:CONCEBRA|P5 PRATA,antt,2,366,2024,5694.54,18378,Referencial,Federal,MG,153,153;464,3.59,c01,1,,-48.871046,-19.471586,0
+antt:CONCEBRA|P6 FRONTEIRA,antt,2,366,2024,4751.13,37240,Referencial,Federal,MG,153,153;262,11.55,c01,1,,-49.110488,-20.142521,0
+antt:CONCEBRA|P7 FLORESTAL,antt,2,366,2024,11907.76,18827,Referencial,Federal,MG,262,262,20.42,c01,1,,-44.506725,-19.909615,0
+antt:CONCEBRA|P8 LUZ,antt,2,366,2024,5743.25,4296,Referencial,Federal,MG,262,262,3.91,c01,1,,-45.584630,-19.788259,0
+antt:CONCEBRA|P9 CAMPOS ALTOS,antt,2,366,2024,4394.94,18873,Referencial,Federal,MG,262,262,18.21,c01,1,,-46.240088,-19.647341,0
+antt:CRO|P1,antt,2,366,2024,4874.54,23132,Referencial,Federal,MT,163,163,2.93,c01,1,,-54.758685,-17.219391,0
+antt:CRO|P7,antt,2,366,2024,7674.83,21927,Referencial,Federal,MT,163,163,2.90,c01,1,,-56.093419,-13.919520,0
+antt:CRO|P8,antt,2,366,2024,7973.32,21931,Referencial,Federal,MT,163,163,1.54,c01,1,,-56.022777,-13.265990,0
+antt:CRO|P9,antt,2,366,2024,11745.76,21907,Referencial,Federal,MT,163,163,1.71,c01,1,,-55.653798,-12.441635,0
+antt:ECO050|ARAGUARI I,antt,2,366,2024,7564.90,3887,Referencial,Federal,MG,050,050,14.05,c01,1,,-48.045546,-18.537594,0
+antt:ECO050|ARAGUARI II,antt,2,366,2024,18037.06,12665,Referencial,Federal,MG,050,050,4.04,c01,1,,-48.234378,-18.749143,0
+antt:ECO050|CAMPO ALEGRE,antt,2,366,2024,4877.30,14547,Referencial,Federal,GO,050,050,20.80,c01,1,,-47.749429,-17.771615,0
+antt:ECO050|DELTA,antt,2,366,2024,17309.43,16177,Referencial,Federal,MG,050,050;464,1.58,c01,1,,-47.829868,-19.914722,0
+antt:ECO050|IPAMERI,antt,2,366,2024,5639.76,15320,Referencial,Federal,GO,050,050,0.01,c01,1,,-47.721537,-17.121987,0
+antt:ECO050|UBERABA,antt,2,366,2024,14969.76,12505,Referencial,Federal,MG,050,050,3.65,c01,1,,-48.157641,-19.180063,0
+antt:ECOSUL|Praça Capão Seco,antt,2,366,2024,11750.02,35975,Referencial,Federal,RS,392,392;471,20.18,c01,0,perdeu_maior_prioridade,-52.326177,-31.851958,0
+antt:ECOSUL|Praça Cristal,antt,2,366,2024,6783.07,32694,Referencial,Federal,RS,116,116,8.90,c01,1,,-52.049430,-31.026386,0
+antt:ECOSUL|Praça Glória,antt,2,366,2024,3991.93,35988,Referencial,Federal,RS,392,392;471,1.96,c01,1,,-52.640644,-31.449786,0
+antt:ECOSUL|Praça Pavão,antt,2,366,2024,3248.64,34960,Referencial,Federal,RS,116,116,3.46,c01,1,,-52.526711,-31.820075,0
+antt:ECOSUL|Praça Retiro,antt,2,366,2024,8394.33,37278,Referencial,Federal,RS,116,116,9.40,c01,1,,-52.318116,-31.625261,0
+antt:ECOVIAS CAPIXABA|P1 - Pedro Canário,antt,2,366,2024,5148.58,2863,Referencial,Federal,ES,101,101,0.25,c01,1,,-39.922116,-18.184708,0
+antt:ECOVIAS CAPIXABA|P2 - São Mateus,antt,2,366,2024,9247.67,2870,Referencial,Federal,ES,101,101,7.29,c01,1,,-39.938705,-18.863974,0
+antt:ECOVIAS CAPIXABA|P3 - Aracruz,antt,2,366,2024,11448.19,2934,Referencial,Federal,ES,101,101,6.11,c01,1,,-40.177621,-19.563099,0
+antt:ECOVIAS CAPIXABA|P4 - Serra,antt,2,366,2024,19614.26,2933,Referencial,Federal,ES,101,101,16.32,c01,0,perdeu_maior_prioridade,-40.396624,-20.032565,0
+antt:ECOVIAS CAPIXABA|P5 - Guarapari,antt,2,366,2024,13646.51,2929,Referencial,Federal,ES,101,101,5.35,c01,1,,-40.478609,-20.519316,0
+antt:ECOVIAS CAPIXABA|P6 - Itapemirim,antt,2,366,2024,14958.33,2843,Referencial,Federal,ES,101,101,2.43,c01,1,,-40.966118,-20.878586,0
+antt:ECOVIAS CAPIXABA|P7 - Mimoso do Sul,antt,2,366,2024,9005.57,2849,Referencial,Federal,ES,101,101,7.61,c01,1,,-41.280614,-21.158397,0
+antt:ECOVIAS DO ARAGUAIA|P1 - Aliança do Tocantins,antt,2,366,2024,6022.63,36928,Referencial,Federal,TO,153,153,1.53,c01,1,,-48.990283,-11.446100,0
+antt:ECOVIAS DO ARAGUAIA|P2 - Alvorada,antt,2,366,2024,5188.89,36951,Referencial,Federal,TO,153,153,81.89,c01,0,perdeu_maior_prioridade,-49.150000,-12.340000,0
+antt:ECOVIAS DO ARAGUAIA|P3 - Porangatu,antt,2,366,2024,4476.86,15019,Referencial,Federal,GO,153,153,2.92,c01,1,,-49.133122,-12.943414,0
+antt:ECOVIAS DO ARAGUAIA|P4 - Estrela do Norte,antt,2,366,2024,5918.40,15871,Referencial,Federal,GO,153,153,2.50,c01,1,,-49.034842,-13.791358,0
+antt:ECOVIAS DO ARAGUAIA|P5 - Campinorte,antt,2,366,2024,8271.25,15016,Referencial,Federal,GO,153,153,8.49,c01,1,,-49.158264,-14.372969,0
+antt:ECOVIAS DO ARAGUAIA|P6 - Hidrolina,antt,2,366,2024,5424.43,14991,Referencial,Federal,GO,153,153,3.01,c01,1,,-49.284164,-14.799372,0
+antt:ECOVIAS DO ARAGUAIA|P7 - Jaraguá,antt,2,366,2024,9784.38,3234,Referencial,Federal,GO,153,153,6.92,c01,1,,-49.281722,-15.827072,0
+antt:ECOVIAS DO ARAGUAIA|P8 - Santa Rita do Novo Destino,antt,2,366,2024,2754.78,15653,Referencial,Federal,GO,080,080,10.85,c01,0,perdeu_maior_prioridade,-49.042442,-14.814189,0
+antt:ECOVIAS DO ARAGUAIA|P9 - Corumbá de Goiás,antt,2,366,2024,3618.70,10127,Referencial,Federal,GO,414,414,3.27,c01,1,,-48.840289,-16.001028,0
+antt:ECOVIAS DO CERRADO|P1 - UBERLÂNDIA,antt,2,366,2024,14689.45,4406,-,Federal,MG,365,365;452,4.19,c01,0,link_nao_referencial,-48.500378,-18.879714,0
+antt:ECOVIAS DO CERRADO|P3 - ITUIUTABA,antt,2,366,2024,3540.13,19333,Referencial,Federal,MG,365,365,6.66,c01,1,,-49.604914,-18.961722,0
+antt:ECOVIAS DO CERRADO|P4 - SANTA VITÓRIA,antt,2,366,2024,2294.93,4278,Referencial,Federal,MG,365,365,23.91,c01,1,,-50.224138,-18.912533,0
+antt:ECOVIAS DO CERRADO|P6 - CACHOEIRA ALTA,antt,2,366,2024,3794.84,16714,Referencial,Federal,GO,364,364,5.29,c01,1,,-51.079022,-18.480850,0
+antt:ECOVIAS RIO MINAS|P04 Viúva Graça,antt,2,366,2024,26607.61,29421,Referencial,Federal,RJ,116,116,12.65,c01,1,,-43.716858,-22.716277,0
+antt:ECOVIAS RIO MINAS|P05 Viúva Graça (B),antt,2,366,2024,8324.76,29421,Referencial,Federal,RJ,116,116,98.83,c01,0,perdeu_desempate_id,-43.730252,-22.715213,0
+antt:ECOVIAS RIO MINAS|P06 Itaguaí,antt,2,366,2024,8553.51,32002,Referencial,Federal,RJ,493,493,7.30,c01,0,perdeu_maior_prioridade,-43.805000,-22.820833,0
+antt:ECOVIAS RIO MINAS|P07 Magé,antt,2,366,2024,16841.70,31624,Referencial,Federal,RJ,116,116,13.30,c01,1,,-43.028611,-22.607222,0
+antt:ECOVIAS RIO MINAS|P08 Guapimirim,antt,2,366,2024,14498.08,32005,Referencial,Federal,RJ,493,493,177.66,c01,1,,-42.980000,-22.670000,0
+antt:ECOVIAS RIO MINAS|P09 Leopoldina,antt,2,366,2024,4487.90,18028,Referencial,Federal,MG,116,116,3.37,c01,0,perdeu_maior_prioridade,-42.710277,-21.638611,0
+antt:ECOVIAS RIO MINAS|P10 Laranjal,antt,2,366,2024,5677.54,37235,Referencial,Federal,MG,116,116,17.71,c01,1,,-42.412222,-21.278333,0
+antt:ECOVIAS RIO MINAS|P11 São Francisco do Glória,antt,2,366,2024,4584.14,18037,Referencial,Federal,MG,116,116,2.15,c01,1,,-42.321111,-20.823611,0
+antt:ECOVIAS RIO MINAS|P12 São João do Manhuaçu,antt,2,366,2024,4361.52,4056,Referencial,Federal,MG,116,116,16.16,c01,0,perdeu_maior_prioridade,-42.163055,-20.430277,0
+antt:ECOVIAS RIO MINAS|P13 Santa Bárbara do Leste,antt,2,366,2024,4634.01,4055,Referencial,Federal,MG,116,116,20.31,c01,0,perdeu_maior_prioridade,-42.143611,-19.991666,0
+antt:ECOVIAS RIO MINAS|P14 Inhapim,antt,2,366,2024,6483.83,4072,Referencial,Federal,MG,116,116,31.07,c01,1,,-42.133888,-19.468055,0
+antt:ECOVIAS RIO MINAS|P15 Engenheiro Caldas,antt,2,366,2024,4193.92,3943,Referencial,Federal,MG,116,116,8.00,c01,1,,-41.989444,-19.027777,0
+antt:LITORAL PIONEIRO|P01 SÃO JOSÉ DOS PINHAIS,antt,2,306,2024,19340.16,6744,-,Federal,PR,277,277,85.99,c01,0,link_nao_referencial,-49.040000,-25.550000,0
+antt:LITORAL PIONEIRO|P03 JACAREZINHO,antt,2,306,2024,8599.57,30166,-,Federal,PR,369,369,19.48,c01,0,link_nao_referencial,-49.909722,-23.003888,0
+antt:LITORAL PIONEIRO|P05 CARAMBEÍ,antt,2,306,2024,15145.75,29311,-,Estadual,PR,151,,55.72,c01,0,link_nao_referencial,-50.086388,-24.912222,0
+antt:LITORAL PIONEIRO|P06 JAGUARIAÍVA,antt,2,306,2024,7130.22,29295,-,Estadual,PR,151,,7.94,c01,0,link_nao_referencial,-49.778611,-24.319166,0
+antt:PANTANAL|P1-Mundo Novo,antt,2,366,2024,4191.57,21407,Referencial,Federal,MS,163,163,6.68,c01,1,,-54.329788,-23.865169,0
+antt:PANTANAL|P2-Itaquirai,antt,2,366,2024,5475.03,4938,Referencial,Federal,MS,163,163,6.55,c01,1,,-54.198970,-23.167432,0
+antt:PANTANAL|P3-Caarapó,antt,2,366,2024,6068.37,4941,Referencial,Federal,MS,163,163,6.75,c01,0,perdeu_maior_prioridade,-54.860799,-22.476042,0
+antt:PANTANAL|P4-Rio Brilhante,antt,2,366,2024,6420.07,4952,Referencial,Federal,MS,163,163,6.47,c01,1,,-54.528504,-21.865146,0
+antt:PANTANAL|P5-Campo Grande,antt,2,366,2024,7199.99,4953,Referencial,Federal,MS,163,163,5.99,c01,1,,-54.504644,-20.882783,0
+antt:PANTANAL|P7-São Gabriel,antt,2,366,2024,6337.85,21468,Referencial,Federal,MS,163,163,3.07,c01,0,perdeu_maior_prioridade,-54.496991,-19.473376,0
+antt:PANTANAL|P8-Rio Verde,antt,2,366,2024,4970.89,4936,Referencial,Federal,MS,163,163,2.45,c01,1,,-54.814951,-18.722782,0
+antt:PANTANAL|P9-Sonora,antt,2,366,2024,4268.84,21493,Referencial,Federal,MS,163,163,1.59,c01,1,,-54.750815,-17.766671,0
+antt:RIOSP|Free Flow Itaguaí,antt,2,366,2024,26226.93,30919,Não Simulável,Federal,RJ,101,101,216.99,c01,0,link_nao_referencial,-43.890000,-22.910000,0
+antt:RIOSP|Free Flow Mangaratiba,antt,2,366,2024,9419.54,7514,Referencial,Federal,RJ,101,101,3.36,c01,1,,-44.099135,-23.006320,0
+antt:RIOSP|Free Flow Paraty,antt,2,366,2024,4821.43,37264,Referencial,Federal,RJ,101,101;459,184.01,c01,0,perdeu_maior_prioridade,-44.580000,-23.050000,0
+antt:RODOVIA DO AÇO|BARRA DA PIRAI,antt,2,366,2024,9836.56,29951,Referencial,Federal,RJ,393,393,8.59,c01,1,,-43.919084,-22.485435,0
+antt:RODOVIA DO AÇO|PARAÍBA DO SUL,antt,2,366,2024,6117.64,31984,Referencial,Federal,RJ,393,393,6.64,c01,1,,-43.382139,-22.208911,0
+antt:RODOVIA DO AÇO|SAPUCAIA,antt,2,366,2024,5169.99,7599,Referencial,Federal,RJ,393,393,17.08,c01,1,,-42.861675,-21.962326,0
+antt:TRANSBRASILIANA|P 01,antt,2,366,2024,5525.42,36533,-,Federal,SP,153,153,33.07,c01,0,link_nao_referencial,-49.318055,-20.588611,0
+antt:TRANSBRASILIANA|P 02,antt,2,366,2024,5678.00,36532,-,Federal,SP,153,153,25.85,c01,0,link_nao_referencial,-49.628333,-20.997500,0
+antt:TRANSBRASILIANA|P 03,antt,2,366,2024,2086.35,36369,-,Federal,SP,153,153,69.66,c01,0,link_nao_referencial,-49.808611,-21.710555,0
+antt:TRANSBRASILIANA|P 04,antt,2,366,2024,2603.53,25677,Referencial,Federal,SP,153,153,0.79,c01,0,perdeu_maior_prioridade,-49.898833,-22.336311,0
+antt:VIA 040|P1 - Cristalina,antt,2,244,2024,6187.39,15255,-,Federal,GO,040,040;050,10.53,c01,0,link_nao_referencial,-47.617540,-16.738900,0
+antt:VIA 040|P10 - Lafaiete,antt,2,244,2024,10092.89,9060,Referencial,Federal,MG,040,040,30.38,c01,1,,-43.806680,-20.767020,0
+antt:VIA 040|P11 - Barbacena,antt,2,244,2024,10552.64,17485,Referencial,Federal,MG,040,040,42.12,c01,0,perdeu_maior_prioridade,-43.662240,-21.262710,0
+antt:VIA 040|P2 - Paracatu,antt,2,244,2024,3752.84,11407,Referencial,Federal,MG,040,040,3.29,c01,1,,-47.026240,-17.098310,0
+antt:VIA 040|P3 - Lagoa Grande,antt,2,244,2024,3913.58,4002,Referencial,Federal,MG,040,040,5.02,c01,1,,-46.564650,-17.505980,0
+antt:VIA 040|P4 - João Pinheiro,antt,2,244,2024,3109.93,9833,Referencial,Federal,MG,040,040,4.67,c01,0,perdeu_maior_prioridade,-46.034250,-17.945770,0
+antt:VIA 040|P5 - São Gonçalo do Abaeté,antt,2,244,2024,2998.56,17269,Referencial,Federal,MG,040,040,19.26,c01,1,,-45.408170,-18.132650,0
+antt:VIA 040|P6 - Felixlândia,antt,2,244,2024,3498.42,9834,Referencial,Federal,MG,040,040,4.53,c01,1,,-45.021160,-18.565400,0
+antt:VIA 040|P7 - Curvelo,antt,2,244,2024,3931.80,37257,Referencial,Federal,MG,040,040,15.15,c01,1,,-44.654950,-19.079300,0
+antt:VIA 040|P8 - Capim Branco,antt,2,244,2024,19927.45,3851,Referencial,Federal,MG,040,040;135,8.05,c01,0,perdeu_maior_prioridade,-44.221960,-19.601210,0
+antt:VIA 040|P9 - Itabirito,antt,2,244,2024,13981.77,9384,Referencial,Federal,MG,040,040,29.08,c01,1,,-43.951120,-20.272880,0
+antt:VIA ARAUCÁRIA|P01 São Luiz do Purunã,antt,2,306,2024,30925.96,29840,-,Federal,PR,277,277,25.87,c01,0,link_nao_referencial,-49.660000,-25.470000,0
+antt:VIA ARAUCÁRIA|P02 Porto Amazonas,antt,2,306,2024,10166.64,29817,Referencial,Federal,PR,277,277,87.62,c01,1,,-49.900000,-25.470000,0
+antt:VIA ARAUCÁRIA|P03 Irati,antt,2,306,2024,7282.26,27852,Referencial,Federal,PR,277,277,535.44,c01,1,,-50.720000,-25.440000,0
+antt:VIA ARAUCÁRIA|P04 Imbituva,antt,2,306,2024,5939.40,7156,Referencial,Federal,PR,373,373,346.25,c01,1,,-50.540000,-25.160000,0
+antt:VIA ARAUCÁRIA|P05 Lapa,antt,2,306,2024,7896.58,28879,Referencial,Federal,PR,476,476,35.53,c01,1,,-49.699992,-25.725664,0
+antt:VIA BAHIA|Praça 1,antt,2,366,2024,42384.71,10652,Referencial,Federal,BA,324,324;420,20.39,c01,1,,-38.431540,-12.751276,0
+antt:VIA BAHIA|Praça 2,antt,2,366,2024,31725.45,10358,Referencial,Federal,BA,324,324,12.56,c01,1,,-38.708421,-12.451647,0
+antt:VIA BAHIA|Praça 3,antt,2,366,2024,12223.63,9760,Referencial,Federal,BA,116,116,2.21,c01,1,,-39.415020,-12.531931,0
+antt:VIA BAHIA|Praça 4,antt,2,366,2024,8493.60,9888,Referencial,Federal,BA,116,116,9.79,c01,1,,-39.957042,-13.008714,0
+antt:VIA BAHIA|Praça 5,antt,2,366,2024,7625.50,9878,Referencial,Federal,BA,116,116,8.45,c01,1,,-40.204450,-14.055969,0
+antt:VIA BAHIA|Praça 6,antt,2,366,2024,8933.10,9959,Referencial,Federal,BA,116,116,1.42,c01,1,,-40.455782,-14.646178,0
+antt:VIA BAHIA|Praça 7,antt,2,366,2024,7494.52,1665,Referencial,Federal,BA,116,116,5.86,c01,1,,-41.100949,-15.232323,0
+antt:VIA BRASIL|P1 - Claúdia,antt,2,366,2024,5436.84,23220,Referencial,Federal,MT,163,163,1.80,c01,1,,-55.331222,-11.339218,0
+antt:VIA BRASIL|P2 - Guarantã do Norte,antt,2,366,2024,2986.99,23232,Referencial,Federal,MT,163,163,3.34,c01,1,,-54.894430,-9.756473,0
+antt:VIA BRASIL|P3 - Trairão,antt,2,366,2024,2944.10,37312,Referencial,Federal,PA,163,163,0.33,c01,1,,-55.951381,-4.620594,0
+antt:VIA COSTEIRA|P1-Laguna,antt,2,366,2024,33323.16,37270,Referencial,Federal,SC,101,101,18.64,c01,1,,-48.739429,-28.350722,0
+antt:VIA COSTEIRA|P2-Tubarão,antt,2,366,2024,36365.16,36283,Referencial,Federal,SC,101,101,16.14,c01,1,,-49.054214,-28.554278,0
+antt:VIA COSTEIRA|P3-Araranguá,antt,2,366,2024,34996.99,24553,Referencial,Federal,SC,101,101,20.09,c01,1,,-49.473136,-28.897740,0
+antt:VIA COSTEIRA|P4-São João do Sul,antt,2,366,2024,25179.51,24094,Referencial,Federal,SC,101,101,9.69,c01,1,,-49.754475,-29.243667,0
+antt:VIA MINEIRA|P1 - Itabirito,antt,3,153,2024,19410.46,9384,Referencial,Federal,MG,040,040,29.08,c01,0,perdeu_maior_prioridade,-43.951120,-20.272880,0
+antt:VIA MINEIRA|P2 - Lafaiete,antt,3,153,2024,11950.12,9060,Referencial,Federal,MG,040,040,30.38,c01,0,perdeu_maior_prioridade,-43.806680,-20.767020,0
+antt:VIA MINEIRA|P3 - Barbacena,antt,3,153,2024,12367.59,17485,Referencial,Federal,MG,040,040,42.12,c01,0,perdeu_maior_prioridade,-43.662240,-21.262710,0
+antt:VIA SUL|P1-Três Cachoeiras,antt,2,366,2024,20566.18,32658,Referencial,Federal,RS,101,101,6.02,c01,1,,-49.996581,-29.520461,0
+antt:VIA SUL|P2-Santo Antônio da Patrulha,antt,2,366,2024,36611.36,35480,Não Simulável,Federal,RS,290,290,37.16,c01,0,link_nao_referencial,-50.448964,-29.885897,0
+antt:VIA SUL|P4-Montenegro,antt,2,366,2024,23275.34,33444,Referencial,Federal,RS,386,386,10.42,c01,1,,-51.360405,-29.819760,0
+antt:VIA SUL|P5-Paverama,antt,2,366,2024,15251.83,33447,Referencial,Federal,RS,386,386,11.22,c01,1,,-51.775773,-29.626833,0
+antt:VIA SUL|P6-Fontoura Xavier,antt,2,366,2024,8272.11,33469,Referencial,Federal,RS,386,386,3.56,c01,1,,-52.396797,-28.905316,0
+antt:VIA SUL|P7-Victor Graeff,antt,2,366,2024,4032.79,35942,Referencial,Federal,RS,386,386,3.74,c01,1,,-52.644709,-28.502039,0
+artesp:L01|ITUPEVA,artesp,2,366,2024,90391.33,12646,Referencial,Estadual,SP,348,,8.07,c01,1,,-47.044543,-23.057886,0
+artesp:L01|LIMEIRA A,artesp,2,366,2024,47615.34,12591,Referencial,Estadual,SP,348,,17.63,c01,1,,-47.460485,-22.555807,0
+artesp:L01|LIMEIRA B,artesp,2,366,2024,21455.03,10479,Referencial,Estadual,SP,330,050,30.79,c01,1,,-47.397315,-22.510004,0
+artesp:L01|NOVA ODESSA,artesp,2,366,2024,76250.55,10468,Referencial,Estadual,SP,330,050,12.80,c01,1,,-47.238885,-22.770889,0
+artesp:L01|PERUS,artesp,2,366,2024,51072.89,10453,Não Simulável,Estadual,SP,330,050,60.85,c01,0,link_nao_referencial,-46.799191,-23.418701,0
+artesp:L01|SUMARE,artesp,2,366,2024,30756.05,12786,Referencial,Estadual,SP,348,,31.74,c01,1,,-47.300571,-22.857696,0
+artesp:L01|VALINHOS,artesp,2,366,2024,45103.39,10456,Referencial,Estadual,SP,330,050,14.22,c01,1,,-47.020866,-23.016655,0
+artesp:L03|MONTE ALTO,artesp,2,366,2024,3228.59,24619,Referencial,Estadual,SP,323,,8.92,c01,1,,-48.556205,-21.249708,0
+artesp:L03|PIRANGI,artesp,2,366,2024,2935.61,12925,Referencial,Estadual,SP,351,,9.72,c01,1,,-48.709405,-21.065605,0
+artesp:L06|ARARAS,artesp,2,366,2024,4509.71,28665,Referencial,Estadual,SP,191,,5.81,c01,1,,-47.216689,-22.368292,0
+artesp:L06|DESCALVADO,artesp,2,366,2024,4890.80,29812,Referencial,Estadual,SP,215,267,5.00,c01,1,,-47.535806,-21.869572,0
+artesp:L06|ENG. COELHO,artesp,2,366,2024,7714.68,23709,Referencial,Estadual,SP,147,,2.54,c01,1,,-47.249886,-22.489112,0
+artesp:L06|IRACEMAPOLIS,artesp,2,366,2024,8019.30,23726,Referencial,Estadual,SP,147,373,5.49,c01,1,,-47.518994,-22.654381,0
+artesp:L06|LEME,artesp,2,366,2024,33842.15,26495,Referencial,Estadual,SP,330,,24.27,c01,1,,-47.390185,-22.249769,0
+artesp:L06|MOGI MIRIM,artesp,2,366,2024,12477.93,23521,Referencial,Estadual,SP,147,,15.90,c01,1,,-46.902197,-22.456708,0
+artesp:L06|PIRASSUNUNGA,artesp,2,366,2024,26620.46,10591,Referencial,Estadual,SP,330,050,19.10,c01,1,,-47.459472,-21.957989,0
+artesp:L06|RIO CLARO,artesp,2,366,2024,6361.03,28621,Referencial,Estadual,SP,191,,0.75,c01,1,,-47.481636,-22.373019,0
+artesp:L06|STA CRUZ DAS PALMEIRAS,artesp,2,366,2024,4762.06,36085,Referencial,Estadual,SP,215,267;369,0.33,c01,1,,-47.193303,-21.807916,0
+artesp:L07|ATIBAIA,artesp,2,366,2024,46305.51,32007,Não Simulável,Estadual,SP,065,,48.14,c01,0,link_nao_referencial,-46.626412,-23.094658,0
+artesp:L07|ENG. COELHO,artesp,2,366,2024,6436.65,10887,Referencial,Estadual,SP,332,,39.98,c01,1,,-47.192990,-22.514821,0
+artesp:L07|IGARATA,artesp,2,366,2024,24237.79,31993,Referencial,Estadual,SP,065,,4.20,c01,1,,-46.180647,-23.198616,0
+artesp:L07|ITATIBA,artesp,2,366,2024,38039.58,32016,Referencial,Estadual,SP,065,,23.85,c01,1,,-46.860056,-22.954298,0
+artesp:L07|JUNDIAI,artesp,2,366,2024,21792.97,13000,Não Simulável,Estadual,SP,360,,43.31,c01,0,link_nao_referencial,-46.841122,-23.077185,0
+artesp:L07|LOUVEIRA,artesp,2,366,2024,6359.01,31676,Referencial,Estadual,SP,063,,26.82,c01,1,,-46.894186,-23.055002,0
+artesp:L07|PAULINIA A,artesp,2,366,2024,17691.14,10871,Referencial,Estadual,SP,332,,44.87,c01,1,,-47.154789,-22.690017,0
+artesp:L11|AGUAI,artesp,2,366,2024,10183.22,12248,Referencial,Estadual,SP,344,,11.90,c01,1,,-46.850602,-22.013998,0
+artesp:L11|AGUAS DA PRATA,artesp,2,366,2024,6843.89,12232,Referencial,Estadual,SP,342,,5.71,c01,1,,-46.696328,-21.930688,0
+artesp:L11|CASA BRANCA,artesp,2,366,2024,7303.15,11889,Referencial,Estadual,SP,340,,10.73,c01,1,,-47.051845,-21.919076,0
+artesp:L11|ESTIVA GERBI,artesp,2,366,2024,15567.89,11877,Referencial,Estadual,SP,340,,7.67,c01,1,,-46.991941,-22.163548,0
+artesp:L11|JAGUARIUNA,artesp,2,366,2024,48230.09,11579,Referencial,Estadual,SP,340,,3.16,c01,1,,-47.022014,-22.771225,0
+artesp:L11|MOCOCA,artesp,2,366,2024,6182.34,11906,Referencial,Estadual,SP,340,,3.37,c01,1,,-47.047880,-21.640884,0
+artesp:L11|PINHAL,artesp,2,366,2024,6746.84,12170,Referencial,Estadual,SP,342,,7.93,c01,1,,-46.813525,-22.252348,0
+artesp:L12|ARACOIABA,artesp,2,366,2024,27247.17,31085,Referencial,Estadual,SP,270,272,24.41,c01,1,,-47.563306,-23.510576,0
+artesp:L13|BLOQUEIO DE BOITUVA,artesp,2,366,2024,5713.02,35496,Referencial,Estadual,SP,280,374,46.34,c01,1,,-47.635207,-23.318171,0
+artesp:L13|BLOQUEIO DE INDAIATUBA,artesp,2,366,2024,11773.59,33240,Não Simulável,Estadual,SP,075,,41.75,c01,0,link_nao_referencial,-47.147298,-23.055379,0
+artesp:L13|BOITUVA,artesp,2,366,2024,30531.08,35496,Referencial,Estadual,SP,280,374,39.03,c01,0,perdeu_desempate_id,-47.643976,-23.314227,0
+artesp:L13|INDAIATUBA,artesp,2,366,2024,46806.75,33240,Não Simulável,Estadual,SP,075,,71.19,c01,0,perdeu_desempate_id,-47.155425,-23.062932,0
+artesp:L13|ITUPEVA,artesp,2,366,2024,23659.04,20519,Referencial,Estadual,SP,300,,53.84,c01,1,,-47.042274,-23.235644,0
+artesp:L13|PORTICO CAMPINAS,artesp,2,366,2024,747.51,33256,Não Simulável,Estadual,SP,075,,199.59,c01,0,link_nao_referencial,-47.114420,-23.003906,0
+artesp:L13|PORTO FELIZ,artesp,2,366,2024,6515.45,21010,Referencial,Estadual,SP,300,,61.76,c01,1,,-47.562412,-23.227971,0
+artesp:L13|RIO CLARO,artesp,2,366,2024,10813.56,32404,Referencial,Estadual,SP,127,,49.67,c01,1,,-47.581990,-22.544274,0
+artesp:L13|RIO DAS PEDRAS,artesp,2,366,2024,6067.34,22926,Referencial,Estadual,SP,127,373,26.61,c01,1,,-47.708463,-22.910480,0
+artesp:L16|ASSIS,artesp,2,366,2024,6332.41,27767,Referencial,Estadual,SP,270,374,45.03,c01,1,,-50.496490,-22.632961,0
+artesp:L16|CAIUA,artesp,2,366,2024,6795.18,17300,Referencial,Estadual,SP,270,267,2.49,c01,1,,-52.022630,-21.848095,0
+artesp:L16|OURINHOS,artesp,2,366,2024,13434.83,31708,Referencial,Estadual,SP,327,369,14.03,c01,1,,-49.723300,-22.893745,0
+artesp:L16|PALMITAL,artesp,2,366,2024,11955.61,20161,Referencial,Estadual,SP,270,,21.41,c01,1,,-50.145230,-22.769766,0
+artesp:L16|PIRATININGA,artesp,2,366,2024,7326.89,29625,Referencial,Estadual,SP,225,369,0.75,c01,1,,-49.170710,-22.450959,0
+artesp:L16|PRES. BERNARDES,artesp,2,366,2024,11707.92,36420,Referencial,Estadual,SP,270,374,58.94,c01,1,,-51.599880,-22.020873,0
+artesp:L16|RANCHARIA,artesp,2,366,2024,5232.25,29839,Referencial,Estadual,SP,270,374,7.18,c01,1,,-51.008380,-22.435261,0
+artesp:L16|REGENTE FEIJO,artesp,2,366,2024,5131.39,29839,Referencial,Estadual,SP,270,374,37.43,c01,0,perdeu_desempate_id,-51.253310,-22.304059,0
+artesp:L16|STA. CRUZ R. PARDO,artesp,2,366,2024,13635.11,30467,Referencial,Estadual,SP,225,369,1.02,c01,1,,-49.478420,-22.749057,0
+artesp:L19|AVAI,artesp,2,366,2024,10101.42,4740,Referencial,Estadual,SP,300,,15.51,c01,1,,-49.239741,-22.167389,0
+artesp:L19|CASTILHO,artesp,2,366,2024,8284.07,20877,Referencial,Estadual,SP,300,262,13.97,c01,1,,-51.504121,-20.830754,0
+artesp:L19|GLICERIO,artesp,2,366,2024,11018.22,20770,Referencial,Estadual,SP,300,,15.43,c01,1,,-50.195009,-21.415687,0
+artesp:L19|GUARACAI,artesp,2,366,2024,6001.98,20824,Referencial,Estadual,SP,300,,14.07,c01,1,,-51.223524,-20.984957,0
+artesp:L19|LAVINIA,artesp,2,366,2024,6443.55,19744,Referencial,Estadual,SP,300,,29.88,c01,1,,-50.976751,-21.140541,0
+artesp:L19|PIRAJUI,artesp,2,366,2024,8698.86,33308,Referencial,Estadual,SP,300,267,19.04,c01,1,,-49.466291,-21.958922,0
+artesp:L19|PROMISSAO,artesp,2,366,2024,8981.63,20749,Referencial,Estadual,SP,300,154,6.74,c01,1,,-49.852887,-21.622058,0
+artesp:L19|RUBIACEA,artesp,2,366,2024,8923.99,20821,Referencial,Estadual,SP,300,,47.89,c01,1,,-50.732239,-21.210319,0
+artesp:L20|ALAMBARI,artesp,2,366,2024,13491.04,31015,Referencial,Estadual,SP,270,272,6.74,c01,1,,-47.777856,-23.552839,0
+artesp:L20|AVARE,artesp,2,366,2024,7383.19,18282,Referencial,Estadual,SP,255,,13.36,c01,1,,-48.822924,-22.980919,0
+artesp:L20|BURI,artesp,2,366,2024,4620.12,18353,Referencial,Estadual,SP,258,,12.91,c01,1,,-48.574808,-23.938607,0
+artesp:L20|GRAMADAO,artesp,2,366,2024,7907.19,21325,Referencial,Estadual,SP,127,373,6.20,c01,1,,-48.242232,-23.873733,0
+artesp:L20|IARAS,artesp,2,366,2024,10067.09,18472,Referencial,Estadual,SP,280,,20.91,c01,1,,-49.144658,-22.875202,0
+artesp:L20|ITARARE,artesp,2,366,2024,4321.97,25443,Referencial,Estadual,SP,258,,25.53,c01,1,,-49.227189,-24.090821,0
+artesp:L20|ITATINGA,artesp,2,366,2024,20244.70,35211,Referencial,Estadual,SP,280,,20.95,c01,1,,-48.515041,-23.082769,0
+artesp:L20|QUADRA,artesp,2,366,2024,21728.83,35260,Referencial,Estadual,SP,280,374,3.52,c01,1,,-48.085952,-23.245925,0
+artesp:L21|ANHEMBI,artesp,2,366,2024,3094.00,7456,Referencial,Estadual,SP,300,,4.25,c01,1,,-48.285854,-22.947980,0
+artesp:L21|AREIOPOLIS,artesp,2,366,2024,13698.65,19908,Referencial,Estadual,SP,300,,22.22,c01,1,,-48.688686,-22.675919,0
+artesp:L21|BOTUCATU,artesp,2,366,2024,17075.51,20107,Referencial,Estadual,SP,300,,4.99,c01,1,,-48.516649,-22.838099,0
+artesp:L21|CONCHAS,artesp,2,366,2024,3982.23,20591,Referencial,Estadual,SP,300,,11.60,c01,1,,-47.984555,-23.031139,0
+artesp:L21|ELIAS FAUSTO,artesp,2,366,2024,10653.24,23171,Referencial,Estadual,SP,308,,15.42,c01,1,,-47.360687,-23.134669,0
+artesp:L21|LENCOIS PAULISTA,artesp,2,366,2024,16054.30,20308,Referencial,Estadual,SP,300,,4.35,c01,1,,-48.904608,-22.513500,0
+artesp:L21|MONTE MOR,artesp,2,366,2024,6687.14,20202,Referencial,Estadual,SP,101,,33.32,c01,1,,-47.351358,-22.978276,0
+artesp:L21|RAFARD,artesp,2,366,2024,4097.67,20133,Referencial,Estadual,SP,101,,21.29,c01,1,,-47.575405,-23.050861,0
+artesp:L21|RIO DAS PEDRAS,artesp,2,366,2024,7891.48,5358,-,Estadual,SP,308,,3.14,c01,0,link_nao_referencial,-47.560153,-22.845423,0
+artesp:L23|CACAPAVA,artesp,2,366,2024,27169.07,34130,Referencial,Estadual,SP,070,,32.21,c01,1,,-45.697966,-23.155866,0
+artesp:L23|GUARAREMA,artesp,2,366,2024,49403.35,33123,Referencial,Estadual,SP,070,,25.66,c01,1,,-46.153852,-23.384198,0
+artesp:L23|ITAQUAQUECETUBA,artesp,2,366,2024,101064.58,30333,Não Simulável,Estadual,SP,070,,40.55,c01,0,link_nao_referencial,-46.368855,-23.466190,0
+artesp:L23|SAO JOSE DOS CAMPOS,artesp,2,366,2024,41795.35,33165,Referencial,Estadual,SP,070,,7.87,c01,1,,-45.860678,-23.283416,0
+artesp:L27|P1 - JAMBEIRO,artesp,2,366,2024,25496.71,33786,Referencial,Estadual,SP,099,,1.39,c01,1,,-45.779188,-23.295858,0
+artesp:L27|P2 - PARAIBUNA,artesp,2,366,2024,19440.48,33686,Referencial,Estadual,SP,099,,14.19,c01,1,,-45.524954,-23.550399,0
+artesp:L28|P2 - SALES DE OLIVEIRA,artesp,2,366,2024,18429.79,37259,Referencial,Estadual,SP,330,050,56.25,c01,1,,-47.896215,-20.851185,0
+artesp:L28|P3 - SERTAOZINHO,artesp,2,366,2024,33024.55,5459,Referencial,Estadual,SP,322,,59.12,c01,1,,-47.914278,-21.167668,0
+artesp:L28|P4 - PITANGUEIRAS,artesp,2,366,2024,9807.56,24493,Referencial,Estadual,SP,322,,25.72,c01,1,,-48.176560,-21.009028,0
+artesp:L28|P5 - PONGAI,artesp,2,366,2024,4407.83,4320,Referencial,Estadual,SP,333,,24.12,c01,1,,-49.304652,-21.661755,0
+artesp:L28|P6 - MARILIA,artesp,2,366,2024,8781.61,17413,Referencial,Estadual,SP,333,153,80.40,c01,1,,-49.909661,-22.090567,0
+artesp:L28|P7 - ECHAPORA,artesp,2,366,2024,6554.47,19497,Referencial,Estadual,SP,333,,68.96,c01,1,,-50.119839,-22.331341,0
+artesp:L28|P8 - FLORINEA,artesp,2,366,2024,6069.01,4283,Referencial,Estadual,SP,333,,16.89,c01,1,,-50.779934,-22.902161,0
+artesp:L29|BATATAIS,artesp,2,366,2024,15765.31,11357,Referencial,Estadual,SP,334,,8.02,c01,1,,-47.633546,-20.943032,0
+artesp:L29|BOA ESPERANCA DO,artesp,2,366,2024,5922.51,29467,Referencial,Estadual,SP,255,,13.69,c01,1,,-48.403237,-22.027434,0
+artesp:L29|BOTUCATU,artesp,2,366,2024,4080.35,18307,Referencial,Estadual,SP,255,,19.55,c01,1,,-48.764442,-22.897622,0
+artesp:L29|GUATAPARA,artesp,2,366,2024,10386.20,23107,Referencial,Estadual,SP,255,,16.67,c01,1,,-47.948694,-21.571619,0
+artesp:L29|ITAI,artesp,2,366,2024,4795.19,26665,Referencial,Estadual,SP,255,,8.30,c01,1,,-49.134782,-23.467333,0
+artesp:L29|JAU,artesp,2,366,2024,8461.39,18311,Referencial,Estadual,SP,255,,2.35,c01,1,,-48.564236,-22.408395,0
+artesp:L29|RESTINGA,artesp,2,366,2024,9740.95,11321,Referencial,Estadual,SP,334,,26.00,c01,1,,-47.506170,-20.714076,0
+artesp:L29|SAO CARLOS,artesp,2,366,2024,3942.67,23501,Referencial,Estadual,SP,318,,4.94,c01,1,,-47.907628,-21.821608,0
+artesp:L30|P01 - RIO CLARO,artesp,2,366,2024,33167.05,21992,Referencial,Estadual,SP,310,,3.55,c01,1,,-47.621901,-22.372357,0
+artesp:L30|P02 - ITIRAPINA,artesp,2,366,2024,28059.95,21979,Referencial,Estadual,SP,310,364,26.72,c01,1,,-47.808205,-22.129025,0
+artesp:L30|P03 - BROTAS,artesp,2,366,2024,8650.45,30596,Referencial,Estadual,SP,225,369,9.35,c01,1,,-47.902452,-22.263849,0
+artesp:L30|P04 - DOIS CORREGOS,artesp,2,366,2024,7890.48,30540,Referencial,Estadual,SP,225,369,22.12,c01,1,,-48.243875,-22.255883,0
+artesp:L30|P05 - JAU,artesp,2,366,2024,14473.43,30513,Referencial,Estadual,SP,225,369,8.64,c01,1,,-48.725511,-22.318421,0
+artesp:L30|P06 - PIRACICABA,artesp,2,366,2024,5332.50,23365,Referencial,Estadual,SP,308,,7.24,c01,1,,-47.714919,-22.606530,0
+artesp:L30|P07 - SAO PEDRO I,artesp,2,366,2024,11844.89,21515,Referencial,Estadual,SP,304,,27.44,c01,1,,-47.807325,-22.648139,0
+artesp:L30|P09 - TORRINHA,artesp,2,366,2024,2367.17,20840,Referencial,Estadual,SP,304,,10.19,c01,1,,-48.261652,-22.405307,0
+artesp:L30|P10 - PIRATININGA,artesp,2,366,2024,7478.98,19755,Referencial,Estadual,SP,294,,4.27,c01,1,,-49.286207,-22.345721,0
+artesp:L30|P11 - GARCA,artesp,2,366,2024,10572.86,19750,Referencial,Estadual,SP,294,,40.26,c01,1,,-49.742521,-22.213848,0
+artesp:L30|P12 - ORIENTE,artesp,2,366,2024,8647.73,19824,Referencial,Estadual,SP,294,,71.63,c01,1,,-50.112386,-22.141135,0
+artesp:L30|P14 - INUBIA PAULISTA,artesp,2,366,2024,6666.49,32781,Referencial,Estadual,SP,294,,9.11,c01,1,,-50.982072,-21.733837,0
+artesp:L30|P15 - PACAEMBU,artesp,2,366,2024,5175.28,35814,Referencial,Estadual,SP,294,,36.40,c01,1,,-51.311888,-21.545619,0
+artesp:L30|P16 - INDIANA,artesp,2,366,2024,11922.92,20431,Referencial,Estadual,SP,425,,18.97,c01,1,,-51.237080,-22.143486,0
+artesp:L30|P17 - PARAGUACU PAULISTA,artesp,2,366,2024,4812.28,18982,Referencial,Estadual,SP,284,,5.14,c01,1,,-50.517122,-22.572272,0
+artesp:L30|P18 - RANCHARIA,artesp,2,366,2024,3041.42,18987,Referencial,Estadual,SP,284,,36.02,c01,1,,-51.021181,-22.218479,0
+artesp:L30|P19 - MARTINOPOLIS,artesp,2,366,2024,5352.51,4961,Referencial,Estadual,SP,425,,0.39,c01,1,,-50.955264,-21.959375,0
+artesp:L30|P20 - SANTA MERCEDES,artesp,2,366,2024,3984.18,7837,Referencial,Estadual,SP,294,158,18.21,c01,1,,-51.713136,-21.361280,0
+artesp:L30|P21 - CABRALIA PAULISTA,artesp,2,366,2024,2875.70,18728,Referencial,Estadual,SP,293,,0.31,c01,1,,-49.312603,-22.495413,0
+artesp:L31|AGULHA,artesp,2,366,2024,11481.02,22347,Referencial,Estadual,SP,310,456,5.67,c01,1,,-48.731490,-21.383212,0
+artesp:L31|ARARAQUARA,artesp,2,366,2024,20708.83,22271,Referencial,Estadual,SP,310,,20.06,c01,1,,-48.261707,-21.753258,0
+artesp:L31|CATIGUA,artesp,2,366,2024,14288.28,22336,Referencial,Estadual,SP,310,456,10.31,c01,1,,-49.105089,-21.068217,0
+artesp:L31|DOBRADA,artesp,2,366,2024,7857.29,25175,Referencial,Estadual,SP,326,364,14.67,c01,1,,-48.332698,-21.557712,0
+artesp:L31|TAIUVA,artesp,2,366,2024,9211.66,26107,Referencial,Estadual,SP,326,364,6.58,c01,1,,-48.389972,-21.126369,0
+antt:AUTOPISTA FERNÃO DIAS|1 Norte (Mairiporã)+AUTOPISTA FERNÃO DIAS|1 Sul (Mairiporã),antt,2,366,2024,62284.59,13548,Não Simulável,Federal,SP,381,381,81.50,c01,0,link_nao_referencial,-46.579717,-23.326428,1
+artesp:L25|P6E+L25|P6I,artesp,2,366,2024,29340.09,2757,Não Simulável,Estadual,SP,021,,49.29,c01,0,link_nao_referencial,-46.464421,-23.715966,1
+antt:RIOSP|Arujá Norte+RIOSP|Arujá Sul,antt,2,366,2024,62893.12,18956,Não Simulável,Federal,SP,116,116,325.99,c01,0,link_nao_referencial,-46.360000,-23.410000,1
+antt:RIOSP|Guararema Norte+RIOSP|Guararema Sul,antt,2,366,2024,35776.66,3654,Referencial,Federal,SP,116,116,346.78,c01,0,perdeu_maior_prioridade,-46.155000,-23.345000,1
+antt:RIOSP|Itatiaia Norte+RIOSP|Itatiaia Sul,antt,2,366,2024,27805.68,7261,Referencial,Federal,RJ,116,116,526.52,c01,1,,-44.570000,-22.490000,1
+antt:RIOSP|Jacareí Norte+RIOSP|Jacareí Sul,antt,2,366,2024,57358.08,21147,Referencial,Federal,SP,116,116,185.36,c01,1,,-46.010000,-23.300000,1
+antt:RIOSP|Moreira César Norte+RIOSP|Moreira César Sul,antt,2,366,2024,42579.15,36517,Referencial,Federal,SP,116,116,13.46,c01,1,,-45.360000,-22.930000,1

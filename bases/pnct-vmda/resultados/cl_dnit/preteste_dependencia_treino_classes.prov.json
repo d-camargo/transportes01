@@ -1,0 +1,160 @@
+{
+  "script": "bin/preteste_dependencia_treino.py",
+  "gerado_em": "2026-11-18T21:00:40.642875+00:00",
+  "commit": "98fa40d35334966a2b6d96b27554d913a86c7fb5",
+  "entradas": {
+    "pontos_contagem_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "pontos_contagem_2025_nt": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2025_nt.csv",
+      "sha256": "a6d692275f5f385d7d415892ba00a8dc3e9eba1e81165998eff4b9c4c69ce7dc",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "envelope_permutacao_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/envelope_permutacao_2024.csv",
+      "sha256": "0cf29e5c2231e340653425612f632c4bbfd5e9f0efd8052a113d4c376fe9c521",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "envelope_permutacao_2024_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/envelope_permutacao_2024_resumo.csv",
+      "sha256": "bb77b126ea605dfc066bee260ac9280fdb5e6c28c9cb46c1646f39ddb942f232",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "linhagem": "cl_dnit",
+    "conjunto": "treino_primaria_referencial",
+    "filtro_treino": "selecionado_primaria == 1 (links Referencial, componente c01)",
+    "y": "ln(vmda)",
+    "n_treino_esperado": {
+      "2024": 590,
+      "2025_nt": 595
+    },
+    "bordas_origem": "preteste_100_postos_2024",
+    "bordas_regra": "linspace(0, d_max_100/2, 11) por métrica, d_max_100 sobre os 100 postos 2024 (kriging_benchmark_justo.csv loocv/principal_ge240) com distâncias de kriging_benchmark_justo_distancias.csv; mesmas bordas nos dois anos",
+    "bordas_m": {
+      "rede": [
+        0.0,
+        227981.35950000002,
+        455962.71900000004,
+        683944.0785000001,
+        911925.4380000001,
+        1139906.7975,
+        1367888.1570000001,
+        1595869.5165000001,
+        1823850.8760000002,
+        2051832.2355000002,
+        2279813.595
+      ],
+      "euclidiana": [
+        0.0,
+        179456.699,
+        358913.398,
+        538370.097,
+        717826.796,
+        897283.495,
+        1076740.194,
+        1256196.893,
+        1435653.592,
+        1615110.291,
+        1794566.99
+      ]
+    },
+    "atribuicao_classe": "[e_k, e_{k+1}), última fechada à direita, par acima de e_10 fora",
+    "distancias_classes": "float32 (como as matrizes do benchmark)",
+    "n_classes": 10,
+    "n_perm": 999,
+    "semente": 20261019,
+    "permutacao": "y entre os pontos do ano, mesma permutação nas duas métricas",
+    "quantil_inferior": 0.025,
+    "quantil_superior": 0.975,
+    "regra_rejeicao": "gamma<env_p025",
+    "regra_veredito": "unilateral: tem_estrutura = 1 se >= limiar_estrutura das classes 1..n_classes_avaliadas têm gamma_obs < env_p025; classes acima de env_p975 são informadas à parte (classes_acima_3prim) e NÃO entram no veredito",
+    "limiar_estrutura": 2,
+    "n_classes_avaliadas": 3,
+    "razao": "mediana de d_rede/d_euclid em float64 sobre todos os pares do treino do ano; _3prim sobre os pares das classes 1-3 de d_E; 4 casas ROUND_HALF_UP",
+    "crs": "EPSG:5880",
+    "rede": {
+      "filtro": "links da camada do ano exceto classifica == 'Conector' (Decisão 4)",
+      "links_sem_conector": 31876,
+      "conectores_no_grafo": 0,
+      "dedup": {
+        "mantidas": 31841,
+        "removidas": 35,
+        "tol_superposicao_m": 20.0,
+        "frac_superposicao": 0.9
+      },
+      "grafo": {
+        "nos": 25776,
+        "arestas": 32375,
+        "tol_folga_m": 50.0,
+        "grade_noding_m": 1.0
+      },
+      "componentes": 22,
+      "km_total": 378116.719,
+      "km_c01": 377802.134
+    }
+  },
+  "versoes": {
+    "numpy": "2.5.2",
+    "pyproj": "3.8.0",
+    "scipy": "1.18.1",
+    "shapely": "2.1.2"
+  },
+  "csv_sha256": "f71ef403719fcc01722a2898440d0cdd4a5fa44bafb0b739791d71b739ef66cf",
+  "sha256": "f71ef403719fcc01722a2898440d0cdd4a5fa44bafb0b739791d71b739ef66cf",
+  "linhas": 40,
+  "brutos": {
+    "vmda_modelagem_2024": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e"
+    },
+    "vmda_modelagem_2025": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2025.zip",
+      "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63"
+    }
+  },
+  "manifestos_conferidos": "conferir_manifestos (bin/kriging_benchmark_justo.py)",
+  "gate_protocolo": {
+    "aprovado": true,
+    "referencia": "bases/pnct-vmda/resultados/cl_dnit/envelope_permutacao_2024.csv",
+    "n_postos": 100,
+    "celulas_conferidas": 124
+  },
+  "gate_distancia": {
+    "2024": {
+      "pares_conferidos": 4371,
+      "n_alvos_ano": 100,
+      "criterio": "f'{d:.2f}' == d_rede_m e d_euclid_m de kriging_benchmark_justo_distancias.csv"
+    },
+    "2025_nt": {
+      "pares_conferidos": 4095,
+      "n_alvos_ano": 94,
+      "criterio": "f'{d:.2f}' == d_rede_m e d_euclid_m de kriging_benchmark_justo_distancias.csv"
+    }
+  },
+  "desempenho": {
+    "rede_s": 1498.3,
+    "2024": {
+      "tempo_s": 31.0,
+      "pico_rss_mb_acumulado": 3841.4
+    },
+    "2025_nt": {
+      "tempo_s": 43.2,
+      "pico_rss_mb_acumulado": 3841.4
+    }
+  }
+}

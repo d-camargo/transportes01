@@ -1,0 +1,13 @@
+ano_base,recorte,esquema,retransformacao,modelo,n,media_vmda_medido,geh_medio,rmse,mae,me,mape,pct_faixa_a
+2025_nt,principal_ge240,loocv,media_lognormal,media_global,94,13627.11,86.1119,15039.97,10504.71,-199.17,155.21,5.3
+2025_nt,principal_ge240,loocv,media_lognormal,rede_exp,94,13627.11,50.4405,10386.72,6206.50,-1646.00,68.92,7.4
+2025_nt,principal_ge240,loocv,media_lognormal,euclid_c2,94,13627.11,53.9838,10865.93,6665.23,-1858.56,73.30,9.6
+2025_nt,principal_ge240,loocv,mediana,media_global,94,13627.11,74.7913,15742.99,9251.16,-4941.08,92.45,4.3
+2025_nt,principal_ge240,loocv,mediana,rede_exp,94,13627.11,51.7319,11991.62,6674.57,-4596.90,50.39,7.4
+2025_nt,principal_ge240,loocv,mediana,euclid_c2,94,13627.11,55.1708,12453.44,7074.58,-4821.66,53.63,10.6
+2025_nt,principal_ge240,bloco_corredor,media_lognormal,media_global,94,13627.11,87.7273,15248.97,10720.41,-245.72,160.18,4.3
+2025_nt,principal_ge240,bloco_corredor,media_lognormal,rede_exp,94,13627.11,59.5581,12294.69,7431.58,-3172.50,72.88,5.3
+2025_nt,principal_ge240,bloco_corredor,media_lognormal,euclid_c2,94,13627.11,62.5635,12596.60,7773.46,-3132.25,78.06,6.4
+2025_nt,principal_ge240,bloco_corredor,mediana,media_global,94,13627.11,76.6787,15875.80,9444.07,-4933.32,96.44,3.2
+2025_nt,principal_ge240,bloco_corredor,mediana,rede_exp,94,13627.11,61.6449,13703.21,7816.83,-5790.53,55.44,7.4
+2025_nt,principal_ge240,bloco_corredor,mediana,euclid_c2,94,13627.11,64.4435,13950.99,8107.06,-5794.59,59.16,7.4

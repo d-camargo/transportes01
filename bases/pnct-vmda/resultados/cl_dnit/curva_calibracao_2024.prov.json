@@ -1,0 +1,92 @@
+{
+  "script": "bin/fig_calibracao_2024.py",
+  "gerado_em": "2026-11-07T23:53:45.990317+00:00",
+  "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "kriging_benchmark_justo_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+      "sha256": "838ede6ade9307aa401e414b7dd3a0b42d64df647b6ad5110ce3c2972279b2d7"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "kriging_benchmark_justo_metricas_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.prov.json",
+      "sha256": "5d1604033f97fedd808795cd250837685680c940fa69944235a6fecfb438ae25"
+    },
+    "calibracao_incerteza_loocv_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/calibracao_incerteza_loocv_2024.csv",
+      "sha256": "9f9ab3749f49c7a3f4e18912b216343d5e3581cd0d5e57806015da43ff3874dc",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    },
+    "calibracao_incerteza_loocv_2024_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/calibracao_incerteza_loocv_2024.prov.json",
+      "sha256": "9f66678f77e9e60b025ff9aa8d4b65f32802e562526ba3a7c6dba9da3521bfc6"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "n": 100,
+    "esquemas": [
+      "loocv",
+      "bloco_corredor"
+    ],
+    "modelos": [
+      "rede_exp",
+      "euclid_c2"
+    ],
+    "niveis": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      95,
+      99
+    ],
+    "faixa_nivel": 95,
+    "tolerancia_ambiguidade": 5e-05
+  },
+  "reconciliacao": {
+    "loocv": {
+      "rede_exp": {
+        "media_z": "0.2050",
+        "var_z": "0.5889",
+        "cobertura_95": "98.0",
+        "n_dentro_90": 96,
+        "n_dentro_95": 98
+      },
+      "euclid_c2": {
+        "media_z": "0.2107",
+        "var_z": "0.6432",
+        "cobertura_95": "98.0",
+        "n_dentro_90": 96,
+        "n_dentro_95": 98
+      }
+    },
+    "bloco_corredor": {
+      "rede_exp": {
+        "media_z": "0.3397",
+        "var_z": "0.7807",
+        "cobertura_95": "95.0"
+      },
+      "euclid_c2": {
+        "media_z": "0.3194",
+        "var_z": "0.8424",
+        "cobertura_95": "96.0"
+      }
+    }
+  },
+  "csv_sha256": "244c1342500fa1ce6416d0922fb386593450524f26348784abbc25a63363f0b7",
+  "sha256": "244c1342500fa1ce6416d0922fb386593450524f26348784abbc25a63363f0b7",
+  "linhas": 28
+}

@@ -1,0 +1,73 @@
+{
+  "script": "bin/baseline_nao_espacial.py",
+  "gerado_em": "2026-11-07T23:53:54.651227+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "baseline_media_global": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/baseline_media_global.csv",
+      "sha256": "13cc1f8e9303434c67c39eec81c6721145f5335c40e6722db89a2969ca42807c",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "limiar_vies_criterio_b": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/limiar_vies_criterio_b.csv",
+      "sha256": "7739358f9df4d29f0a266ac31049b6fd3b6d5501b8ee1ca36b5e712f9c1184d4",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025": {
+      "caminho": "bases/pnct-vmda/resultados/network_kriging_benchmark_2025.csv",
+      "sha256": "48f2517f8d7e6da524d695bbd3e134ab6b0196b44d6008637dbf301fb6d0ad80",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "formulas": {
+      "mae": "mean(|p - m|)",
+      "me": "mean(p - m)",
+      "mape": "100 * mean(|p - m| / m)",
+      "pct_faixa_a": "100 * sum(1 for geh < 5) / n",
+      "rmse": "sqrt(mean((p - m)^2))",
+      "delta_mae": "mae_modelo - mae_base",
+      "delta_mape": "mape_modelo - mape_base",
+      "delta_pct_faixa_a": "pct_faixa_a_modelo - pct_faixa_a_base",
+      "delta_abs_me": "abs(me_modelo) - abs(me_base)",
+      "supera_media_global_mae": "sim se delta_mae < 0 senao nao",
+      "supera_media_global_mape": "sim se delta_mape < 0 senao nao",
+      "supera_media_global_faixa_a": "sim se delta_pct_faixa_a > 0 senao empate se == 0 senao nao",
+      "supera_media_global_abs_me": "sim se delta_abs_me < 0 senao nao"
+    },
+    "anos_base": [
+      "2024",
+      "2025"
+    ],
+    "esquemas": [
+      "bloco_corredor",
+      "loocv"
+    ],
+    "retransformacoes": [
+      "media_lognormal",
+      "mediana"
+    ],
+    "modelos": [
+      "rede_exp",
+      "euclid_c2",
+      "media_global"
+    ],
+    "n_esperado": {
+      "2024_bloco_corredor": 100,
+      "2024_loocv": 100,
+      "2025_loocv": 32,
+      "2025_bloco_corredor": 16
+    }
+  },
+  "versoes": {},
+  "saida_csv": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/baseline_nao_espacial.csv",
+  "saida_prov": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/baseline_nao_espacial.prov.json",
+  "csv_sha256": "cb9fa1f2e0079b7984cb730070daa0a3b3e1fce0d5a097ba82850e1a6684f97c",
+  "sha256": "cb9fa1f2e0079b7984cb730070daa0a3b3e1fce0d5a097ba82850e1a6684f97c",
+  "linhas": 24
+}

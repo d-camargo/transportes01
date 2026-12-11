@@ -1,0 +1,7 @@
+janela,ordem,etapa,regra,n_postos,n_links,n_br
+2025_nt,1,medição na janela,postos contínuos com linha na janela (fontes_continua_janelas),699,699,0
+2025_nt,2,casados na rede VGeo,casamento a link da camada do ano (pnct_postos_casamento),687,443,90
+2025_nt,3,nas 10 BRs da Decisão B,"link pertence ao corredor de alguma das 10 BRs (Regra A: codigo_br próprio em jurisdição federal/estadual, ou trecho coincidente no SNV)",317,210,10
+2025_nt,4,≥ 240 dias,dias válidos na janela ≥ 240,94,94,10
+2025_nt,5,1 posto por link,"mais dias; empate, menor id_posto",94,94,10
+2025_nt,6,projetado na rede,snap ≤ 50 m e componente principal (c01),94,94,10

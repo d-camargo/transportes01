@@ -1,0 +1,3 @@
+ano_base,esquema,recorte,tipo,variavel,pesos,padronizacao,n_postos,n_pares,n_isolados,moran_i,esperado_i,media_perm,dp_perm,z_perm,p_perm,n_perm,semente
+2024,loocv,principal_ge240,continua,delta_geh,inv_d_rede,linha,100,4950,0,0.0283,-0.0101,-0.0104,0.0201,1.9279,0.032,999,20261021
+2024,loocv,principal_ge240,continua,delta_geh,mesma_br,linha,100,4950,0,-0.0291,-0.0101,-0.0096,0.0417,-0.4688,0.663,999,20261021

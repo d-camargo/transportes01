@@ -1,0 +1,4 @@
+criterio,ano_base,recorte,componente,n_postos,n_pares,n_reciprocos,d_euclid_max_m,mediana_razao,q1_razao,q3_razao
+primeiro_vizinho_euclid,2024,principal_ge240,c01,100,70,30,816075.38,1.236400,1.140117,1.365320
+frac_20pct_menor_d_euclid,2024,principal_ge240,c01,100,990,,530253.10,1.301579,1.225219,1.393350
+todos_pares,2024,principal_ge240,c01,100,4950,,3589133.98,1.252912,1.213209,1.302810

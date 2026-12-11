@@ -1,0 +1,3 @@
+ano_base,retransformacao,n_linhas,limiar_referencia_pct,limiar_inf_pct,limiar_sup_pct,inclusao_inf,inclusao_sup,define_inf,define_sup,limiar_inf_1casa_pct,limiar_sup_1casa_pct,nota
+2024,media_lognormal,7,5,2.828552897793,13.128707750020,fechado,aberto,bloco_corredor/media_global,loocv/rede_exp,2.9,13.1,inclui_oficial_nao_se_aplica
+2025_nt,media_lognormal,7,5,1.803169636419,12.078858951436,fechado,aberto,bloco_corredor/media_global,loocv/rede_exp,1.9,12.0,inclui_oficial_nao_se_aplica

@@ -1,0 +1,37 @@
+{
+  "script": "bin/kriging_benchmark_2025.py",
+  "gerado_em": "2026-10-17T22:39:28.431876+00:00",
+  "entradas": {
+    "xlsx": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/VMDa_2025.xlsx",
+      "sha256": "8f61db4bc59a34dea90ef4903ca73fba7e348c278af9ce60003af06742020cde"
+    },
+    "zip": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2025.zip",
+      "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63"
+    },
+    "pdf": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/nota_tecnica_vmda_2025.pdf",
+      "sha256": "3d62ca4c089f70a7883af2ca2452ccdf2a928e45866dca76cfe8e8083ce55c27"
+    }
+  },
+  "csv_sha256": "098126eb3517d4fab133324274f4598d10956438287d570007e3dade4e8d4a7a",
+  "sha256": "098126eb3517d4fab133324274f4598d10956438287d570007e3dade4e8d4a7a",
+  "variograma": {
+    "modelo": "esferico",
+    "pepita": 33154559.6114,
+    "patamar": 197802886.7685,
+    "alcance": 275932.8948,
+    "sse": 521.573278
+  },
+  "semente": 20261017,
+  "links_total": 2471,
+  "links_cl": 277,
+  "predicoes_negativas": 0,
+  "versoes": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pyogrio": "0.13.0",
+    "gdal": "3.12.4"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "script": "bin/mapa_area_estudo_2024.py",
+  "gerado_em": "2026-11-07T23:52:34.562280+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "pontos_contagem_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "pnct_postos_casamento": {
+      "caminho": "bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "alvos_funil_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/alvos_funil_2024.csv",
+      "sha256": "753eaa086a4cc0f7f9f44bf214b078e8193738af37f365af74c8e6e2f31b1705",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "ano_base": 2024,
+    "recorte": "principal_ge240",
+    "n_postos": 100,
+    "margem_graus": 1.5,
+    "crs_metrico": "EPSG:5880",
+    "area_min_sigla_km2": 15000.0,
+    "escala_km": 500.0,
+    "largura_cm": 16.0,
+    "brs_alvo": [
+      "040",
+      "050",
+      "101",
+      "116",
+      "153",
+      "163",
+      "262",
+      "364",
+      "376",
+      "381"
+    ],
+    "l_min_rotulo_km": 400.0,
+    "fraccoes_rotulo": [
+      0.5,
+      0.35,
+      0.65,
+      0.2,
+      0.8,
+      0.1,
+      0.9,
+      0.275,
+      0.425,
+      0.575,
+      0.725
+    ],
+    "largura_char_rotulo_m": 46000.0,
+    "altura_rotulo_m": 70000.0,
+    "raio_posto_m": 40000.0,
+    "folga_rotulo_m": 10000.0,
+    "reservada_folga_x_m": 175000.0,
+    "reservada_altura_m": 600000.0,
+    "inset": {
+      "x0": 0.02,
+      "y0": 0.03,
+      "w": 0.23,
+      "h": 0.24
+    },
+    "caixa_final": {
+      "lon_min": -69.067453,
+      "lat_min": -33.699861,
+      "lon_max": -33.764942,
+      "lat_max": -1.188272
+    },
+    "quadro_bounds_5880": {
+      "x_min": 3323065.408,
+      "y_min": 6086417.382,
+      "x_max": 7252055.047,
+      "y_max": 9864034.86
+    }
+  },
+  "versoes": {
+    "pyproj": "3.8.0",
+    "shapely": "2.1.2",
+    "geopandas": "1.1.4",
+    "matplotlib": "3.11.1"
+  },
+  "csv_sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a",
+  "sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a",
+  "linhas": 100
+}

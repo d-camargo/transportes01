@@ -1,0 +1,26 @@
+{
+  "script": "bin/antt_pedagio_apuracao.py",
+  "gerado_em": "2026-11-04T14:19:41.534342+00:00",
+  "commit": "581f92d2eb5ec9144c3071dc00eac48f7ff4a52b",
+  "entradas": {
+    "volume-trafego-equivalente-praca-pedagio-2024_mensal_consolidado.csv": {
+      "caminho": "raw/antt-volume-pedagio/volume-trafego-equivalente-praca-pedagio-2024_mensal_consolidado.csv",
+      "sha256": "0b777d9ad56031de6057d2dab059d99a753c0a2ab18477a83b7d13e9f27846d5"
+    },
+    "volume-trafego-praca-pedagio-2024_mensal_consolidado.csv": {
+      "caminho": "raw/antt-volume-pedagio/volume-trafego-praca-pedagio-2024_mensal_consolidado.csv",
+      "sha256": "fd94d47ef731e1024150584291589841b9827ef64b8c32f579bc80788239c851"
+    }
+  },
+  "constantes": {
+    "linhas_geradas": 174,
+    "ano": 2024,
+    "dias_ano_bissexto": 366
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "3b8d12ef0edf246695b256f0f58d3801c88b5761c57c2236dee129425adfaa1f",
+  "sha256": "3b8d12ef0edf246695b256f0f58d3801c88b5761c57c2236dee129425adfaa1f",
+  "linhas": 174
+}

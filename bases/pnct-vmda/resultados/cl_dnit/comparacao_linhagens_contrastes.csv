@@ -1,0 +1,9 @@
+ano_base,recorte,esquema,retransformacao,modelo,comparador,metrica,estimativa_legado,ic_inf_legado,ic_sup_legado,leitura_legado,estimativa_novo,ic_inf_novo,ic_sup_novo,leitura_novo,leitura_mudou,n_legado,n_novo
+2024,principal_ge240,bloco_corredor,media_lognormal,rede_exp,euclid_c2,delta_geh,-3.7113,-6.2303,-1.1632,melhor,-2.9598,-4.4526,-1.5595,melhor,0,100,100
+2024,principal_ge240,bloco_corredor,media_lognormal,rede_exp,euclid_exp,delta_geh,-2.4462,-4.1633,-0.7754,melhor,-2.7537,-4.1360,-1.4724,melhor,0,100,100
+2024,principal_ge240,loocv,media_lognormal,rede_exp,euclid_c2,delta_geh,-4.6560,-7.2804,-2.2985,melhor,-2.5748,-3.9332,-1.1898,melhor,0,100,100
+2024,principal_ge240,loocv,media_lognormal,rede_exp,euclid_exp,delta_geh,-3.0746,-4.8327,-1.3736,melhor,-2.5789,-3.9368,-1.1943,melhor,0,100,100
+2025_nt,principal_ge240,bloco_corredor,media_lognormal,rede_exp,euclid_c2,delta_geh,-4.3673,-7.6126,-1.0385,melhor,-3.0054,-4.5228,-1.4913,melhor,0,94,94
+2025_nt,principal_ge240,bloco_corredor,media_lognormal,rede_exp,euclid_exp,delta_geh,-3.1078,-5.9148,-0.3695,melhor,-3.0060,-4.5253,-1.4906,melhor,0,94,94
+2025_nt,principal_ge240,loocv,media_lognormal,rede_exp,euclid_c2,delta_geh,1.6243,-1.0021,4.3477,sem_diferenca_demonstrada,-3.5433,-5.1244,-2.0422,melhor,1,94,94
+2025_nt,principal_ge240,loocv,media_lognormal,rede_exp,euclid_exp,delta_geh,1.4509,-1.1819,4.1710,sem_diferenca_demonstrada,-3.5468,-5.1295,-2.0443,melhor,1,94,94

@@ -1,0 +1,44 @@
+{
+  "script": "bin/oficial_in_vs_out_sample.py",
+  "gerado_em": "2026-11-19T20:58:16.342358+00:00",
+  "commit": "9d1a281e83d539865e02408bfaa74da6b8bf7648",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db"
+    }
+  },
+  "constantes": {
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "n_esperado_2024": 100,
+    "n_esperado_2025_nt": 94,
+    "anos": [
+      "2024",
+      "2025_nt"
+    ],
+    "esquemas": [
+      "loocv",
+      "bloco_corredor"
+    ],
+    "grupos": [
+      "A_referencial",
+      "B_fora_referencial",
+      "B1_nao_simulavel",
+      "B2_sem_classificacao",
+      "todos"
+    ],
+    "modelos": [
+      "oficial",
+      "rede_exp",
+      "euclid_exp"
+    ]
+  },
+  "csv_sha256": "9197f5a83cb2476b69fd6dfec6760c5291054fbf3e0300759664fd4644e2fa4f",
+  "sha256": "9197f5a83cb2476b69fd6dfec6760c5291054fbf3e0300759664fd4644e2fa4f",
+  "linhas": 60
+}

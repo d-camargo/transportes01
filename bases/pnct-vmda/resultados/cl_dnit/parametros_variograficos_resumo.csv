@@ -1,0 +1,8 @@
+ano_base,esquema,recorte,modelo,familia,n_dobras,pepita_mediana,pepita_min,pepita_max,patamar_mediana,patamar_min,patamar_max,alcance_mediana_km,alcance_min_km,alcance_max_km,sse_mediana
+2024,loocv,principal_ge240,rede_exp,exponencial,100,0.5036,0.4942,0.5132,0.8837,0.8646,0.8886,2255.21,1991.70,2531.55,144.029160
+2024,loocv,principal_ge240,euclid_exp,exponencial,100,0.5172,0.5080,0.5250,0.8795,0.8604,0.8847,1855.11,1627.40,2097.79,175.218187
+2024,loocv,principal_ge240,euclid_c2,exponencial,100,0.5171,0.5079,0.5249,0.8794,0.8603,0.8846,1853.35,1625.96,2095.61,175.561484
+2024,bloco_corredor,principal_ge240,rede_exp,exponencial,9,0.4883,0.4779,0.5201,0.8919,0.8506,0.9251,2366.15,1817.08,3410.05,144.340492
+2024,bloco_corredor,principal_ge240,euclid_exp,exponencial,9,0.5044,0.4922,0.5325,0.8976,0.8424,0.9334,1926.10,1449.50,3038.33,174.662282
+2024,bloco_corredor,principal_ge240,euclid_c2,exponencial,8,0.5153,0.4921,0.5324,0.8963,0.8423,0.9331,1997.24,1448.23,3033.81,180.914142
+2024,bloco_corredor,principal_ge240,euclid_c2,esferico,1,0.5395,0.5395,0.5395,0.8676,0.8676,0.8676,1181.25,1181.25,1181.25,157.357845

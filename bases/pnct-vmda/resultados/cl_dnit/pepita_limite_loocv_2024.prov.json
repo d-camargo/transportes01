@@ -1,0 +1,69 @@
+{
+  "script": "bin/estrutura_lags_pepita_2024.py",
+  "gerado_em": "2026-11-07T23:53:44.938856+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+      "sha256": "838ede6ade9307aa401e414b7dd3a0b42d64df647b6ad5110ce3c2972279b2d7"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_distancias_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.prov.json",
+      "sha256": "436425db72d82cb0ba9217eb4af932ef2d881709fdef8b2909c573d8c9aa93ab"
+    },
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_variogramas_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.prov.json",
+      "sha256": "b32edec709ff3841247393408e3d1b208e0150bfa04b6a4cd55e8551519f89fa"
+    },
+    "semivariograma_empirico_2024": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/semivariograma_empirico_2024.csv",
+      "sha256": "8f526a6d11a70e88c27d251468df15c05466be0c7535d0ee3e8e8063da20696a",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "semivariograma_empirico_2024_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/semivariograma_empirico_2024.prov.json",
+      "sha256": "72c59aca83d6a48b04ebf789e86a60b23e628dae3aa7ad4f2d3c89bbc5f6c766"
+    },
+    "parametros_variograficos_resumo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/parametros_variograficos_resumo.csv",
+      "sha256": "638fc74a97660494eb660895970667caa5894ec58395f75dac8495fdaa74c9a0",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "parametros_variograficos_resumo_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/parametros_variograficos_resumo.prov.json",
+      "sha256": "84932e56b318953202e4ad7f5f10c6acb7693fa59e7484d94a9c79a241431ffb"
+    },
+    "kriging_benchmark_justo_fonte": {
+      "caminho": "/home/diego/projects/dados/bin/kriging_benchmark_justo.py",
+      "sha256": "19dafe8230487b51e72f56e8dfa67325186fd9ce7b4a428d426531749bfd7f3c"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "esquema": "loocv",
+    "recorte": "principal_ge240",
+    "modelos": [
+      "rede_exp",
+      "euclid_c2"
+    ],
+    "criterio_zero": "pepita_4casas_igual_0.0000"
+  },
+  "csv_sha256": "095db1ae14229e7db75f9eea9c07447f54573740fc4ba0dc159b622038af1567",
+  "sha256": "095db1ae14229e7db75f9eea9c07447f54573740fc4ba0dc159b622038af1567",
+  "linhas": 2
+}

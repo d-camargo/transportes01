@@ -1,0 +1,2047 @@
+{
+  "fonte_url": "https://servicos.dnit.gov.br/dadospnct-api/api/v1/downloads/file?path=Volume%20M%C3%A9dio%20Di%C3%A1rio%20Anual%20%28VMDa%29/2024/%28Camada%20VGeo%29%20VMDa%20-%20Modelagem%202024.zip",
+  "fonte_data_acesso": "2026-10-17",
+  "arquivo_origem": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_postos.csv",
+    "sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a"
+  },
+  "recorte": "Brasil (ano-base 2024, recorte principal_ge240, linhagem cl_dnit): 10 corredores (BR-040, 050, 101, 116, 153, 163, 262, 364, 376, 381) sobre a rede VGeo do DNIT 2024 sem conectores (27.122 km; inclui trechos coincidentes e sob jurisdição estadual); 100 postos-alvo do PNCT e 589 pontos de contagem de treino dentro do quadro (antt=113, artesp=111, pnct_cobertura=42, pnct_continua=323); quadro EPSG:4674 lon [-69.07, -33.76], lat [-33.70, -1.19], bounds EPSG:5880 x [3323065.4, 7252055.0], y [6086417.4, 9864034.9]",
+  "dados_plotados": [
+    {
+      "serie": null,
+      "x": "166103ba-baf0-4fed-a3cd-baf5f0529e93",
+      "y": -44.196222
+    },
+    {
+      "serie": null,
+      "x": "166103ba-baf0-4fed-a3cd-baf5f0529e93",
+      "y": -19.66375
+    },
+    {
+      "serie": null,
+      "x": "d5651b8f-ce9a-4c2e-a62a-71933ddb24dc",
+      "y": -46.13595
+    },
+    {
+      "serie": null,
+      "x": "d5651b8f-ce9a-4c2e-a62a-71933ddb24dc",
+      "y": -17.791831
+    },
+    {
+      "serie": null,
+      "x": "d3960e9e-192b-4fb7-985d-de46eaf44e10",
+      "y": -47.692703
+    },
+    {
+      "serie": null,
+      "x": "d3960e9e-192b-4fb7-985d-de46eaf44e10",
+      "y": -16.699408
+    },
+    {
+      "serie": null,
+      "x": "38b4b4f9-7630-4663-b9e6-66b3ab72e80e",
+      "y": -43.689083
+    },
+    {
+      "serie": null,
+      "x": "38b4b4f9-7630-4663-b9e6-66b3ab72e80e",
+      "y": -21.244083
+    },
+    {
+      "serie": null,
+      "x": "4343fb97-df64-4334-b8b0-de14b8751880",
+      "y": -43.130072
+    },
+    {
+      "serie": null,
+      "x": "4343fb97-df64-4334-b8b0-de14b8751880",
+      "y": -22.217556
+    },
+    {
+      "serie": null,
+      "x": "8d76d2f2-8b23-447f-8491-d511cbccdd86",
+      "y": -39.496675
+    },
+    {
+      "serie": null,
+      "x": "8d76d2f2-8b23-447f-8491-d511cbccdd86",
+      "y": -13.84185
+    },
+    {
+      "serie": null,
+      "x": "73363dbc-8900-4278-ac59-b61934988be9",
+      "y": -48.681889
+    },
+    {
+      "serie": null,
+      "x": "73363dbc-8900-4278-ac59-b61934988be9",
+      "y": -26.787361
+    },
+    {
+      "serie": null,
+      "x": "9f1a516a-bf4b-4f21-9c45-44102ba5278e",
+      "y": -40.501219
+    },
+    {
+      "serie": null,
+      "x": "9f1a516a-bf4b-4f21-9c45-44102ba5278e",
+      "y": -20.592917
+    },
+    {
+      "serie": null,
+      "x": "b34ff6ad-5135-4a51-a5f2-e62ad6957a6a",
+      "y": -40.386417
+    },
+    {
+      "serie": null,
+      "x": "b34ff6ad-5135-4a51-a5f2-e62ad6957a6a",
+      "y": -20.048772
+    },
+    {
+      "serie": null,
+      "x": "00b7f256-25fa-4fd6-b9b0-026e9cf0ece8",
+      "y": -35.332639
+    },
+    {
+      "serie": null,
+      "x": "00b7f256-25fa-4fd6-b9b0-026e9cf0ece8",
+      "y": -8.438389
+    },
+    {
+      "serie": null,
+      "x": "a8c78a7a-81bc-47df-8f65-cb616e138b6c",
+      "y": -39.5586
+    },
+    {
+      "serie": null,
+      "x": "a8c78a7a-81bc-47df-8f65-cb616e138b6c",
+      "y": -17.0692
+    },
+    {
+      "serie": null,
+      "x": "d92b8fe5-2069-4167-a9cd-ca34d77752d5",
+      "y": -39.310047
+    },
+    {
+      "serie": null,
+      "x": "d92b8fe5-2069-4167-a9cd-ca34d77752d5",
+      "y": -14.75655
+    },
+    {
+      "serie": null,
+      "x": "2f0772fc-87af-4038-861d-fb8aa086e54e",
+      "y": -39.587986
+    },
+    {
+      "serie": null,
+      "x": "2f0772fc-87af-4038-861d-fb8aa086e54e",
+      "y": -16.293383
+    },
+    {
+      "serie": null,
+      "x": "38af3b78-a39f-4bd9-b7d1-e20d3b76f044",
+      "y": -40.287114
+    },
+    {
+      "serie": null,
+      "x": "38af3b78-a39f-4bd9-b7d1-e20d3b76f044",
+      "y": -19.689161
+    },
+    {
+      "serie": null,
+      "x": "5a3821b3-c722-4655-acc8-a944cbb49d5e",
+      "y": -37.422761
+    },
+    {
+      "serie": null,
+      "x": "5a3821b3-c722-4655-acc8-a944cbb49d5e",
+      "y": -11.225869
+    },
+    {
+      "serie": null,
+      "x": "cc4b15ac-2a54-47bb-b9f4-58b09aea6dac",
+      "y": -37.140444
+    },
+    {
+      "serie": null,
+      "x": "cc4b15ac-2a54-47bb-b9f4-58b09aea6dac",
+      "y": -10.803111
+    },
+    {
+      "serie": null,
+      "x": "999b5e62-05fa-4b29-85af-b1a5c166a79d",
+      "y": -48.69875
+    },
+    {
+      "serie": null,
+      "x": "999b5e62-05fa-4b29-85af-b1a5c166a79d",
+      "y": -28.205083
+    },
+    {
+      "serie": null,
+      "x": "caa0ab68-6c86-4a8c-9b65-ffa0bf344a38",
+      "y": -48.6
+    },
+    {
+      "serie": null,
+      "x": "caa0ab68-6c86-4a8c-9b65-ffa0bf344a38",
+      "y": -27.079139
+    },
+    {
+      "serie": null,
+      "x": "642583d9-b953-4568-8633-b3fab35cc0f0",
+      "y": -41.750483
+    },
+    {
+      "serie": null,
+      "x": "642583d9-b953-4568-8633-b3fab35cc0f0",
+      "y": -22.203925
+    },
+    {
+      "serie": null,
+      "x": "ad9181f7-01cf-4cca-b40b-d1576b3f81ab",
+      "y": -41.339972
+    },
+    {
+      "serie": null,
+      "x": "ad9181f7-01cf-4cca-b40b-d1576b3f81ab",
+      "y": -21.462511
+    },
+    {
+      "serie": null,
+      "x": "2d488cd1-1ee8-4cb5-b509-857d73b94d0d",
+      "y": -41.411139
+    },
+    {
+      "serie": null,
+      "x": "2d488cd1-1ee8-4cb5-b509-857d73b94d0d",
+      "y": -21.830556
+    },
+    {
+      "serie": null,
+      "x": "ca7e9258-ab77-4ed2-8abd-f8c9ae2fea9d",
+      "y": -48.907389
+    },
+    {
+      "serie": null,
+      "x": "ca7e9258-ab77-4ed2-8abd-f8c9ae2fea9d",
+      "y": -26.169889
+    },
+    {
+      "serie": null,
+      "x": "bfc5f45d-3365-4a77-89ec-f31592277463",
+      "y": -35.264942
+    },
+    {
+      "serie": null,
+      "x": "bfc5f45d-3365-4a77-89ec-f31592277463",
+      "y": -5.960708
+    },
+    {
+      "serie": null,
+      "x": "2418324e-dd7d-46ce-a6de-76b16b1fecbc",
+      "y": -44.558067
+    },
+    {
+      "serie": null,
+      "x": "2418324e-dd7d-46ce-a6de-76b16b1fecbc",
+      "y": -23.036411
+    },
+    {
+      "serie": null,
+      "x": "04156cad-2f66-40d2-9cfe-88b5a2610840",
+      "y": -38.654025
+    },
+    {
+      "serie": null,
+      "x": "04156cad-2f66-40d2-9cfe-88b5a2610840",
+      "y": -6.083028
+    },
+    {
+      "serie": null,
+      "x": "c286af1d-9191-4e0a-b63a-2a881b7a14a4",
+      "y": -46.187603
+    },
+    {
+      "serie": null,
+      "x": "c286af1d-9191-4e0a-b63a-2a881b7a14a4",
+      "y": -23.352031
+    },
+    {
+      "serie": null,
+      "x": "14cc1034-828a-450c-a2ce-ac2f848e7037",
+      "y": -50.431778
+    },
+    {
+      "serie": null,
+      "x": "14cc1034-828a-450c-a2ce-ac2f848e7037",
+      "y": -27.367333
+    },
+    {
+      "serie": null,
+      "x": "4fb4d93e-48a0-489f-b9cb-c3bc74d7ee6f",
+      "y": -42.142111
+    },
+    {
+      "serie": null,
+      "x": "4fb4d93e-48a0-489f-b9cb-c3bc74d7ee6f",
+      "y": -20.005306
+    },
+    {
+      "serie": null,
+      "x": "4fc1fc6a-4473-4124-b217-5c65f3782b62",
+      "y": -42.156214
+    },
+    {
+      "serie": null,
+      "x": "4fc1fc6a-4473-4124-b217-5c65f3782b62",
+      "y": -20.420353
+    },
+    {
+      "serie": null,
+      "x": "4bab51a3-1f23-42d8-a021-40b11589e1ef",
+      "y": -40.664806
+    },
+    {
+      "serie": null,
+      "x": "4bab51a3-1f23-42d8-a021-40b11589e1ef",
+      "y": -14.743194
+    },
+    {
+      "serie": null,
+      "x": "979e0672-9db8-4205-874d-9cc268e3c1bd",
+      "y": -38.898669
+    },
+    {
+      "serie": null,
+      "x": "979e0672-9db8-4205-874d-9cc268e3c1bd",
+      "y": -11.2368
+    },
+    {
+      "serie": null,
+      "x": "a1123c6c-727b-4080-ac15-592961370122",
+      "y": -38.493056
+    },
+    {
+      "serie": null,
+      "x": "a1123c6c-727b-4080-ac15-592961370122",
+      "y": -4.2775
+    },
+    {
+      "serie": null,
+      "x": "561fcab2-e56e-49fe-9fb5-4a6c8cc03394",
+      "y": -39.124286
+    },
+    {
+      "serie": null,
+      "x": "561fcab2-e56e-49fe-9fb5-4a6c8cc03394",
+      "y": -8.111303
+    },
+    {
+      "serie": null,
+      "x": "bcb3b03d-8f54-43d7-ae79-69ef103f9269",
+      "y": -41.503167
+    },
+    {
+      "serie": null,
+      "x": "bcb3b03d-8f54-43d7-ae79-69ef103f9269",
+      "y": -17.761219
+    },
+    {
+      "serie": null,
+      "x": "426e646d-800a-4a62-ae52-a3183c2422d8",
+      "y": -42.731958
+    },
+    {
+      "serie": null,
+      "x": "426e646d-800a-4a62-ae52-a3183c2422d8",
+      "y": -21.752178
+    },
+    {
+      "serie": null,
+      "x": "2dcba5d4-e759-4a4f-a893-b1da00f6f53e",
+      "y": -41.567219
+    },
+    {
+      "serie": null,
+      "x": "2dcba5d4-e759-4a4f-a893-b1da00f6f53e",
+      "y": -17.992461
+    },
+    {
+      "serie": null,
+      "x": "3db0c94a-ba1d-4b56-9259-6e8dcfe1bc88",
+      "y": -50.450639
+    },
+    {
+      "serie": null,
+      "x": "3db0c94a-ba1d-4b56-9259-6e8dcfe1bc88",
+      "y": -27.256194
+    },
+    {
+      "serie": null,
+      "x": "2ad6c5ec-5a49-4e58-a8d2-5b580ca6f65c",
+      "y": -49.316528
+    },
+    {
+      "serie": null,
+      "x": "2ad6c5ec-5a49-4e58-a8d2-5b580ca6f65c",
+      "y": -25.620417
+    },
+    {
+      "serie": null,
+      "x": "d7d157e8-7c70-4858-ba12-4b2a43ee578c",
+      "y": -48.743722
+    },
+    {
+      "serie": null,
+      "x": "d7d157e8-7c70-4858-ba12-4b2a43ee578c",
+      "y": -25.107972
+    },
+    {
+      "serie": null,
+      "x": "dc828ca7-abde-49a6-9937-1e2ec703f383",
+      "y": -49.120833
+    },
+    {
+      "serie": null,
+      "x": "dc828ca7-abde-49a6-9937-1e2ec703f383",
+      "y": -25.501472
+    },
+    {
+      "serie": null,
+      "x": "26662438-293e-46d2-a0bb-1db215f851c6",
+      "y": -43.009939
+    },
+    {
+      "serie": null,
+      "x": "26662438-293e-46d2-a0bb-1db215f851c6",
+      "y": -22.577247
+    },
+    {
+      "serie": null,
+      "x": "224485a2-fdd9-425d-87e1-b414553cb909",
+      "y": -42.834467
+    },
+    {
+      "serie": null,
+      "x": "224485a2-fdd9-425d-87e1-b414553cb909",
+      "y": -22.17285
+    },
+    {
+      "serie": null,
+      "x": "e60d991e-3b0c-46c5-9aaf-0259de1069b1",
+      "y": -51.114778
+    },
+    {
+      "serie": null,
+      "x": "e60d991e-3b0c-46c5-9aaf-0259de1069b1",
+      "y": -29.5995
+    },
+    {
+      "serie": null,
+      "x": "de112592-eb2f-4f8a-96d9-4673404b883b",
+      "y": -50.488806
+    },
+    {
+      "serie": null,
+      "x": "de112592-eb2f-4f8a-96d9-4673404b883b",
+      "y": -27.959389
+    },
+    {
+      "serie": null,
+      "x": "11818a0c-c905-4678-81f6-0bc13219cc47",
+      "y": -53.016833
+    },
+    {
+      "serie": null,
+      "x": "11818a0c-c905-4678-81f6-0bc13219cc47",
+      "y": -32.199861
+    },
+    {
+      "serie": null,
+      "x": "9ab6547c-5076-4ae4-8624-ac11ed40e1b6",
+      "y": -51.511722
+    },
+    {
+      "serie": null,
+      "x": "9ab6547c-5076-4ae4-8624-ac11ed40e1b6",
+      "y": -30.545722
+    },
+    {
+      "serie": null,
+      "x": "8dbf34e8-e836-499e-a3e1-8180b80603e2",
+      "y": -51.406059
+    },
+    {
+      "serie": null,
+      "x": "8dbf34e8-e836-499e-a3e1-8180b80603e2",
+      "y": -30.259863
+    },
+    {
+      "serie": null,
+      "x": "96017e90-d930-46ac-9268-84a642daf9a9",
+      "y": -49.057383
+    },
+    {
+      "serie": null,
+      "x": "96017e90-d930-46ac-9268-84a642daf9a9",
+      "y": -16.071142
+    },
+    {
+      "serie": null,
+      "x": "498338eb-f13b-44e3-a48c-7b7d1673c8b6",
+      "y": -49.352833
+    },
+    {
+      "serie": null,
+      "x": "498338eb-f13b-44e3-a48c-7b7d1673c8b6",
+      "y": -14.908194
+    },
+    {
+      "serie": null,
+      "x": "39c0deb1-1306-41dd-bf11-04557291afc3",
+      "y": -50.639278
+    },
+    {
+      "serie": null,
+      "x": "39c0deb1-1306-41dd-bf11-04557291afc3",
+      "y": -25.269
+    },
+    {
+      "serie": null,
+      "x": "79aee183-9382-4a04-96e9-7445a40fa200",
+      "y": -50.063889
+    },
+    {
+      "serie": null,
+      "x": "79aee183-9382-4a04-96e9-7445a40fa200",
+      "y": -23.372444
+    },
+    {
+      "serie": null,
+      "x": "842c220c-6ccd-4e1a-8ad7-4f307728f7fb",
+      "y": -53.939667
+    },
+    {
+      "serie": null,
+      "x": "842c220c-6ccd-4e1a-8ad7-4f307728f7fb",
+      "y": -31.312417
+    },
+    {
+      "serie": null,
+      "x": "934061d0-5c7a-4e70-95ca-18b68c8110cb",
+      "y": -51.933694
+    },
+    {
+      "serie": null,
+      "x": "934061d0-5c7a-4e70-95ca-18b68c8110cb",
+      "y": -27.187583
+    },
+    {
+      "serie": null,
+      "x": "40a1ef29-64f0-40d0-ae7d-1b682fa4e22b",
+      "y": -49.25426
+    },
+    {
+      "serie": null,
+      "x": "40a1ef29-64f0-40d0-ae7d-1b682fa4e22b",
+      "y": -16.903144
+    },
+    {
+      "serie": null,
+      "x": "4c187787-ec15-4818-a809-cbf20ee6ea04",
+      "y": -49.085686
+    },
+    {
+      "serie": null,
+      "x": "4c187787-ec15-4818-a809-cbf20ee6ea04",
+      "y": -16.478364
+    },
+    {
+      "serie": null,
+      "x": "21391d85-a772-4f9b-8d72-701091963356",
+      "y": -49.190278
+    },
+    {
+      "serie": null,
+      "x": "21391d85-a772-4f9b-8d72-701091963356",
+      "y": -18.435361
+    },
+    {
+      "serie": null,
+      "x": "7bd428c3-90ea-44e4-b5d4-d20fd6b51140",
+      "y": -49.92115
+    },
+    {
+      "serie": null,
+      "x": "7bd428c3-90ea-44e4-b5d4-d20fd6b51140",
+      "y": -22.275078
+    },
+    {
+      "serie": null,
+      "x": "4fae97c5-49b4-48e6-9c71-44ff7e30900f",
+      "y": -51.180306
+    },
+    {
+      "serie": null,
+      "x": "4fae97c5-49b4-48e6-9c71-44ff7e30900f",
+      "y": -26.276278
+    },
+    {
+      "serie": null,
+      "x": "538c6362-7a33-483f-9a85-55d177c35769",
+      "y": -49.780369
+    },
+    {
+      "serie": null,
+      "x": "538c6362-7a33-483f-9a85-55d177c35769",
+      "y": -21.504978
+    },
+    {
+      "serie": null,
+      "x": "0fea6aaa-c2ae-4483-ac4b-5a2a411911b1",
+      "y": -53.051333
+    },
+    {
+      "serie": null,
+      "x": "0fea6aaa-c2ae-4483-ac4b-5a2a411911b1",
+      "y": -30.249667
+    },
+    {
+      "serie": null,
+      "x": "87eea2bf-cb4d-4217-9190-4ac42027a48e",
+      "y": -48.530008
+    },
+    {
+      "serie": null,
+      "x": "87eea2bf-cb4d-4217-9190-4ac42027a48e",
+      "y": -6.423047
+    },
+    {
+      "serie": null,
+      "x": "f2070872-aba9-4715-90a2-65fcdf27073d",
+      "y": -48.249189
+    },
+    {
+      "serie": null,
+      "x": "f2070872-aba9-4715-90a2-65fcdf27073d",
+      "y": -7.223497
+    },
+    {
+      "serie": null,
+      "x": "fa09c670-a94e-469d-ab97-61a95de67288",
+      "y": -49.165847
+    },
+    {
+      "serie": null,
+      "x": "fa09c670-a94e-469d-ab97-61a95de67288",
+      "y": -12.148836
+    },
+    {
+      "serie": null,
+      "x": "abbb7a00-79e5-4487-9697-7dcaab8dc4bf",
+      "y": -54.796889
+    },
+    {
+      "serie": null,
+      "x": "abbb7a00-79e5-4487-9697-7dcaab8dc4bf",
+      "y": -22.408556
+    },
+    {
+      "serie": null,
+      "x": "598f4a58-de00-465e-89f0-66029db22c4c",
+      "y": -54.427806
+    },
+    {
+      "serie": null,
+      "x": "598f4a58-de00-465e-89f0-66029db22c4c",
+      "y": -21.631944
+    },
+    {
+      "serie": null,
+      "x": "55e81ca9-b75e-4ced-ab0f-9499d1bf3d44",
+      "y": -53.822167
+    },
+    {
+      "serie": null,
+      "x": "55e81ca9-b75e-4ced-ab0f-9499d1bf3d44",
+      "y": -24.658028
+    },
+    {
+      "serie": null,
+      "x": "8a41d84a-d708-4929-8b4b-9ae59224eac7",
+      "y": -54.38775
+    },
+    {
+      "serie": null,
+      "x": "8a41d84a-d708-4929-8b4b-9ae59224eac7",
+      "y": -19.983833
+    },
+    {
+      "serie": null,
+      "x": "7b428592-9f54-44f5-b627-d00be3ccaa44",
+      "y": -54.513583
+    },
+    {
+      "serie": null,
+      "x": "7b428592-9f54-44f5-b627-d00be3ccaa44",
+      "y": -19.458083
+    },
+    {
+      "serie": null,
+      "x": "948d7680-27e7-4c81-b979-fb7b0cd9f1c3",
+      "y": -54.8711
+    },
+    {
+      "serie": null,
+      "x": "948d7680-27e7-4c81-b979-fb7b0cd9f1c3",
+      "y": -2.688272
+    },
+    {
+      "serie": null,
+      "x": "713efa34-7677-4fe4-a587-d8cb67094b4d",
+      "y": -53.601306
+    },
+    {
+      "serie": null,
+      "x": "713efa34-7677-4fe4-a587-d8cb67094b4d",
+      "y": -25.185778
+    },
+    {
+      "serie": null,
+      "x": "c4a3f126-44ef-42a8-a14e-1a1d8acca788",
+      "y": -44.299736
+    },
+    {
+      "serie": null,
+      "x": "c4a3f126-44ef-42a8-a14e-1a1d8acca788",
+      "y": -19.972717
+    },
+    {
+      "serie": null,
+      "x": "9c7b7930-84c6-4772-a00f-b1473f1653c6",
+      "y": -41.084064
+    },
+    {
+      "serie": null,
+      "x": "9c7b7930-84c6-4772-a00f-b1473f1653c6",
+      "y": -20.356788
+    },
+    {
+      "serie": null,
+      "x": "01365ffa-9bc1-4f69-9969-1831204a5c07",
+      "y": -40.498975
+    },
+    {
+      "serie": null,
+      "x": "01365ffa-9bc1-4f69-9969-1831204a5c07",
+      "y": -20.384308
+    },
+    {
+      "serie": null,
+      "x": "5a6f3825-29ec-4500-85ee-f7f295776bc9",
+      "y": -41.82805
+    },
+    {
+      "serie": null,
+      "x": "5a6f3825-29ec-4500-85ee-f7f295776bc9",
+      "y": -20.252703
+    },
+    {
+      "serie": null,
+      "x": "efd016b0-b411-4350-80cd-e8435085f954",
+      "y": -42.6315
+    },
+    {
+      "serie": null,
+      "x": "efd016b0-b411-4350-80cd-e8435085f954",
+      "y": -20.230411
+    },
+    {
+      "serie": null,
+      "x": "511e4602-5b95-4589-96b3-f9a4823981a2",
+      "y": -46.039119
+    },
+    {
+      "serie": null,
+      "x": "511e4602-5b95-4589-96b3-f9a4823981a2",
+      "y": -19.686619
+    },
+    {
+      "serie": null,
+      "x": "e5f7ff1b-ea73-49de-a90c-02326614d0ac",
+      "y": -46.461236
+    },
+    {
+      "serie": null,
+      "x": "e5f7ff1b-ea73-49de-a90c-02326614d0ac",
+      "y": -19.585102
+    },
+    {
+      "serie": null,
+      "x": "805f46e7-d1a6-4151-8670-564b279a47ce",
+      "y": -45.158817
+    },
+    {
+      "serie": null,
+      "x": "805f46e7-d1a6-4151-8670-564b279a47ce",
+      "y": -19.790342
+    },
+    {
+      "serie": null,
+      "x": "1bb96d10-2fcb-4932-9bb6-3afa41f86d12",
+      "y": -54.906585
+    },
+    {
+      "serie": null,
+      "x": "1bb96d10-2fcb-4932-9bb6-3afa41f86d12",
+      "y": -20.428406
+    },
+    {
+      "serie": null,
+      "x": "8030b58e-79c1-4b78-bc9c-ba5699a190ad",
+      "y": -56.687778
+    },
+    {
+      "serie": null,
+      "x": "8030b58e-79c1-4b78-bc9c-ba5699a190ad",
+      "y": -20.132944
+    },
+    {
+      "serie": null,
+      "x": "a1e27654-8030-4aff-8806-76df9080ee17",
+      "y": -67.567453
+    },
+    {
+      "serie": null,
+      "x": "a1e27654-8030-4aff-8806-76df9080ee17",
+      "y": -10.074139
+    },
+    {
+      "serie": null,
+      "x": "56957ff9-ebf3-4fa2-9c2d-f358113bdfb6",
+      "y": -57.934744
+    },
+    {
+      "serie": null,
+      "x": "56957ff9-ebf3-4fa2-9c2d-f358113bdfb6",
+      "y": -13.516114
+    },
+    {
+      "serie": null,
+      "x": "15db03cb-9402-4b9f-b51f-2dced047d1fa",
+      "y": -63.98015
+    },
+    {
+      "serie": null,
+      "x": "15db03cb-9402-4b9f-b51f-2dced047d1fa",
+      "y": -8.944747
+    },
+    {
+      "serie": null,
+      "x": "50a71689-06cd-4c26-9a39-19729becb4c1",
+      "y": -61.249279
+    },
+    {
+      "serie": null,
+      "x": "50a71689-06cd-4c26-9a39-19729becb4c1",
+      "y": -11.59193
+    },
+    {
+      "serie": null,
+      "x": "091c70ea-1d9d-4a2f-ba76-fa0771b3a136",
+      "y": -50.952292
+    },
+    {
+      "serie": null,
+      "x": "091c70ea-1d9d-4a2f-ba76-fa0771b3a136",
+      "y": -18.725514
+    },
+    {
+      "serie": null,
+      "x": "866732fa-1dc7-4f6d-963e-4f56a3552b06",
+      "y": -56.237728
+    },
+    {
+      "serie": null,
+      "x": "866732fa-1dc7-4f6d-963e-4f56a3552b06",
+      "y": -14.480372
+    },
+    {
+      "serie": null,
+      "x": "4b9a6d79-5700-4b5a-b16d-2f9392772236",
+      "y": -62.021978
+    },
+    {
+      "serie": null,
+      "x": "4b9a6d79-5700-4b5a-b16d-2f9392772236",
+      "y": -10.804725
+    },
+    {
+      "serie": null,
+      "x": "02e29e2e-5902-4318-88b3-94991b7d34fc",
+      "y": -51.564278
+    },
+    {
+      "serie": null,
+      "x": "02e29e2e-5902-4318-88b3-94991b7d34fc",
+      "y": -23.585228
+    },
+    {
+      "serie": null,
+      "x": "0af13e9c-7d57-474d-808f-61be5991761a",
+      "y": -49.869667
+    },
+    {
+      "serie": null,
+      "x": "0af13e9c-7d57-474d-808f-61be5991761a",
+      "y": -25.321417
+    },
+    {
+      "serie": null,
+      "x": "b71c1527-fd7a-4b86-b85b-8ffafc0cade2",
+      "y": -50.415389
+    },
+    {
+      "serie": null,
+      "x": "b71c1527-fd7a-4b86-b85b-8ffafc0cade2",
+      "y": -24.913056
+    },
+    {
+      "serie": null,
+      "x": "f74054a4-e4e6-4fc1-a7fe-8adab02bdbac",
+      "y": -54.659833
+    },
+    {
+      "serie": null,
+      "x": "f74054a4-e4e6-4fc1-a7fe-8adab02bdbac",
+      "y": -22.231889
+    },
+    {
+      "serie": null,
+      "x": "2711cb32-80a2-4918-81a6-a1d8d261f943",
+      "y": -49.681528
+    },
+    {
+      "serie": null,
+      "x": "2711cb32-80a2-4918-81a6-a1d8d261f943",
+      "y": -25.470611
+    },
+    {
+      "serie": null,
+      "x": "76316531-cd90-463c-81bb-013b6f9345ad",
+      "y": -51.748694
+    },
+    {
+      "serie": null,
+      "x": "76316531-cd90-463c-81bb-013b6f9345ad",
+      "y": -23.50375
+    },
+    {
+      "serie": null,
+      "x": "73d5bdb3-8a27-4929-bbdf-462535628790",
+      "y": -52.048472
+    },
+    {
+      "serie": null,
+      "x": "73d5bdb3-8a27-4929-bbdf-462535628790",
+      "y": -23.375917
+    },
+    {
+      "serie": null,
+      "x": "82b14610-c1dc-4216-a638-444c028be032",
+      "y": -51.261139
+    },
+    {
+      "serie": null,
+      "x": "82b14610-c1dc-4216-a638-444c028be032",
+      "y": -23.839139
+    },
+    {
+      "serie": null,
+      "x": "aa7d4dfc-2511-47b4-99e1-aab5a7e93850",
+      "y": -43.293311
+    },
+    {
+      "serie": null,
+      "x": "aa7d4dfc-2511-47b4-99e1-aab5a7e93850",
+      "y": -19.851237
+    },
+    {
+      "serie": null,
+      "x": "f4e5b60d-7917-42f3-9a72-094657ab3c3b",
+      "y": -42.057589
+    },
+    {
+      "serie": null,
+      "x": "f4e5b60d-7917-42f3-9a72-094657ab3c3b",
+      "y": -18.940136
+    },
+    {
+      "serie": null,
+      "x": "17fd7375-74ff-44f9-b019-7300c0ac3cfd",
+      "y": -42.716339
+    },
+    {
+      "serie": null,
+      "x": "17fd7375-74ff-44f9-b019-7300c0ac3cfd",
+      "y": -19.573811
+    },
+    {
+      "serie": null,
+      "x": "ba3feee3-61e4-44dd-932d-07ebec19361b",
+      "y": -45.841881
+    },
+    {
+      "serie": null,
+      "x": "ba3feee3-61e4-44dd-932d-07ebec19361b",
+      "y": -22.18085
+    },
+    {
+      "serie": null,
+      "x": "640ee8d6-0556-4618-aa29-e434ff876933",
+      "y": -43.468753
+    },
+    {
+      "serie": null,
+      "x": "640ee8d6-0556-4618-aa29-e434ff876933",
+      "y": -19.75855
+    }
+  ],
+  "grafico": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/mapa_area_estudo_2024_en.png",
+    "sha256": "caf0f4fa1984b8f0b78de1bbab40e7fc7327e3adb06dfdc766c8a882a221c597"
+  },
+  "grafico_pdf": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/mapa_area_estudo_2024_en.pdf",
+    "sha256": "2060df2a3096bb9d6a0e37b0fefbf9840ed19586b5a3356ea09b5cdb984eed39"
+  },
+  "alt_sugerido": "Study area map covering the 10 highway corridors of the DNIT VGeo network (27,122 km; 2,486 links excluding connectors), classified into reference links by DNIT published GEH band (A: 243, B: 32, C: 1 with upward triangle marker, D: 2 with downward triangle marker), simulated links (1,278), and other links in neutral gray (930), along with the 100 PNCT target stations and 589 count points used in training.",
+  "gerado_em": "2026-12-05T19:10:38.986042+00:00",
+  "script": "bin/mapa_area_estudo_2024.py",
+  "caixas_rotulos": {
+    "040": [
+      385.17,
+      471.91,
+      421.17,
+      481.08
+    ],
+    "050": [
+      377.64,
+      497.61,
+      413.64,
+      506.78
+    ],
+    "101": [
+      544.65,
+      541.13,
+      580.65,
+      550.3
+    ],
+    "116": [
+      477.56,
+      567.1,
+      513.56,
+      576.27
+    ],
+    "153": [
+      339.14,
+      591.85,
+      375.14,
+      601.02
+    ],
+    "163": [
+      228.23,
+      635.22,
+      264.23,
+      644.39
+    ],
+    "262": [
+      483.66,
+      373.87,
+      519.66,
+      383.04
+    ],
+    "364": [
+      186.36,
+      505.51,
+      222.36,
+      514.68
+    ],
+    "376": [
+      369.75,
+      319.31,
+      405.75,
+      328.48
+    ],
+    "381": [
+      392.38,
+      335.7,
+      428.38,
+      344.87
+    ]
+  },
+  "marcadores_geh": [
+    {
+      "id_pnct": "14978",
+      "faixa": "D",
+      "br": "163",
+      "lon": "-54.762942",
+      "lat": "-16.292897"
+    },
+    {
+      "id_pnct": "19496",
+      "faixa": "C",
+      "br": "381",
+      "lon": "-43.451556",
+      "lat": "-19.768832"
+    },
+    {
+      "id_pnct": "34367",
+      "faixa": "D",
+      "br": "116",
+      "lon": "-47.748026",
+      "lat": "-24.408477"
+    }
+  ],
+  "fontes": {
+    "dnit_vgeo": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+      "url": "https://servicos.dnit.gov.br/dadospnct-api/api/v1/downloads/file?path=Volume%20M%C3%A9dio%20Di%C3%A1rio%20Anual%20%28VMDa%29/2024/%28Camada%20VGeo%29%20VMDa%20-%20Modelagem%202024.zip",
+      "data_acesso": "2026-10-17"
+    },
+    "geobr_uf": {
+      "caminho": "raw/geo-referencia/states2019",
+      "fonte": "IBGE via IPEA/geobr (GPKG legacy, state 2019 simplified)"
+    },
+    "benchmark": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62"
+    },
+    "vmda_2024_xlsx": {
+      "caminho": "raw/pnct-vmda/VMDa_2024.xlsx",
+      "sha256": "fbd4bdb3cc57a3c1387a1f454dbc07680401d31870dff610fca7057245f8586c",
+      "url": "https://servicos.dnit.gov.br/dadospnct-api/api/v1/downloads/file?path=Volume%20M%C3%A9dio%20Di%C3%A1rio%20Anual%20%28VMDa%29/2024/VMDa%202024.xlsx",
+      "data_acesso": "2026-09-07",
+      "aba": "SNV202401A",
+      "colunas": [
+        "ID",
+        "GEH"
+      ]
+    }
+  },
+  "entradas": {
+    "mapa_area_estudo_2024_postos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_postos.csv",
+      "sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a",
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    },
+    "mapa_area_estudo_2024_rodovias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_rodovias.csv",
+      "sha256": "c9886eb1f5731363b4430813e11b8a4085a5630a541e696a100da6876d56b083",
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    },
+    "vgeo_2024": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    },
+    "pontos_contagem_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62",
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    },
+    "mapa_area_estudo_2024_classes_malha": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_classes_malha.csv",
+      "sha256": "f214a99b2e0f9e385408d3e1f78c1540740d2b143174c0393049fd63b132586f",
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    }
+  },
+  "idioma": "en",
+  "versao_pt": "bases/pnct-vmda/graficos/cl_dnit/mapa_area_estudo_2024.prov.json",
+  "versao_pt_sha256": {
+    "png": "17cc1f5c37ad0ebf280460610454a67567ce7be8b1f921cf24aac89a49f38115",
+    "pdf": "0f8c1e0079f82f1c3f7e5262e712425f7c87cc448b2edef1f404f261ba6c3395"
+  },
+  "leitura": [
+    {
+      "tipo": "estrutura",
+      "frase": "A área de estudo abrange 27.122 km de malha rodoviária federal distribuídos pelas unidades da federação (rede VGeo do DNIT 2024), 100 postos de contagem contínua avaliados e 589 pontos de contagem de treino dentro do quadro.",
+      "numeros": [
+        27121.82,
+        100.0,
+        589.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+        "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+        "celulas": [
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "total"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "total"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "total"
+            }
+          }
+        ]
+      },
+      "parametros": [
+        2024
+      ]
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "A extensão rodoviária no quadro por corredor é: BR-040 (1.217,8 km), BR-050 (1.042,6 km), BR-101 (4.548,3 km), BR-116 (4.612,6 km), BR-153 (3.532,4 km), BR-163 (3.927,7 km), BR-262 (2.207,7 km), BR-364 (3.704,7 km), BR-376 (959,4 km) e BR-381 (1.229,0 km).",
+      "numeros": [
+        1217.757,
+        1042.615,
+        4548.315,
+        4612.562,
+        3532.432,
+        3927.69,
+        2207.706,
+        3704.714,
+        959.419,
+        1228.961
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+        "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+        "celulas": [
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "040"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "050"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "101"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "116"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "153"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "163"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "262"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "364"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "376"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "br",
+              "br": "381"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "A extensão da malha nos 10 corredores por UF é: AC (831,7 km), AL (262,8 km), BA (1.961,2 km), CE (575,7 km), DF (8,4 km), ES (829,5 km), GO (1.433,4 km), MG (4.305,7 km), MS (1.849,3 km), MT (2.120,8 km), PA (1.987,1 km), PB (147,1 km), PE (321,8 km), PR (1.775,9 km), RJ (1.138,2 km), RN (185,0 km), RO (1.116,2 km), RS (1.822,9 km), SC (1.089,4 km), SE (211,5 km), SP (2.345,6 km) e TO (802,8 km).",
+      "numeros": [
+        831.692,
+        262.825,
+        1961.156,
+        575.68,
+        8.428,
+        829.47,
+        1433.356,
+        4305.74,
+        1849.286,
+        2120.789,
+        1987.086,
+        147.053,
+        321.829,
+        1775.855,
+        1138.173,
+        184.954,
+        1116.236,
+        1822.873,
+        1089.409,
+        211.486,
+        2345.604,
+        802.84
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+        "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+        "celulas": [
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "AC"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "AL"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "BA"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "CE"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "DF"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "ES"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "GO"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MG"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MS"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MT"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PA"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PB"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PE"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PR"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RJ"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RN"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RO"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RS"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SC"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SE"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SP"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "TO"
+            }
+          }
+        ]
+      },
+      "parametros": [
+        10
+      ]
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "A distribuição dos 100 postos de contagem contínua avaliados por UF é: AC (1), BA (6), CE (2), ES (5), GO (6), MG (20), MS (7), MT (2), PA (1), PE (2), PR (15), RJ (7), RN (1), RO (3), RS (6), SC (8), SE (2), SP (3) e TO (3).",
+      "numeros": [
+        100.0,
+        1.0,
+        6.0,
+        2.0,
+        5.0,
+        6.0,
+        20.0,
+        7.0,
+        2.0,
+        1.0,
+        2.0,
+        15.0,
+        7.0,
+        1.0,
+        3.0,
+        6.0,
+        8.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+        "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+        "celulas": [
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "total"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "AC"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "BA"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "CE"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "ES"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "GO"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MG"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MS"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MT"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PA"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PE"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PR"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RJ"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RN"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RO"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RS"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SC"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SE"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SP"
+            }
+          },
+          {
+            "coluna": "n_postos",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "TO"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "A distribuição dos 589 pontos de contagem de treino dentro do quadro por fonte é: antt (113), artesp (111), pnct_cobertura (42) e pnct_continua (323).",
+      "numeros": [
+        589.0,
+        113.0,
+        111.0,
+        42.0,
+        323.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+        "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+        "celulas": [
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "total"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "fonte",
+              "fonte": "antt"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "fonte",
+              "fonte": "artesp"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "fonte",
+              "fonte": "pnct_cobertura"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "fonte",
+              "fonte": "pnct_continua"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "A distribuição dos 589 pontos de contagem de treino dentro do quadro por UF é: AC (1), AL (11), AM (1), BA (31), CE (11), DF (2), ES (15), GO (38), MA (13), MG (85), MS (20), MT (15), PA (10), PB (8), PE (16), PI (11), PR (40), RJ (30), RN (9), RO (3), RS (44), SC (34), SE (5), SP (126) e TO (10).",
+      "numeros": [
+        589.0,
+        1.0,
+        11.0,
+        1.0,
+        31.0,
+        11.0,
+        2.0,
+        15.0,
+        38.0,
+        13.0,
+        85.0,
+        20.0,
+        15.0,
+        10.0,
+        8.0,
+        16.0,
+        11.0,
+        40.0,
+        30.0,
+        9.0,
+        3.0,
+        44.0,
+        34.0,
+        5.0,
+        126.0,
+        10.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+        "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+        "celulas": [
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "total"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "AC"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "AL"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "AM"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "BA"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "CE"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "DF"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "ES"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "GO"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MA"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MG"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MS"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "MT"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PA"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PB"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PE"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PI"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "PR"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RJ"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RN"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RO"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "RS"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SC"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SE"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "SP"
+            }
+          },
+          {
+            "coluna": "n_treino",
+            "filtro": {
+              "nivel": "uf",
+              "uf": "TO"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "estrutura",
+      "frase": "Na malha da rede VGeo do DNIT 2024 sem conectores (2.486 links; 27.121,82 km), a distribuição por classe é: Referencial GEH A (GEH < 5): 243 links (5.143,95 km); Referencial GEH B (5 ≤ GEH < 10): 32 links (676,70 km); Referencial GEH C (10 ≤ GEH < 12): 1 link (6,49 km); Referencial GEH D (GEH ≥ 12): 2 links (53,66 km); simulados (classifica \"-\"): 1.278 links (16.558,42 km); e demais links (não simulável, não pavimentada, travessia): 930 links (4.682,60 km).",
+      "numeros": [
+        2486.0,
+        27121.82,
+        243.0,
+        5143.95,
+        32.0,
+        676.7,
+        1.0,
+        6.49,
+        2.0,
+        53.66,
+        1278.0,
+        16558.42,
+        930.0,
+        4682.6
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_classes_malha.csv",
+        "sha256": "f214a99b2e0f9e385408d3e1f78c1540740d2b143174c0393049fd63b132586f",
+        "celulas": [
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "malha_total"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "malha_total"
+            }
+          },
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "referencial_geh_a"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "referencial_geh_a"
+            }
+          },
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "referencial_geh_b"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "referencial_geh_b"
+            }
+          },
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "referencial_geh_c"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "referencial_geh_c"
+            }
+          },
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "referencial_geh_d"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "referencial_geh_d"
+            }
+          },
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "simulado"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "simulado"
+            }
+          },
+          {
+            "coluna": "n_links",
+            "filtro": {
+              "classe": "demais"
+            }
+          },
+          {
+            "coluna": "km",
+            "filtro": {
+              "classe": "demais"
+            }
+          }
+        ]
+      },
+      "parametros": [
+        2024,
+        5,
+        10,
+        12
+      ]
+    }
+  ],
+  "leitura_script": "bin/mapa_area_estudo_2024.py",
+  "leitura_gerada_em": "2026-12-05T19:10:38.995375+00:00"
+}

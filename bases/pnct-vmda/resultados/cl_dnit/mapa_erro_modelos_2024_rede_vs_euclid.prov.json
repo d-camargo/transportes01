@@ -1,0 +1,81 @@
+{
+  "script": "bin/mapa_erro_modelos_2024.py",
+  "gerado_em": "2026-12-01T22:23:11.712489+00:00",
+  "git_commit": "23e63c997f64b6c31c5de3983e0c9c5ccaaa4d2b",
+  "entradas": {
+    "vmda_links_modelos_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vmda_links_modelos_2024.csv",
+      "sha256": "9a25edcf670f6ed1d5612d13609b3b7ed7603a9bc10d17bf3ef4788590e561b2"
+    },
+    "links_uf_regiao_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/links_uf_regiao_2024.csv",
+      "sha256": "21c8919faf2ecdb305f11072584d6f5a1e83fb41f0f075afb4f86abc6ae3a40e"
+    }
+  },
+  "saida": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_erro_modelos_2024_rede_vs_euclid.csv",
+    "sha256": "057f93c027554d93c4d8897c0cbbfa86f873aa48ca2ee1e31d98b01a2655a6ca"
+  },
+  "constantes": {
+    "brs_alvo": [
+      "040",
+      "050",
+      "101",
+      "116",
+      "153",
+      "163",
+      "262",
+      "364",
+      "376",
+      "381"
+    ],
+    "classes_rede_euclid": [
+      {
+        "classe": "lt_0_91",
+        "rotulo": "< 0,91",
+        "limite_inf": null,
+        "limite_sup": 0.91
+      },
+      {
+        "classe": "0_91_0_95",
+        "rotulo": "0,91–0,95",
+        "limite_inf": 0.91,
+        "limite_sup": 0.95
+      },
+      {
+        "classe": "0_95_0_98",
+        "rotulo": "0,95–0,98",
+        "limite_inf": 0.95,
+        "limite_sup": 0.98
+      },
+      {
+        "classe": "0_98_1_02",
+        "rotulo": "0,98–1,02",
+        "limite_inf": 0.98,
+        "limite_sup": 1.02
+      },
+      {
+        "classe": "1_02_1_05",
+        "rotulo": "1,02–1,05",
+        "limite_inf": 1.02,
+        "limite_sup": 1.05
+      },
+      {
+        "classe": "1_05_1_10",
+        "rotulo": "1,05–1,10",
+        "limite_inf": 1.05,
+        "limite_sup": 1.1
+      },
+      {
+        "classe": "gt_1_10",
+        "rotulo": "> 1,10",
+        "limite_inf": 1.1,
+        "limite_sup": null
+      }
+    ],
+    "km_min_ranking": 100.0,
+    "convencao_multi_corredor": "Link com múltiplos corredores entra em cada BR de BRS_CL_DNIT (mesma convenção de bin/leitura_mapa_erro_2024.py)",
+    "n_pares_br_uf_abaixo_do_limiar": 7,
+    "n_linhas": 60
+  }
+}

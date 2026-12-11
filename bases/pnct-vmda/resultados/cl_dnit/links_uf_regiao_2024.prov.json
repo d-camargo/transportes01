@@ -1,0 +1,58 @@
+{
+  "script": "bin/leitura_mapa_erro_2024.py",
+  "gerado_em": "2026-11-17T14:05:54.259784+00:00",
+  "git_commit": "aeaea503530cb8b59d01ff915295a3d7b06a8775",
+  "entradas": {
+    "vmda_modelagem_2024": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e"
+    },
+    "vmda_links_modelos_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vmda_links_modelos_2024.csv",
+      "sha256": "9a25edcf670f6ed1d5612d13609b3b7ed7603a9bc10d17bf3ef4788590e561b2"
+    }
+  },
+  "saida": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/links_uf_regiao_2024.csv",
+    "sha256": "21c8919faf2ecdb305f11072584d6f5a1e83fb41f0f075afb4f86abc6ae3a40e"
+  },
+  "constantes": {
+    "n_links": 2486,
+    "n_ufs": 22,
+    "n_regioes": 5,
+    "n_sem_snv": 2,
+    "n_snv_conferidos": 2484,
+    "n_snv_divergentes": 0,
+    "ufs": [
+      "AC",
+      "AL",
+      "BA",
+      "CE",
+      "DF",
+      "ES",
+      "GO",
+      "MG",
+      "MS",
+      "MT",
+      "PA",
+      "PB",
+      "PE",
+      "PR",
+      "RJ",
+      "RN",
+      "RO",
+      "RS",
+      "SC",
+      "SE",
+      "SP",
+      "TO"
+    ],
+    "regioes": [
+      "CENTRO-OESTE",
+      "NORDESTE",
+      "NORTE",
+      "SUDESTE",
+      "SUL"
+    ]
+  }
+}

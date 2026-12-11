@@ -1,0 +1,72 @@
+{
+  "script": "bin/antt_pedagio_casamento.py",
+  "gerado_em": "2026-11-04T14:42:47.813370+00:00",
+  "commit": "581f92d2eb5ec9144c3071dc00eac48f7ff4a52b",
+  "entradas": {
+    "vmda_modelagem_2024.zip": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e"
+    },
+    "pnct_postos_casamento.csv": {
+      "caminho": "bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438"
+    },
+    "kriging_benchmark_justo_medido.csv": {
+      "caminho": "bases/pnct-vmda/resultados/kriging_benchmark_justo_medido.csv",
+      "sha256": "c9ddad9efeb58a14f316c23cd83e4d53434bed1664a736742dc6c941b4b0da76"
+    },
+    "dados-dos-praas-de-pedgio.csv": {
+      "caminho": "raw/antt-volume-pedagio/dados-dos-praas-de-pedgio.csv",
+      "sha256": "e551d99f3e64fa53f1fa8542915bae1990a50602c0c4eaadee99d6878caa0489"
+    },
+    "praca-de-pedagio.kmz": {
+      "caminho": "raw/antt-volume-pedagio/praca-de-pedagio.kmz",
+      "sha256": "43497bf86f109baab3797a73a58cf557c6f9c0722f3ddf22ffa119beaf8e419b"
+    },
+    "vmda_2024_praca.csv": {
+      "caminho": "bases/antt-volume-pedagio/resultados/vmda_2024_praca.csv",
+      "sha256": "3b8d12ef0edf246695b256f0f58d3801c88b5761c57c2236dee129425adfaa1f"
+    }
+  },
+  "constantes": {
+    "ano": 2024,
+    "linhas_geradas": 174,
+    "tol_distancia_link_m": 200.0,
+    "crs_trabalho": "EPSG:5880"
+  },
+  "csv_sha256": "c257b04845ec38c23ccecf3eabb353d8ecffb53aee069e1f5c607fd83b149478",
+  "sha256": "c257b04845ec38c23ccecf3eabb353d8ecffb53aee069e1f5c607fd83b149478",
+  "linhas": 174,
+  "taxas_degraus": {
+    "degrau_nome": {
+      "contagem": 174,
+      "total": 174,
+      "taxa": 1.0
+    },
+    "degrau_br": {
+      "contagem": 172,
+      "total": 174,
+      "taxa": 0.988506
+    },
+    "degrau_link": {
+      "contagem": 151,
+      "total": 174,
+      "taxa": 0.867816
+    },
+    "degrau_12meses": {
+      "contagem": 130,
+      "total": 174,
+      "taxa": 0.747126
+    },
+    "degrau_classe": {
+      "contagem": 122,
+      "total": 174,
+      "taxa": 0.701149
+    },
+    "degrau_univoco": {
+      "contagem": 122,
+      "total": 174,
+      "taxa": 0.701149
+    }
+  }
+}

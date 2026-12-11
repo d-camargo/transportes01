@@ -1,0 +1,10 @@
+ano_base,recorte,esquema,modelo,retransformacao,n,valor_manuscrito,me_recalculado,me_publicado,origem,confere_recalculo,confere_manuscrito,lastro,nota
+2024,principal_ge240,loocv,oficial,nao_se_aplica,100,-195.74,-195.74,-195.74,kriging_benchmark_justo_metricas.csv:7,sim,sim,sim,vmda_oficial_dnit_sem_validacao_cruzada_igual_nos_dois_esquemas
+2024,principal_ge240,loocv,euclid_exp,media_lognormal,100,-1824.93,-1824.93,-1824.93,kriging_benchmark_justo_metricas.csv:6,sim,sim,sim,
+2025_nt,principal_ge240,loocv,euclid_exp,media_lognormal,94,-1858.75,-1858.75,-1858.75,kriging_benchmark_justo_metricas.csv:50,sim,sim,sim,
+2025_nt,principal_ge240,loocv,rede_exp,media_lognormal,94,-1646.00,-1646.00,-1646.00,kriging_benchmark_justo_metricas.csv:46,sim,sim,sim,
+2025_nt,principal_ge240,bloco_corredor,rede_exp,media_lognormal,94,-3172.50,-3172.50,-3172.50,kriging_benchmark_justo_metricas.csv:68,sim,sim,sim,
+2025_nt,principal_ge240,bloco_corredor,euclid_exp,media_lognormal,94,-3132.30,-3132.30,-3132.30,kriging_benchmark_justo_metricas.csv:72,sim,sim,sim,
+2025_nt,principal_ge240,loocv,media_global,media_lognormal,94,-199.17,-199.17,-199.17,avaliacao_2025_principal_baseline.csv:2,sim,sim,sim,
+2025_nt,principal_ge240,bloco_corredor,media_global,media_lognormal,94,-245.72,-245.72,-245.72,avaliacao_2025_principal_baseline.csv:8,sim,sim,sim,fontes_anteriores_-65.07_e_-693.18_sao_recorte_todos_2025_n16
+2024,principal_ge240,bloco_corredor,euclid_exp,mediana,100,-5483.96,-5483.96,-5483.96,vies_criterio_b_resumo_euclid_exp.csv:8,sim,sim,sim,

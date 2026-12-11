@@ -1,0 +1,3 @@
+ano_base,esquema,recorte,tipo,estatistica,modelo_a,modelo_b,n_postos,valor_a,valor_b,estimativa,ic_inf,ic_sup,unidade_reamostragem,tipo_ic,quantil_inf,quantil_sup,nivel_confianca,r_boot,semente,gerador_rng,funcao,leitura
+2024,loocv,principal_ge240,continua,delta_rmse,rede_exp,euclid_c2,100,9620.41,10002.39,-381.98,-615.57,-177.64,posto,percentilico,2.5,97.5,0.95,2000,20261021,numpy.random.default_rng,network_kriging_benchmark_2025.delta_pareado_bootstrap,melhor
+2024,loocv,principal_ge240,continua,delta_mae,rede_exp,euclid_c2,100,5518.07,5831.18,-313.11,-501.18,-115.04,posto,percentilico,2.5,97.5,0.95,2000,20261021,numpy.random.default_rng,network_kriging_benchmark_2025.delta_pareado_bootstrap,melhor

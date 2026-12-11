@@ -1,0 +1,1014 @@
+{
+  "fonte_url": "https://servicos.dnit.gov.br/dadospnct-api/api/v1/downloads/file?path=Volume%20M%C3%A9dio%20Di%C3%A1rio%20Anual%20%28VMDa%29/2024/VMDa%202024.xlsx",
+  "fonte_data_acesso": "2026-09-07",
+  "arquivo_origem": {
+    "caminho": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024_euclid_exp.csv",
+    "sha256": "6bf4253ae5cb24139f36c05328bd12203bf735ae8d1ddd9308e5e14dacf2606b"
+  },
+  "recorte": "PNCT VMDa 2024, recorte principal_ge240, tipo=continua, n=100; esquemas loocv, bloco_corredor; modelos rede_exp, euclid_exp; níveis 50, 60, 70, 80, 90, 95, 99%",
+  "dados_plotados": [
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "50",
+      "y": 64.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "50",
+      "y": 40.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "50",
+      "y": 60.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "60",
+      "y": 71.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "60",
+      "y": 50.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "60",
+      "y": 69.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "70",
+      "y": 83.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "70",
+      "y": 61.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "70",
+      "y": 79.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "80",
+      "y": 88.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "80",
+      "y": 72.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "80",
+      "y": 88.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "90",
+      "y": 96.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "90",
+      "y": 84.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "90",
+      "y": 95.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "95",
+      "y": 98.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "95",
+      "y": 90.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "95",
+      "y": 99.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "99",
+      "y": 100.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "99",
+      "y": 97.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "loocv",
+      "x": "99",
+      "y": 100.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "50",
+      "y": 57.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "50",
+      "y": 40.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "50",
+      "y": 60.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "60",
+      "y": 69.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "60",
+      "y": 50.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "60",
+      "y": 69.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "70",
+      "y": 78.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "70",
+      "y": 61.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "70",
+      "y": 79.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "80",
+      "y": 86.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "80",
+      "y": 72.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "80",
+      "y": 88.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "90",
+      "y": 96.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "90",
+      "y": 84.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "90",
+      "y": 95.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "95",
+      "y": 98.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "95",
+      "y": 90.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "95",
+      "y": 99.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "99",
+      "y": 100.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "99",
+      "y": 97.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "loocv",
+      "x": "99",
+      "y": 100.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "50",
+      "y": 50.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "50",
+      "y": 40.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "50",
+      "y": 60.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "60",
+      "y": 62.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "60",
+      "y": 50.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "60",
+      "y": 69.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "70",
+      "y": 73.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "70",
+      "y": 61.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "70",
+      "y": 79.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "80",
+      "y": 80.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "80",
+      "y": 72.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "80",
+      "y": 88.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "90",
+      "y": 91.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "90",
+      "y": 84.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "90",
+      "y": 95.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "95",
+      "y": 95.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "95",
+      "y": 90.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "95",
+      "y": 99.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "99",
+      "y": 100.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "99",
+      "y": 97.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "rede_exp",
+      "esquema": "bloco_corredor",
+      "x": "99",
+      "y": 100.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "50",
+      "y": 46.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "50",
+      "y": 40.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "50",
+      "y": 60.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "60",
+      "y": 60.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "60",
+      "y": 50.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "60",
+      "y": 69.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "70",
+      "y": 70.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "70",
+      "y": 61.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "70",
+      "y": 79.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "80",
+      "y": 79.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "80",
+      "y": 72.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "80",
+      "y": 88.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "90",
+      "y": 91.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "90",
+      "y": 84.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "90",
+      "y": 95.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "95",
+      "y": 96.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "95",
+      "y": 90.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "95",
+      "y": 99.0,
+      "campo": "faixa_sup"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "99",
+      "y": 100.0,
+      "campo": "cobertura_empirica"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "99",
+      "y": 97.0,
+      "campo": "faixa_inf"
+    },
+    {
+      "serie": "euclid_exp",
+      "esquema": "bloco_corredor",
+      "x": "99",
+      "y": 100.0,
+      "campo": "faixa_sup"
+    }
+  ],
+  "grafico": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/calibracao_2024_euclid_exp_en.png",
+    "sha256": "2f4ce94021f91fcfc0e437f827b6489027fbc1b0721d578e39301e2fd4df78af"
+  },
+  "grafico_pdf": {
+    "arquivo": "bases/pnct-vmda/graficos/cl_dnit/calibracao_2024_euclid_exp_en.pdf",
+    "sha256": "8061eb50b6a844d5c71580fcd67b41ad95f047ad6f9bbb90c257a2789021f4e1"
+  },
+  "alt_sugerido": "Empirical versus nominal coverage diagram for 2024 AADT prediction intervals (n = 100), comparing Network Kriging (rede_exp) and Euclidean kriging (euclid_exp) under LOOCV and Corridor Block, with y = x diagonal and 95% binomial band.",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "5f9b5548ab30be54eff05b9f0573a9169d4a226f"
+    },
+    "kriging_benchmark_justo_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+      "sha256": "838ede6ade9307aa401e414b7dd3a0b42d64df647b6ad5110ce3c2972279b2d7"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "5f9b5548ab30be54eff05b9f0573a9169d4a226f"
+    },
+    "kriging_benchmark_justo_metricas_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.prov.json",
+      "sha256": "5d1604033f97fedd808795cd250837685680c940fa69944235a6fecfb438ae25"
+    },
+    "calibracao_incerteza_loocv_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/calibracao_incerteza_loocv_2024.csv",
+      "sha256": "9f9ab3749f49c7a3f4e18912b216343d5e3581cd0d5e57806015da43ff3874dc",
+      "commit": "5f9b5548ab30be54eff05b9f0573a9169d4a226f"
+    },
+    "calibracao_incerteza_loocv_2024_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/calibracao_incerteza_loocv_2024.prov.json",
+      "sha256": "9f66678f77e9e60b025ff9aa8d4b65f32802e562526ba3a7c6dba9da3521bfc6"
+    }
+  },
+  "gerado_em": "2026-12-05T19:00:00.529304+00:00",
+  "script": "bin/fig_calibracao_2024.py",
+  "idioma": "en",
+  "versao_pt": "bases/pnct-vmda/graficos/cl_dnit/calibracao_2024_euclid_exp.prov.json",
+  "versao_pt_sha256": {
+    "png": "e3e4650be7247c0b419cea63d1f1d9d7911c34a6d591d637b2894b0c421b5359",
+    "pdf": "a4797a22509ed996e1a52e8595fbba6b27d209f2e68fb74a20964923b8a0d179"
+  },
+  "leitura": [
+    {
+      "tipo": "desempenho",
+      "frase": "No esquema loocv e modelo rede_exp, as coberturas empíricas nos sete níveis nominais foram: 50% (64,0%), 60% (71,0%), 70% (83,0%), 80% (88,0%), 90% (96,0%), 95% (98,0%) e 99% (100,0%).",
+      "numeros": [
+        64.0,
+        71.0,
+        83.0,
+        88.0,
+        96.0,
+        98.0,
+        100.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024_euclid_exp.csv",
+        "sha256": "6bf4253ae5cb24139f36c05328bd12203bf735ae8d1ddd9308e5e14dacf2606b",
+        "celulas": [
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "50"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "60"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "70"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "80"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "90"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "95"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "99"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "desempenho",
+      "frase": "No esquema loocv e modelo euclid_exp, as coberturas empíricas nos sete níveis nominais foram: 50% (57,0%), 60% (69,0%), 70% (78,0%), 80% (86,0%), 90% (96,0%), 95% (98,0%) e 99% (100,0%).",
+      "numeros": [
+        57.0,
+        69.0,
+        78.0,
+        86.0,
+        96.0,
+        98.0,
+        100.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024_euclid_exp.csv",
+        "sha256": "6bf4253ae5cb24139f36c05328bd12203bf735ae8d1ddd9308e5e14dacf2606b",
+        "celulas": [
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "50"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "60"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "70"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "80"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "90"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "95"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "99"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "desempenho",
+      "frase": "No esquema bloco_corredor e modelo rede_exp, as coberturas empíricas nos sete níveis nominais foram: 50% (50,0%), 60% (62,0%), 70% (73,0%), 80% (80,0%), 90% (91,0%), 95% (95,0%) e 99% (100,0%).",
+      "numeros": [
+        50.0,
+        62.0,
+        73.0,
+        80.0,
+        91.0,
+        95.0,
+        100.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024_euclid_exp.csv",
+        "sha256": "6bf4253ae5cb24139f36c05328bd12203bf735ae8d1ddd9308e5e14dacf2606b",
+        "celulas": [
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "50"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "60"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "70"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "80"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "90"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "95"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "rede_exp",
+              "nivel_nominal": "99"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "desempenho",
+      "frase": "No esquema bloco_corredor e modelo euclid_exp, as coberturas empíricas nos sete níveis nominais foram: 50% (46,0%), 60% (60,0%), 70% (70,0%), 80% (79,0%), 90% (91,0%), 95% (96,0%) e 99% (100,0%).",
+      "numeros": [
+        46.0,
+        60.0,
+        70.0,
+        79.0,
+        91.0,
+        96.0,
+        100.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024_euclid_exp.csv",
+        "sha256": "6bf4253ae5cb24139f36c05328bd12203bf735ae8d1ddd9308e5e14dacf2606b",
+        "celulas": [
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "50"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "60"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "70"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "80"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "90"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "95"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "bloco_corredor",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "99"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cautela",
+      "frase": "Os níveis nominais com cobertura empírica fora da faixa binomial de 95% foram: rede_exp no esquema loocv em 50% (64,0%); rede_exp no esquema loocv em 60% (71,0%); rede_exp no esquema loocv em 70% (83,0%); rede_exp no esquema loocv em 90% (96,0%); euclid_exp no esquema loocv em 90% (96,0%).",
+      "numeros": [
+        64.0,
+        71.0,
+        83.0,
+        96.0,
+        96.0
+      ],
+      "origem": {
+        "csv": "bases/pnct-vmda/resultados/cl_dnit/curva_calibracao_2024_euclid_exp.csv",
+        "sha256": "6bf4253ae5cb24139f36c05328bd12203bf735ae8d1ddd9308e5e14dacf2606b",
+        "celulas": [
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "50",
+              "dentro_faixa": "0"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "60",
+              "dentro_faixa": "0"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "70",
+              "dentro_faixa": "0"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "rede_exp",
+              "nivel_nominal": "90",
+              "dentro_faixa": "0"
+            }
+          },
+          {
+            "coluna": "cobertura_empirica",
+            "filtro": {
+              "esquema": "loocv",
+              "modelo": "euclid_exp",
+              "nivel_nominal": "90",
+              "dentro_faixa": "0"
+            }
+          }
+        ]
+      },
+      "parametros": [
+        95
+      ]
+    }
+  ],
+  "leitura_script": "bin/fig_calibracao_2024.py",
+  "leitura_gerada_em": "2026-12-05T19:00:00.533207+00:00"
+}

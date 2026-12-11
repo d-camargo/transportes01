@@ -1,0 +1,28 @@
+{
+  "script": "bin/parametros_variograficos_resumo.py",
+  "gerado_em": "2026-11-07T23:52:03.538672+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "recorte": "principal_ge240",
+    "esquemas": {
+      "loocv": 100,
+      "bloco_corredor": 9
+    },
+    "modelos": [
+      "rede_exp",
+      "euclid_exp",
+      "euclid_c2"
+    ]
+  },
+  "csv_sha256": "638fc74a97660494eb660895970667caa5894ec58395f75dac8495fdaa74c9a0",
+  "sha256": "638fc74a97660494eb660895970667caa5894ec58395f75dac8495fdaa74c9a0",
+  "linhas": 7
+}

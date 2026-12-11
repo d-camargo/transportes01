@@ -1,0 +1,38 @@
+{
+  "script": "bin/kriging_benchmark_limpo_2025.py",
+  "gerado_em": "2026-10-19T01:48:38.305906+00:00",
+  "commit": "b5dc580bb1df06e1e46c9ed61d66538eed305816",
+  "entradas": {
+    "c1": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/resultados_kriging_benchmark_2025.csv",
+      "sha256": "098126eb3517d4fab133324274f4598d10956438287d570007e3dade4e8d4a7a",
+      "commit": "b5dc580bb1df06e1e46c9ed61d66538eed305816"
+    },
+    "postos_casamento": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+      "commit": "b5dc580bb1df06e1e46c9ed61d66538eed305816"
+    },
+    "postos_comparacao": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_vmda_comparacao.csv",
+      "sha256": "0fe3fc0fff33e223022c9743f2612fc6ed9fa289e26069bc6c47997f9ef2ec78",
+      "commit": "b5dc580bb1df06e1e46c9ed61d66538eed305816"
+    }
+  },
+  "constantes": {
+    "n_classes": 10,
+    "min_pares": 30,
+    "r_boot": 2000,
+    "semente": 20261019,
+    "n_min": 10,
+    "crs_trabalho": "EPSG:5880"
+  },
+  "versoes": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pyproj": "3.8.0"
+  },
+  "csv_sha256": "df67c02f05543017b6334d854be8b5a8c8cda96b3bd0422e303bed37d82ed0bb",
+  "sha256": "df67c02f05543017b6334d854be8b5a8c8cda96b3bd0422e303bed37d82ed0bb",
+  "linhas": 76
+}

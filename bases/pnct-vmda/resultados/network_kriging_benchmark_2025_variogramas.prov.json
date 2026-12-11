@@ -1,0 +1,55 @@
+{
+  "script": "bin/network_kriging_benchmark_2025.py",
+  "gerado_em": "2026-10-19T14:06:13.140625+00:00",
+  "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec",
+  "entradas": {
+    "network_kriging_preteste": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_preteste.csv",
+      "sha256": "0d98bdc53ae000563f38489117c2d7abde8b1e595f1d32d5b9d05fb64c4625a0",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    },
+    "snv_corredores_postos": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/snv_corredores_postos.csv",
+      "sha256": "da104ae82a1f77be682ffc10d21ad837b7ecbf6d384208e1a7b785d85342816a",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    },
+    "pnct_postos_casamento": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    },
+    "pnct_postos_vmda_comparacao": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_vmda_comparacao.csv",
+      "sha256": "0fe3fc0fff33e223022c9743f2612fc6ed9fa289e26069bc6c47997f9ef2ec78",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    },
+    "c1": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/resultados_kriging_benchmark_2025.csv",
+      "sha256": "098126eb3517d4fab133324274f4598d10956438287d570007e3dade4e8d4a7a",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    },
+    "c2": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/kriging_benchmark_limpo_2025.csv",
+      "sha256": "df67c02f05543017b6334d854be8b5a8c8cda96b3bd0422e303bed37d82ed0bb",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    }
+  },
+  "constantes": {
+    "n_classes": 10,
+    "min_pares": 30,
+    "r_boot": 2000,
+    "semente": 20261019,
+    "n_min": 10,
+    "tol_pd": 1e-09,
+    "tol_reproducao_c2": 1e-06,
+    "crs_trabalho": "EPSG:5880"
+  },
+  "versoes": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pyproj": "3.8.0"
+  },
+  "csv_sha256": "db79aa6c09acc36b3db815ab7cbdaaaca73abe2ef06258a2e088b14248eb1265",
+  "sha256": "db79aa6c09acc36b3db815ab7cbdaaaca73abe2ef06258a2e088b14248eb1265",
+  "linhas": 222
+}

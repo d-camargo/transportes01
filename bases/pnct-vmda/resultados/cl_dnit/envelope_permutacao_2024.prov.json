@@ -1,0 +1,52 @@
+{
+  "script": "bin/envelope_permutacao_2024.py",
+  "gerado_em": "2026-11-07T23:52:51.855937+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "semivariograma_empirico_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/semivariograma_empirico_2024.csv",
+      "sha256": "8f526a6d11a70e88c27d251468df15c05466be0c7535d0ee3e8e8063da20696a",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "preteste_permutacao_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/preteste_permutacao_resumo.csv",
+      "sha256": "9f74de75a50c266753e94bafb956016678e1684d1f8254c622e0c24e6a758edd",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_preteste_fonte": {
+      "caminho": "bin/network_kriging_preteste.py",
+      "sha256": "eee83d93226fd4e0081169d55b7afebf91ea08f7d28c3c378e16a58950276adc",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "recorte": "principal_ge240",
+    "n_postos": 100,
+    "n_classes": 10,
+    "n_perm": 999,
+    "semente": 20261019,
+    "quantil_inferior": 0.025,
+    "quantil_superior": 0.975,
+    "metodo_quantil": "linear",
+    "regra_rejeicao": "gamma<env_p025",
+    "limiar_estrutura": 2,
+    "n_classes_avaliadas": 3
+  },
+  "versoes": {
+    "numpy": "2.5.2"
+  },
+  "csv_sha256": "0cf29e5c2231e340653425612f632c4bbfd5e9f0efd8052a113d4c376fe9c521",
+  "sha256": "0cf29e5c2231e340653425612f632c4bbfd5e9f0efd8052a113d4c376fe9c521",
+  "linhas": 20
+}

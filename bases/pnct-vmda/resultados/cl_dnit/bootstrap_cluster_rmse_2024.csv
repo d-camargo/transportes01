@@ -1,0 +1,10 @@
+ano_base,esquema,recorte,tipo,modelo_a,modelo_b,br,n_postos,sse_rede_exp,sse_euclid_c2,rmse_rede_exp,rmse_euclid_c2,delta_rmse
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,040,5,183082975.87,186754665.74,6051.16,6111.54,-60.38
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,101,19,7338992764.84,7457186507.62,19653.57,19811.20,-157.63
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,116,23,2647691120.32,2872815602.37,10729.26,11176.09,-446.83
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,153,16,981980481.64,1062019066.86,7834.14,8147.16,-313.02
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,163,7,25223236.22,32843914.73,1898.24,2166.10,-267.86
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,262,10,458100108.19,531370877.47,6768.31,7289.52,-521.21
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,364,7,105717213.66,113232669.01,3886.19,4021.95,-135.76
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,376,8,1415513068.75,1589437201.64,13301.85,14095.38,-793.53
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,381,5,140007997.72,103808862.95,5291.65,4556.51,735.14

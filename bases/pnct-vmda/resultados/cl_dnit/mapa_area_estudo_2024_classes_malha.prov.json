@@ -1,0 +1,65 @@
+{
+  "script": "bin/mapa_area_estudo_2024.py",
+  "gerado_em": "2026-12-01T19:24:06.873404+00:00",
+  "commit": "e018d5350198cf90df7135c2002fab5df6cd35db",
+  "entradas": {
+    "vgeo_2024": {
+      "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    },
+    "vmda_2024_xlsx": {
+      "caminho": "raw/pnct-vmda/VMDa_2024.xlsx",
+      "sha256": "fbd4bdb3cc57a3c1387a1f454dbc07680401d31870dff610fca7057245f8586c",
+      "aba": "SNV202401A",
+      "colunas": [
+        "ID",
+        "GEH"
+      ],
+      "commit": "e018d5350198cf90df7135c2002fab5df6cd35db"
+    }
+  },
+  "constantes": {
+    "ano_base": 2024,
+    "crs_metrico": "EPSG:5880",
+    "brs_alvo": [
+      "040",
+      "050",
+      "101",
+      "116",
+      "153",
+      "163",
+      "262",
+      "364",
+      "376",
+      "381"
+    ],
+    "classifica_neutra": [
+      "Não Simulável",
+      "Não Pavimentada",
+      "Travessia - Não Simulável"
+    ],
+    "limites_geh": {
+      "A": "GEH < 5",
+      "B": "5 ≤ GEH < 10",
+      "C": "10 ≤ GEH < 12",
+      "D": "GEH ≥ 12"
+    },
+    "aba_vmda_xlsx": "SNV202401A",
+    "colunas_vmda_xlsx": [
+      "ID",
+      "GEH"
+    ],
+    "km_arredondamento_link_casas": 3,
+    "sem_recorte_quadro": true
+  },
+  "versoes": {
+    "pyproj": "3.8.0",
+    "shapely": "2.1.2",
+    "geopandas": "1.1.4",
+    "matplotlib": "3.11.1"
+  },
+  "csv_sha256": "f214a99b2e0f9e385408d3e1f78c1540740d2b143174c0393049fd63b132586f",
+  "sha256": "f214a99b2e0f9e385408d3e1f78c1540740d2b143174c0393049fd63b132586f",
+  "linhas": 7
+}

@@ -1,0 +1,137 @@
+{
+  "script": "bin/euclid_exp_substituicao.py",
+  "gerado_em": "2026-11-18T22:01:55.349132+00:00",
+  "commit": "5f9b5548ab30be54eff05b9f0573a9169d4a226f",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "bootstrap_loocv_2024_rmse_mae": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/bootstrap_loocv_2024_rmse_mae.csv",
+      "sha256": "dfe1e8b56e49665c95026a149f84fb3332f0aa295cf40491212c0bf35a147e47",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "avaliacao_2025_principal_contrastes": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/avaliacao_2025_principal_contrastes.csv",
+      "sha256": "080a12305fc49ffe523a6d83257fd12348adfdbbc6bfdea418bc4295b69deebe",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "bootstrap_cluster_rmse_2024_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/bootstrap_cluster_rmse_2024_resumo.csv",
+      "sha256": "be00917ea9b96808ef95aa502c6eb871bcb1605b2f7551a88338b9b8ccb819f3",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "limiar_vies_criterio_b": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/limiar_vies_criterio_b.csv",
+      "sha256": "7739358f9df4d29f0a266ac31049b6fd3b6d5501b8ee1ca36b5e712f9c1184d4",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "r_boot": 2000,
+    "semente_2024": 20261021,
+    "semente_2025": 20261019,
+    "quantil_inf": 2.5,
+    "quantil_sup": 97.5,
+    "limiar_relativo": 0.05,
+    "commit_conteudo_metricas": "9275c1f"
+  },
+  "gates_decisao_4": {
+    "gate_4a_loocv_2024": {
+      "esperado": {
+        "delta_rmse": "-381.98",
+        "ic_inf_rmse": "-615.57",
+        "ic_sup_rmse": "-177.64",
+        "delta_mae": "-313.11",
+        "ic_inf_mae": "-501.18",
+        "ic_sup_mae": "-115.04"
+      },
+      "obtido": {
+        "delta_rmse": "-381.98",
+        "ic_inf_rmse": "-615.57",
+        "ic_sup_rmse": "-177.64",
+        "delta_mae": "-313.11",
+        "ic_inf_mae": "-501.18",
+        "ic_sup_mae": "-115.04"
+      },
+      "aprovado": true
+    },
+    "gate_4b_loocv_2025_nt": {
+      "esperado": {
+        "delta_rmse": "-479.21",
+        "ic_inf_rmse": "-738.22",
+        "ic_sup_rmse": "-233.68",
+        "delta_mae": "-458.73",
+        "ic_inf_mae": "-658.95",
+        "ic_sup_mae": "-265.81"
+      },
+      "obtido": {
+        "delta_rmse": "-479.21",
+        "ic_inf_rmse": "-738.22",
+        "ic_sup_rmse": "-233.68",
+        "delta_mae": "-458.73",
+        "ic_inf_mae": "-658.95",
+        "ic_sup_mae": "-265.81"
+      },
+      "aprovado": true
+    },
+    "gate_4c_bloco_2024": {
+      "esperado": {
+        "delta_rmse": "-279.82",
+        "ic_inf_rmse": "-477.44",
+        "ic_sup_rmse": "-129.07"
+      },
+      "obtido": {
+        "delta_rmse": "-279.82",
+        "ic_inf_rmse": "-477.44",
+        "ic_sup_rmse": "-129.07"
+      },
+      "aprovado": true
+    },
+    "gate_4d_limiar_c2_mediana": {
+      "esperado": {
+        "loocv": {
+          "media": "12789.23",
+          "me": "-4610.28",
+          "multiplo": "7.2096"
+        },
+        "bloco_corredor": {
+          "media": "12789.23",
+          "me": "-5459.47",
+          "multiplo": "8.5376"
+        }
+      },
+      "obtido": {
+        "loocv": {
+          "media": "12789.23",
+          "me": "-4610.28",
+          "multiplo": "7.2096"
+        },
+        "bloco_corredor": {
+          "media": "12789.23",
+          "me": "-5459.47",
+          "multiplo": "8.5376"
+        }
+      },
+      "aprovado": true
+    }
+  },
+  "nota_commit": "O commit 6aae333 citado no pedido não alterou kriging_benchmark_justo_metricas.csv (conteúdo idêntico ao fixado em 9275c1f).",
+  "csv_sha256": "b4337909c9d2b5353fa64255e2682e254f4b3c97dfce0e650274fbd20112a318",
+  "sha256": "b4337909c9d2b5353fa64255e2682e254f4b3c97dfce0e650274fbd20112a318",
+  "linhas": 4
+}

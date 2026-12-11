@@ -1,0 +1,4 @@
+ano_base,esquema,recorte,tipo,modelo_a,modelo_b,metrica,delta,ic95_inf,ic95_sup,unidade_reamostragem,n_postos,n_unidades,r_boot,semente,metodo_ic,fonte
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,delta_geh,-2.9598,-4.4476,-0.8354,corredor,100,9,2000,20261021,percentil,bootstrap_cluster_corredor.py
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,delta_rmse,-279.82,-477.44,-129.07,corredor,100,9,2000,20261021,percentil,bootstrap_cluster_corredor.py
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_c2,delta_geh,-2.9598,-4.4526,-1.5595,posto,100,100,2000,20261021,percentil,kriging_benchmark_justo_metricas.csv

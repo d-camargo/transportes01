@@ -1,0 +1,22 @@
+{
+  "script": "bin/oficial_in_vs_out_sample.py",
+  "gerado_em": "2026-11-19T20:58:16.345716+00:00",
+  "commit": "9d1a281e83d539865e02408bfaa74da6b8bf7648",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    }
+  },
+  "constantes": {
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "motivos_fora": {
+      "Não Simulável": "link_classificado_nao_simulavel_no_modelo_dnit",
+      "-": "link_sem_classificacao_fora_da_amostra_de_ajuste"
+    }
+  },
+  "csv_sha256": "239f9eac391c7b6f39883b42af843426ce11702f36b3125723633b2bf23e78bf",
+  "sha256": "239f9eac391c7b6f39883b42af843426ce11702f36b3125723633b2bf23e78bf",
+  "linhas": 18
+}

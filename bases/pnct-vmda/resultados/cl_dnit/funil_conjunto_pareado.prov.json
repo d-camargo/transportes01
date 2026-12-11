@@ -1,0 +1,67 @@
+{
+  "script": "bin/funil_conjunto_pareado.py",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_medido": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_medido.csv",
+      "sha256": "34d793b290135b0c210e3f437237763a57f95925ed2bb4b84422a1b0fde39eee",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_funil": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_funil.csv",
+      "sha256": "e9ed21f5b883125f71a1c2bd78b278915e365d19249c9e29904e3c7d24287840",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "dias_min_principal": 240,
+    "tol_proj_m": 50.0,
+    "nota": "linhagem cl_dnit: sem recorte estrito_ge300 e sem benchmark de rede C2 2025 (blocos justo_cadeia_funil, rede_c2_2025, intersecao e reconciliacao não se aplicam)"
+  },
+  "guardas": {
+    "g1_ge240_2024": {
+      "funil_ordem4": 100,
+      "recomputado_medido": 100
+    },
+    "g2_um_por_link_2024": {
+      "alvos": 100,
+      "links": 100
+    },
+    "g3_ramo11_2024": {
+      "ramo11": 100,
+      "recorte": 100
+    },
+    "g1_ge240_2025_nt": {
+      "funil_ordem4": 94,
+      "recomputado_medido": 94
+    },
+    "g2_um_por_link_2025_nt": {
+      "alvos": 94,
+      "links": 94
+    },
+    "g3_ramo11_2025_nt": {
+      "ramo11": 94,
+      "recorte": 94
+    },
+    "g4_par_metricas_2025": {
+      "n_metricas": 94,
+      "delta_geh": "-3.0054",
+      "n_par_benchmark": 94
+    }
+  },
+  "versoes": {},
+  "gerado_em": "2026-11-07T23:52:04.127351+00:00",
+  "csv_sha256": "91a2a66158ef14e43de115a0ef2d7bb8da2fe3fb51fffcd33f76e128e86da7a4",
+  "sha256": "91a2a66158ef14e43de115a0ef2d7bb8da2fe3fb51fffcd33f76e128e86da7a4",
+  "linhas": 8
+}

@@ -1,0 +1,49 @@
+{
+  "script": "bin/bootstrap_cluster_rmse_2024.py",
+  "gerado_em": "2026-11-07T23:52:43.633245+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+      "sha256": "838ede6ade9307aa401e414b7dd3a0b42d64df647b6ad5110ce3c2972279b2d7"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.prov.json",
+      "sha256": "5d1604033f97fedd808795cd250837685680c940fa69944235a6fecfb438ae25"
+    },
+    "bootstrap_cluster_corredor": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/bootstrap_cluster_corredor_2024.csv",
+      "sha256": "02ac63ace614ecc5568482c1e4ec3249c9223dec81b83ce7026b7896ee7b1bf8",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "bootstrap_cluster_corredor_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/bootstrap_cluster_corredor_2024.prov.json",
+      "sha256": "a5815e2940827fe7ddfcc6127db6b6c8105db59dba87bc4a488a748f368a4707"
+    },
+    "bootstrap_cluster_corredor_fonte": {
+      "caminho": "/home/diego/projects/dados/bin/bootstrap_cluster_corredor.py",
+      "sha256": "a02c3bedb021e05bb686ed8bfffb1a4c17809a18f7e7f9685c51c9538deb5e09"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "esquema": "bloco_corredor",
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "modelo_a": "rede_exp",
+    "modelo_b": "euclid_c2"
+  },
+  "csv_sha256": "e519ea923027a52cf831d703fb8e5ad45af582ea63be3a55348e086ba5ba5d84",
+  "sha256": "e519ea923027a52cf831d703fb8e5ad45af582ea63be3a55348e086ba5ba5d84",
+  "linhas": 9
+}

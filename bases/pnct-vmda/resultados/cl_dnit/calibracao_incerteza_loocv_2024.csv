@@ -1,0 +1,3 @@
+ano_base,esquema,recorte,tipo,modelo,n,media_z,var_z,n_dentro_90,cobertura_90,n_dentro_95,cobertura_95,limiar_90,limiar_95,escala
+2024,loocv,principal_ge240,continua,rede_exp,100,0.2050,0.5889,96,96.0,98,98.0,1.645,1.960,log_vmda
+2024,loocv,principal_ge240,continua,euclid_c2,100,0.2107,0.6432,96,96.0,98,98.0,1.645,1.960,log_vmda

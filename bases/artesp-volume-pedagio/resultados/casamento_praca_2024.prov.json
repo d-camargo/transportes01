@@ -1,0 +1,138 @@
+{
+  "script": "bin/artesp_pedagio_apuracao.py",
+  "gerado_em": "2026-11-06T01:01:44.911200+00:00",
+  "commit": "9a12ff9a4c3e0a4463cf8caa9cd5c540feb60ad9",
+  "entradas": {
+    "volume_trafego_diario_2024.rar": {
+      "caminho": "raw/artesp-volume-pedagio/volume_trafego_diario_2024.rar",
+      "sha256": "f51163ab78f95ac71b0d6f11144e57948e4b97ca861e9fb660624131f5afdfda"
+    },
+    "l01.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l01.kmz",
+      "sha256": "bad0b1698214cf6bd55f890c26f9f1f5c989475ec847fc12edb2ab19028df89c"
+    },
+    "l06.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l06.kmz",
+      "sha256": "85f134ac01a8708c20e12a3aedb9065150f28c1d92150053086ae378b9a6150e"
+    },
+    "l07.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l07.kmz",
+      "sha256": "08b612a99ac693ddb0867396fc6885157493c891274cdd43e36153718da31f5e"
+    },
+    "l11.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l11.kmz",
+      "sha256": "07957d8245ac894a4154366f882d9830169f78a2894ab86f8cd7f6c4811cd395"
+    },
+    "l13.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l13.kmz",
+      "sha256": "01c5381cedafea12730ed365adbad0f73019f4f01046db66ae60d12c7cb37ae1"
+    },
+    "l16.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l16.kmz",
+      "sha256": "b04378acabd0f71203191a7877dd914adf506d7fce01217d8f81e9148d1308b5"
+    },
+    "l19.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l19.kmz",
+      "sha256": "4cce7b6f33852acf7168b0462731c9e2468854279c3c2e9fac0377668216d294"
+    },
+    "l20.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l20.kmz",
+      "sha256": "ac7c4d258f9a591418d13a249aaa7a005c94acd23e9b5976f7a534acc80e7214"
+    },
+    "l21.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l21.kmz",
+      "sha256": "f6b68ab74efd84f34da340c99cae54e0e82c2a0532bc62e41a24646f7d74fc09"
+    },
+    "l22.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l22.kmz",
+      "sha256": "67e67fdf09c2fcb5da6665b9b94e5557b49fb3cbdc71436625898e41945fc1ca"
+    },
+    "l23.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l23.kmz",
+      "sha256": "cd0d0fe143bebb6c86f8915402f1da595e30b85d774147f92416e68995e88829"
+    },
+    "l24.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l24.kmz",
+      "sha256": "1c50a6db9f619ff1bd9199dedea3bd6e85a8651af0305777618ab65867f8f646"
+    },
+    "l25.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l25.kmz",
+      "sha256": "dfb93f9b6599fd0575535d4b3d970a8dfb8a3aa77b2a5539922757e383c470a4"
+    },
+    "l26.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l26.kmz",
+      "sha256": "3bae015f05e5bc097162228bcb6d58a459d076c141054e563e5a6bd147a30d4a"
+    },
+    "l27.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l27.kmz",
+      "sha256": "da041aee01bfa53231aa0660d8b825349f0e29bc7d5e7eaae8d31cdb9863000d"
+    },
+    "l28.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l28.kmz",
+      "sha256": "aeea8121520ee36bb1bd47bda877bd733c0c30e294289083c0a451f09e9bc291"
+    },
+    "l29.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l29.kmz",
+      "sha256": "932d44cea8bff335360947fc9b6cb08027edc9df3c946d411c94ff2db7081bdb"
+    },
+    "l30.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l30.kmz",
+      "sha256": "13a468c3cc7f30fb79325ba1b87be7e1448bb800c32f5212c75fa7504f948600"
+    },
+    "l31.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l31.kmz",
+      "sha256": "2aad77371341d95deab9cd9e326026afd468becf35c7b6a3c5ec7b3928866351"
+    },
+    "l32.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l32.kmz",
+      "sha256": "3d229e1f016710025c60445fc46952161b252d46471578cece11cb5c7d5857ba"
+    },
+    "l33.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l33.kmz",
+      "sha256": "1584250a3020d50a5b3fb5a88562f8a84e6e83e46479c087d29f74f445169294"
+    },
+    "l34.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l34.kmz",
+      "sha256": "d97c782377faa279d05fa00b15fe9f586dd4a882b5073673f6adcd3e9679648b"
+    },
+    "l35.kmz": {
+      "caminho": "raw/artesp-volume-pedagio/l35.kmz",
+      "sha256": "ee18c3d17a72378650361bad64dc82664656cb21923e327a581c57239d3a8bf1"
+    }
+  },
+  "constantes": {
+    "kmz_extra_por_lote": {
+      "L03": [
+        "l31"
+      ],
+      "L12": [
+        "l33",
+        "l34"
+      ]
+    },
+    "alias_nome": {
+      "L01|CAIERAS": "CAIEIRAS",
+      "L20|MORRO I": "MORRO ALTO I",
+      "L20|MORRO II": "MORRO ALTO II",
+      "L24|RAPOSO TAVARES EXTERNA": "RAPOSO EXTERNA",
+      "L24|RAPOSO TAVARES INTERNA": "RAPOSO INTERNA"
+    },
+    "alias_token": {
+      "ENG": "ENGENHEIRO",
+      "STA": "SANTA",
+      "STO": "SANTO",
+      "PRES": "PRESIDENTE",
+      "R": "RIO",
+      "CASTELO": "CASTELLO",
+      "BITENCOURT": "BITTENCOURT"
+    },
+    "pracas_volume": 187,
+    "casadas": 166
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "404884038896bade3cda4d43e2bc168b053ec79b567236157562ab0de77200e7",
+  "sha256": "404884038896bade3cda4d43e2bc168b053ec79b567236157562ab0de77200e7",
+  "linhas": 187
+}

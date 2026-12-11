@@ -1,0 +1,75 @@
+{
+  "script": "bin/pnct_cl_dnit_corredores.py",
+  "gerado_em": "2026-11-07T21:41:51.351096+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "camadas_vgeo": {
+      "camada_2024": {
+        "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+        "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+        "links": 37469,
+        "elegiveis_sem_br": 2,
+        "maior_divergencia_relativa_extensao_coluna_vs_5880": 0.054873
+      },
+      "camada_2025": {
+        "caminho": "raw/pnct-vmda/vmda_modelagem_2025.zip",
+        "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63",
+        "links": 37469,
+        "elegiveis_sem_br": 3,
+        "maior_divergencia_relativa_extensao_coluna_vs_5880": 0.054873
+      }
+    }
+  },
+  "constantes": {
+    "criterio": "soma de vmda_total x extensao (EPSG:5880) dos links pertencentes ao corredor da BR (Decisao A' e B') com vmda_total > 0",
+    "anos": [
+      2024,
+      2025
+    ],
+    "top10_2024_travado": [
+      "040",
+      "050",
+      "101",
+      "116",
+      "153",
+      "163",
+      "262",
+      "364",
+      "376",
+      "381"
+    ],
+    "top10_medido": {
+      "2024": [
+        "101",
+        "116",
+        "381",
+        "364",
+        "163",
+        "153",
+        "050",
+        "040",
+        "376",
+        "262"
+      ],
+      "2025": [
+        "101",
+        "116",
+        "381",
+        "364",
+        "163",
+        "153",
+        "050",
+        "040",
+        "262",
+        "376"
+      ]
+    },
+    "guarda_top10_2024": "falha se o top 10 de 2024 != conjunto da Decisao B'"
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "c5f2fd6e05ce95a70069494dac0c3f5832eb29472bf393de71cd5cf9ae272e46",
+  "sha256": "c5f2fd6e05ce95a70069494dac0c3f5832eb29472bf393de71cd5cf9ae272e46",
+  "linhas": 303
+}

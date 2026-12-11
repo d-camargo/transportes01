@@ -1,0 +1,53 @@
+{
+  "script": "bin/artesp_pedagio_vmda_janelas.py",
+  "gerado_em": "2026-11-06T14:14:51.218533+00:00",
+  "commit": "9a12ff9a4c3e0a4463cf8caa9cd5c540feb60ad9",
+  "entradas": {
+    "volume_trafego_diario_2024.rar": {
+      "caminho": "raw/artesp-volume-pedagio/volume_trafego_diario_2024.rar",
+      "sha256": "f51163ab78f95ac71b0d6f11144e57948e4b97ca861e9fb660624131f5afdfda"
+    },
+    "volume_trafego_diario_2025.rar": {
+      "caminho": "raw/artesp-volume-pedagio/volume_trafego_diario_2025.rar",
+      "sha256": "49169dfc75d41bf0ff0caec9250d6e12bd530331927d3a18c470766c798f8465"
+    }
+  },
+  "constantes": {
+    "janelas": {
+      "2024": [
+        "2024-01-01",
+        "2024-12-31"
+      ],
+      "2025_nt": [
+        "2024-07-01",
+        "2025-06-30"
+      ]
+    },
+    "vmda": "passagens (LEVE+MOTO+PESADO, VALIDAS+ISENTAS+EVASAO, sem equivalencia de eixos) somadas nos sentidos / dias com dado na janela",
+    "dia_com_dado": "dia com ao menos uma linha da praça em algum sentido, dentro da janela",
+    "meses_disponiveis_2025": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "meses_2025_faltantes_na_janela": [],
+    "janela_completa_2025_nt": true,
+    "linhas_volume": 1961067,
+    "arquivos_csv": 43
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "62bb9964a2512ed49dd31659916db7cd9e21af71047627f6b814302967da43a1",
+  "sha256": "62bb9964a2512ed49dd31659916db7cd9e21af71047627f6b814302967da43a1",
+  "linhas": 385
+}

@@ -1,0 +1,57 @@
+{
+  "script": "bin/preteste_permutacao_resumo.py",
+  "gerado_em": "2026-10-23T18:20:17.313241+00:00",
+  "commit": "e43541740b526181543c91a0a129284f3db9bd91",
+  "entradas": {
+    "network_kriging_preteste_variograma": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_preteste_variograma.csv",
+      "sha256": "852868993e43fa4abf2a6693f91b4e2c2c67f57ef838d14a96537cbf8298bd5a",
+      "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b"
+    },
+    "network_kriging_preteste_variograma_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_preteste_variograma.prov.json",
+      "sha256": "0d6ddc7a9458c0e28778af5793fed4dc6f09715084bdd7851fd2576fc48b76a2"
+    },
+    "network_kriging_preteste_resumo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_preteste_resumo.csv",
+      "sha256": "e181cddcfa7166c90e79b5d0d7b211940bd925ed2e2fef397f58fc04701c5eff",
+      "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b"
+    },
+    "network_kriging_preteste_resumo_prov": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_preteste_resumo.prov.json",
+      "sha256": "feb88c3c3bb2aef4a36dd39a16b2d68234726f57d363ab03e9fb91269d217a7e"
+    },
+    "network_kriging_preteste_fonte": {
+      "caminho": "/home/diego/projects/dados/bin/network_kriging_preteste.py",
+      "sha256": "855e1d9088214ce2c1abdd333bf6410acceda010452fb3970d0b1124af2db172"
+    }
+  },
+  "constantes": {
+    "parametros_fonte": {
+      "N_CLASSES": 10,
+      "MIN_PARES": 30,
+      "N_PERM": 999,
+      "SEMENTE": 20261019,
+      "percentis": [
+        2.5,
+        97.5
+      ],
+      "metodo_quantil": "linear",
+      "regra_rejeicao": "gamma<env_p025",
+      "limiar_estrutura": 2
+    },
+    "n_classes_avaliadas": 3,
+    "conjunto_pares": {
+      "rede": "conectados",
+      "euclidiana": "conectados",
+      "euclidiana_todos": "todos"
+    }
+  },
+  "ressalva_commit_execucao": {
+    "commit_prov_origem": "13e93e0de78b7d965b084b34ee346b81e9336f3b",
+    "nota": "o commit gravado nos .prov.json do pré-teste é anterior ao commit que versionou bin/network_kriging_preteste.py; a prova de que os parâmetros efetivos são os do script versionado é a igualdade prov.constantes == literais do fonte, exigida por este script"
+  },
+  "csv_sha256": "9f74de75a50c266753e94bafb956016678e1684d1f8254c622e0c24e6a758edd",
+  "sha256": "9f74de75a50c266753e94bafb956016678e1684d1f8254c622e0c24e6a758edd",
+  "linhas": 3
+}

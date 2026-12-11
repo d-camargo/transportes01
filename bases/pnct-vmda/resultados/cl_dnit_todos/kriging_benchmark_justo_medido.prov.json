@@ -1,0 +1,101 @@
+{
+  "script": "bin/kriging_benchmark_justo.py",
+  "gerado_em": "2026-11-07T23:26:03.620164+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "fontes_continua_janelas": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/fontes_continua_janelas.csv",
+      "sha256": "f979e7906bb953379b69667a535f0eb1ffb1a1a474382ee5e633ac439ae36ce0",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "casamento": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "pontos_contagem_2024": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "pontos_contagem_2025_nt": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2025_nt.csv",
+      "sha256": "a6d692275f5f385d7d415892ba00a8dc3e9eba1e81165998eff4b9c4c69ce7dc",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "vgeo_2024": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2024.zip",
+      "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "vgeo_2025": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2025.zip",
+      "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "xlsx_2024": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/VMDa_2024.xlsx",
+      "sha256": "fbd4bdb3cc57a3c1387a1f454dbc07680401d31870dff610fca7057245f8586c",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "xlsx_2025": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/VMDa_2025.xlsx",
+      "sha256": "8f61db4bc59a34dea90ef4903ca73fba7e348c278af9ce60003af06742020cde",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "linhagem": "cl_dnit_todos",
+    "n_classes": 10,
+    "min_pares": 30,
+    "r_boot": 2000,
+    "semente": 20261021,
+    "n_min": 10,
+    "tol_pd": 1e-09,
+    "crs_trabalho": "EPSG:5880",
+    "brs_decisao_0": [
+      "040",
+      "050",
+      "101",
+      "116",
+      "153",
+      "163",
+      "262",
+      "364",
+      "376",
+      "381"
+    ],
+    "recorte": "principal_ge240",
+    "snap_max_alvo_m": 50.0,
+    "treino": "todos os pontos v\u00e1lidos (sem filtro de Referencial), menos o que a dobra pro\u00edbe",
+    "distancias_csv": "somente pares alvo \u00d7 alvo (a matriz completa fica em mem\u00f3ria)",
+    "rede": {
+      "filtro": "links da camada do ano exceto classifica == 'Conector' (Decis\u00e3o 4)",
+      "links_sem_conector": 31876,
+      "conectores_no_grafo": 0,
+      "dedup": {
+        "mantidas": 31841,
+        "removidas": 35,
+        "tol_superposicao_m": 20.0,
+        "frac_superposicao": 0.9
+      },
+      "grafo": {
+        "nos": 25776,
+        "arestas": 32375,
+        "tol_folga_m": 50.0,
+        "grade_noding_m": 1.0
+      },
+      "componentes": 22,
+      "km_total": 378116.719,
+      "km_c01": 377802.134
+    }
+  },
+  "versoes": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pyproj": "3.8.0"
+  },
+  "csv_sha256": "34d793b290135b0c210e3f437237763a57f95925ed2bb4b84422a1b0fde39eee",
+  "sha256": "34d793b290135b0c210e3f437237763a57f95925ed2bb4b84422a1b0fde39eee",
+  "linhas": 194
+}

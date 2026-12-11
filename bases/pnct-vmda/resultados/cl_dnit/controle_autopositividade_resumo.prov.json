@@ -1,0 +1,45 @@
+{
+  "script": "bin/controle_autopositividade.py",
+  "gerado_em": "2026-11-07T23:52:03.893758+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_benchmark_2025.csv",
+      "sha256": "48f2517f8d7e6da524d695bbd3e134ab6b0196b44d6008637dbf301fb6d0ad80",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    },
+    "network_kriging_benchmark_2025_variogramas": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/network_kriging_benchmark_2025_variogramas.csv",
+      "sha256": "db79aa6c09acc36b3db815ab7cbdaaaca73abe2ef06258a2e088b14248eb1265",
+      "commit": "dd962b3a3275ee3c078845c8a728eb91f2d453ec"
+    }
+  },
+  "constantes": {
+    "tol_pd": 1e-09,
+    "recortes": {
+      "2024_consolidado": {
+        "rodada": "kriging_benchmark_justo",
+        "ano_base": "2024",
+        "recorte": "principal_ge240"
+      },
+      "2025_preliminar": {
+        "rodada": "network_kriging_benchmark_2025",
+        "ano_base": "2025",
+        "recorte": "todos"
+      }
+    }
+  },
+  "csv_sha256": "b7c3f3c85d0a15ce5424245165b3c50837e2df0bd33babb7c164317e519c4bfb",
+  "sha256": "b7c3f3c85d0a15ce5424245165b3c50837e2df0bd33babb7c164317e519c4bfb",
+  "linhas": 12
+}

@@ -1,0 +1,25 @@
+id_pnct,fonte_praca,praca,sentidos_praca,id_posto,vmda_praca,vmda_posto,razao,geh
+19329,antt,6 (Santo Antônio do Amparo),Crescente;Decrescente,pnct_c:a13d9739-07cb-415f-a57d-c6e02a22384b,17237.74,12699.40,1.357,37.09
+34367,antt,Juquiá,Crescente;Decrescente,pnct_c:1847ed40-98bb-4251-acb8-7acc75702d63,24942.18,23895.06,1.044,6.70
+18870,antt,P10 PERDIZES,Crescente;Decrescente,pnct_c:0bf85267-a368-4b7c-8267-c9b2c102570b,3218.04,3521.39,0.914,5.23
+12665,antt,ARAGUARI II,Crescente;Decrescente,pnct_c:32ba7cd9-4fbe-4073-89ff-b92752660d7d,18275.05,16193.19,1.129,15.86
+12505,antt,UBERABA,Crescente;Decrescente,pnct_c:5b2e4d99-d015-4e3d-96c9-ad552c59f3be,15127.48,13856.74,1.092,10.56
+35975,antt,Praça Capão Seco,Crescente;Decrescente,pnct_c:a161d78c-9dbd-44ba-8163-878ab1081120,12116.21,12840.09,0.944,6.48
+2933,antt,P4 - Serra,Crescente;Decrescente,pnct_c:b34ff6ad-5135-4a51-a5f2-e62ad6957a6a,20077.96,18260.48,1.100,13.13
+36951,antt,P2 - Alvorada,Crescente;Decrescente,pnct_c:fa09c670-a94e-469d-ab97-61a95de67288,5183.05,4570.33,1.134,8.77
+15653,antt,P8 - Santa Rita do Novo Destino,Crescente;Decrescente,pnct_c:ffa8f2ed-877a-4243-8e58-35d4bcc58cba,2777.82,2818.79,0.985,0.77
+32002,antt,P06 Itaguaí,Crescente;Decrescente,pnct_c:c7771417-040f-4c77-9248-59f43a1e7f02,8446.42,8651.46,0.976,2.22
+32005,antt,P08 Guapimirim,Crescente;Decrescente,pnct_c:5c912358-9e95-44de-938f-0d38e0c43bdf,14408.30,12656.92,1.138,15.06
+18028,antt,P09 Leopoldina,Crescente;Decrescente,pnct_c:426e646d-800a-4a62-ae52-a3183c2422d8,4514.98,3890.44,1.161,9.63
+4056,antt,P12 São João do Manhuaçu,Crescente;Decrescente,pnct_c:4fc1fc6a-4473-4124-b217-5c65f3782b62,4497.83,4523.45,0.994,0.38
+4055,antt,P13 Santa Bárbara do Leste,Crescente;Decrescente,pnct_c:4fb4d93e-48a0-489f-b9cb-c3bc74d7ee6f,4802.38,4930.09,0.974,1.83
+3943,antt,P15 Engenheiro Caldas,Crescente;Decrescente,pnct_c:4b6b9750-7593-401a-9180-b3ba309e8c08,4280.87,3658.76,1.170,9.87
+4941,antt,P3-Caarapó,Crescente;Decrescente,pnct_c:abbb7a00-79e5-4487-9697-7dcaab8dc4bf,5909.03,4848.01,1.219,14.47
+4953,antt,P5-Campo Grande,Crescente;Decrescente,pnct_c:2b624f4b-6652-4003-bd59-8a1fbfafd510,7075.71,9051.41,0.782,22.00
+21468,antt,P7-São Gabriel,Crescente;Decrescente,pnct_c:7b428592-9f54-44f5-b627-d00be3ccaa44,6272.38,5988.61,1.047,3.62
+37264,antt,Free Flow Paraty,Crescente;Decrescente,pnct_c:2418324e-dd7d-46ce-a6de-76b16b1fecbc,4947.87,5677.98,0.871,10.02
+3654,antt,Guararema Norte+Guararema Sul,Decrescente+Crescente,pnct_c:c286af1d-9191-4e0a-b63a-2a881b7a14a4,35243.84,30741.34,1.146,24.79
+25677,antt,P 04,Crescente;Decrescente,pnct_c:7bd428c3-90ea-44e4-b5d4-d20fd6b51140,3758.05,4419.12,0.850,10.34
+24553,antt,P3-Araranguá,Crescente;Decrescente,pnct_c:17007060-2be2-4840-95e1-2c5a96dfee07,36460.18,34803.88,1.048,8.77
+17485,antt,P3 - Barbacena,Crescente;Decrescente,pnct_c:38b4b4f9-7630-4663-b9e6-66b3ab72e80e,12767.71,12920.14,0.988,1.34
+33444,antt,P4-Montenegro,Crescente;Decrescente,pnct_c:47b2cff3-d5e6-4228-a6db-b5dfef05b9a6,25947.32,26147.10,0.992,1.24

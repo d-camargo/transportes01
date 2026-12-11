@@ -1,0 +1,7 @@
+ano_base,recorte,esquema,modelo,n_dobras,familias,semantica_alcance,fator_para_pratico,n_treino_mediana,alcance_pratico_mediana_km,alcance_pratico_min_km,alcance_pratico_max_km,razao_pepita_patamar_mediana,razao_pepita_patamar_min,razao_pepita_patamar_max,base_ajuste_dobra,global_alcance_pratico_km,global_razao_pepita_patamar,global_n_treino,base_ajuste_global,razao_alcance_dobra_sobre_global
+2024,principal_ge240,loocv,rede_exp,100,exponencial:100,alcance_pratico,1,589,2255.21,1991.70,2531.55,0.5700,0.5656,0.5791,pool_treino_primaria,774.14,0.0989,100,postos_100,2.91
+2024,principal_ge240,loocv,euclid_exp,100,exponencial:100,alcance_pratico,1,589,1855.11,1627.40,2097.79,0.5880,0.5840,0.5946,pool_treino_primaria,554.52,0.1313,100,postos_100,3.35
+2024,principal_ge240,loocv,euclid_c2,100,exponencial:100,alcance_pratico,1,589,1853.35,1625.96,2095.61,0.5880,0.5840,0.5945,pool_treino_primaria,,,,,
+2024,principal_ge240,bloco_corredor,rede_exp,9,exponencial:9,alcance_pratico,1,569,2366.15,1817.08,3410.05,0.5617,0.5338,0.5850,pool_treino_primaria,774.14,0.0989,100,postos_100,3.06
+2024,principal_ge240,bloco_corredor,euclid_exp,9,exponencial:9,alcance_pratico,1,569,1926.10,1449.50,3038.33,0.5715,0.5507,0.6000,pool_treino_primaria,554.52,0.1313,100,postos_100,3.47
+2024,principal_ge240,bloco_corredor,euclid_c2,9,exponencial:8;esferico:1,alcance_pratico,1,569,1924.13,1181.25,3033.81,0.5824,0.5507,0.6218,pool_treino_primaria,,,,,

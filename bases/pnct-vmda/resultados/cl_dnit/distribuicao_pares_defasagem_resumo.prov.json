@@ -1,0 +1,57 @@
+{
+  "script": "bin/distribuicao_pares_defasagem.py",
+  "gerado_em": "2026-11-07T23:52:44.014683+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_distancias": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+      "sha256": "f8a43f84d64e801fd959cbe538c51f8c5deb1be7fb318dd7f4034303457fed18",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "LARGURA_KM": 25.0,
+    "ANOS": {
+      "2024": {
+        "rodada": "kriging_benchmark_justo",
+        "n_postos": 100,
+        "n_pares": 4950,
+        "csv_postos": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+        "prov_postos": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+        "filtro_postos": {
+          "ano_base": "2024",
+          "recorte": "principal_ge240",
+          "esquema": "loocv"
+        },
+        "csv_distancias": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+        "prov_distancias": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.prov.json",
+        "col_euclid": "d_euclid_m",
+        "col_rede": "d_rede_m"
+      },
+      "2025": {
+        "rodada": "kriging_benchmark_justo",
+        "n_postos": 94,
+        "n_pares": 4371,
+        "csv_postos": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+        "prov_postos": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+        "filtro_postos": {
+          "ano_base": "2025_nt",
+          "recorte": "principal_ge240",
+          "esquema": "loocv"
+        },
+        "csv_distancias": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.csv",
+        "prov_distancias": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_distancias.prov.json",
+        "col_euclid": "d_euclid_m",
+        "col_rede": "d_rede_m"
+      }
+    }
+  },
+  "csv_sha256": "25ca85e2bb5db22da574565cdc2d54f161c06ed3abf6ee78951298783f88c102",
+  "sha256": "25ca85e2bb5db22da574565cdc2d54f161c06ed3abf6ee78951298783f88c102",
+  "linhas": 4
+}

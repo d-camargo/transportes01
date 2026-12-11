@@ -1,0 +1,104 @@
+{
+  "script": "bin/bootstrap_cluster_corredor_euclid_exp.py",
+  "gerado_em": "2026-11-19T03:09:48.287318+00:00",
+  "commit": "1dbd2e410fbd6ba1efa301a751631a2e31f5d177",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "1dbd2e410fbd6ba1efa301a751631a2e31f5d177"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "1dbd2e410fbd6ba1efa301a751631a2e31f5d177"
+    },
+    "bootstrap_cluster_corredor_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/bootstrap_cluster_corredor_2024.csv",
+      "sha256": "02ac63ace614ecc5568482c1e4ec3249c9223dec81b83ce7026b7896ee7b1bf8",
+      "commit": "1dbd2e410fbd6ba1efa301a751631a2e31f5d177"
+    },
+    "euclid_exp_substituicao": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/euclid_exp_substituicao.csv",
+      "sha256": "46b16fdec92f65dab8051e7f6a273f1e4db5311b29b973d6563ac11b2213cd4d",
+      "commit": "1dbd2e410fbd6ba1efa301a751631a2e31f5d177"
+    }
+  },
+  "constantes": {
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "modelo_a": "rede_exp",
+    "modelo_b": "euclid_exp",
+    "r_boot": 2000,
+    "semente": 20261021,
+    "metodo_ic": "percentil",
+    "anos_base": [
+      "2024",
+      "2025_nt"
+    ],
+    "esquemas": [
+      "bloco_corredor",
+      "loocv"
+    ],
+    "n_esperados": {
+      "2024": 100,
+      "2025_nt": 94
+    },
+    "n_corredores_esperados": {
+      "2024": 9,
+      "2025_nt": 10
+    }
+  },
+  "gates": {
+    "gate_3_reproducao_c2_e_substituicao": {
+      "aprovado": true,
+      "detalhes": [
+        {
+          "teste": "c2_delta_geh_corredor_2024_bloco",
+          "esperado": {
+            "delta": "-2.9598",
+            "ic95_inf": "-4.4476",
+            "ic95_sup": "-0.8354"
+          },
+          "obtido": {
+            "delta": "-2.9598",
+            "ic95_inf": "-4.4476",
+            "ic95_sup": "-0.8354"
+          },
+          "aprovado": true
+        },
+        {
+          "teste": "c2_delta_rmse_corredor_2024_bloco",
+          "esperado": {
+            "delta": "-279.82",
+            "ic95_inf": "-477.44",
+            "ic95_sup": "-129.07"
+          },
+          "obtido": {
+            "delta": "-279.82",
+            "ic95_inf": "-477.44",
+            "ic95_sup": "-129.07"
+          },
+          "aprovado": true
+        },
+        {
+          "teste": "euclid_exp_delta_rmse_corredor_2024_bloco",
+          "esperado": {
+            "delta": "-262.62",
+            "ic95_inf": "-469.94",
+            "ic95_sup": "-106.58"
+          },
+          "obtido": {
+            "delta": "-262.62",
+            "ic95_inf": "-469.94",
+            "ic95_sup": "-106.58"
+          },
+          "aprovado": true
+        }
+      ]
+    }
+  },
+  "csv_sha256": "fc7a5653f43320da89a363decc44c79213e1a13d9d7128b59407aca1b11e48cf",
+  "sha256": "fc7a5653f43320da89a363decc44c79213e1a13d9d7128b59407aca1b11e48cf",
+  "linhas": 12
+}

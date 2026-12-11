@@ -1,0 +1,131 @@
+{
+  "script": "bin/pnct_cl_dnit_pontos.py",
+  "gerado_em": "2026-11-07T22:17:04.445326+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "fontes_continua_janelas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/fontes_continua_janelas.csv",
+      "sha256": "f979e7906bb953379b69667a535f0eb1ffb1a1a474382ee5e633ac439ae36ce0"
+    },
+    "fontes_cobertura_ciclos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/fontes_cobertura_ciclos.csv",
+      "sha256": "d66c8d02ffc52faeb983627a37e8d6aae9cf5e7e3d84e76ab0dcf6569f21a179"
+    },
+    "pnct_postos_casamento": {
+      "caminho": "bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438"
+    },
+    "antt_vmda_janelas_praca": {
+      "caminho": "bases/antt-volume-pedagio/resultados/vmda_janelas_praca.csv",
+      "sha256": "15799e7d2ea47e3579e32801957d830312467f6fd559e954f534127a78a7e244"
+    },
+    "artesp_vmda_janelas_praca": {
+      "caminho": "bases/artesp-volume-pedagio/resultados/vmda_janelas_praca.csv",
+      "sha256": "62bb9964a2512ed49dd31659916db7cd9e21af71047627f6b814302967da43a1"
+    },
+    "camadas_vgeo": {
+      "2024": {
+        "caminho": "raw/pnct-vmda/vmda_modelagem_2024.zip",
+        "sha256": "04c543f7211fca15194dda6d9d0f44b1fad38739cc1f0223e71b4cccf8a0fb5e",
+        "links": 37469,
+        "conectores": 5593
+      },
+      "2025": {
+        "caminho": "raw/pnct-vmda/vmda_modelagem_2025.zip",
+        "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63",
+        "links": 37469,
+        "conectores": 5593
+      }
+    },
+    "grafo": {
+      "filtro": "links da camada do ano exceto classifica == 'Conector' (Decisão 4)",
+      "links_sem_conector": 31876,
+      "conectores_no_grafo": 0,
+      "dedup": {
+        "mantidas": 31841,
+        "removidas": 35,
+        "tol_superposicao_m": 20.0,
+        "frac_superposicao": 0.9
+      },
+      "grafo": {
+        "nos": 25776,
+        "arestas": 32375,
+        "tol_folga_m": 50.0,
+        "grade_noding_m": 1.0
+      },
+      "componentes": 22,
+      "km_total": 378116.719,
+      "km_c01": 377802.134
+    },
+    "pracas": {
+      "antt_cadastro_csv": {
+        "caminho": "raw/antt-volume-pedagio/dados-dos-praas-de-pedgio.csv",
+        "sha256": "e551d99f3e64fa53f1fa8542915bae1990a50602c0c4eaadee99d6878caa0489"
+      },
+      "antt_cadastro_kmz": {
+        "caminho": "raw/antt-volume-pedagio/praca-de-pedagio.kmz",
+        "sha256": "43497bf86f109baab3797a73a58cf557c6f9c0722f3ddf22ffa119beaf8e419b"
+      },
+      "antt_casamento_praca": {
+        "caminho": "bases/antt-volume-pedagio/resultados/casamento_praca_2024.csv",
+        "sha256": "c257b04845ec38c23ccecf3eabb353d8ecffb53aee069e1f5c607fd83b149478"
+      },
+      "artesp_casamento_praca": {
+        "caminho": "bases/artesp-volume-pedagio/resultados/casamento_praca_2024.csv",
+        "sha256": "404884038896bade3cda4d43e2bc168b053ec79b567236157562ab0de77200e7"
+      }
+    }
+  },
+  "constantes": {
+    "janelas": {
+      "2024": {
+        "inicio": "2024-01-01",
+        "fim": "2024-12-31"
+      },
+      "2025_nt": {
+        "inicio": "2024-07-01",
+        "fim": "2025-06-30"
+      }
+    },
+    "rede": "links da camada do ano exceto Conector; dedup + montar_grafo (tol_folga 50 m, noding 1 m), iguais as linhagens de geometria real (Decisão 4)",
+    "malha_igual_entre_anos": true,
+    "prioridades_nt_2026_tab_2_3": {
+      "pnct_continua": "≥240→1; 120–240→3; <120→4; validade: ≥7 dias validos consecutivos",
+      "antt": "≥240→2; 120–240→3; <120→ fora",
+      "artesp": "≥240→2; <240→ fora",
+      "pnct_cobertura": "→5; validade: ≥6 dias completos"
+    },
+    "um_ponto_por_link": "maior prioridade; empate, mais dias; persistindo, PNCT; persistindo, menor id",
+    "primaria": "pontos em link classifica == 'Referencial' da camada do ano (Decisão 3)",
+    "pareamento_sentidos": {
+      "tolerancia_m": 3000.0,
+      "regra": "Decisão A: mesma fonte e concessionária/lote, um sentido cada, complementares, mesmo nome sem sufixo de sentido, ≤ 3 km; VMDa soma, dias mínimo, ponto médio"
+    },
+    "tolerancia_pracas_m": {
+      "padrao": 200.0,
+      "antt_csv_bruto": 1000.0
+    },
+    "referencial_esperado": {
+      "2024": 750,
+      "2025_nt": 703
+    },
+    "brs_decisao_0": [
+      "040",
+      "050",
+      "101",
+      "116",
+      "153",
+      "163",
+      "262",
+      "364",
+      "376",
+      "381"
+    ]
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "a6d692275f5f385d7d415892ba00a8dc3e9eba1e81165998eff4b9c4c69ce7dc",
+  "sha256": "a6d692275f5f385d7d415892ba00a8dc3e9eba1e81165998eff4b9c4c69ce7dc",
+  "linhas": 666
+}

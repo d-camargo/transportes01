@@ -1,0 +1,35 @@
+{
+  "script": "bin/avaliacao_2025_principal.py",
+  "gerado_em": "2026-11-07T23:52:41.253241+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db"
+    }
+  },
+  "constantes": {
+    "ordem_ids": "sorted(id_posto)",
+    "semente_principal": 20261019,
+    "papel_semente_principal": "principal",
+    "semente_origem": 20261021,
+    "papel_semente_origem": "sensibilidade_semente",
+    "r_boot": 2000,
+    "quantil_inf": 2.5,
+    "quantil_sup": 97.5,
+    "nivel_confianca": 0.95,
+    "tipo_ic": "percentilico",
+    "unidade_reamostragem": "posto",
+    "metodo_delta_mape": "np.random.default_rng(semente).integers(0, n, size=(r_boot, n))"
+  },
+  "versoes": {
+    "numpy": "2.5.2"
+  },
+  "csv_sha256": "f53d01488ce1c37ab0e725fdd8481bdfd2099cc083d32dc935068c27e4817d8f",
+  "sha256": "f53d01488ce1c37ab0e725fdd8481bdfd2099cc083d32dc935068c27e4817d8f",
+  "linhas": 12
+}

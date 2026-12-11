@@ -1,0 +1,5 @@
+metrica,n_pares,mediana_razao_proximos,n_classes_abaixo_envelope_3prim,tem_estrutura,veredito,motivo
+rede,528,2.0847,2,1,,
+euclidiana,528,,2,1,,
+euclidiana_todos,528,,2,1,,
+veredito,528,2.0847,,,segue,

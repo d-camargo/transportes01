@@ -1,0 +1,8 @@
+ano_base,ordem,grupo,classe,classifica,faixa_geh,limite_geh,n_links,km
+2024,1,referencial,referencial_geh_a,Referencial,A,GEH < 5,243,5143.95
+2024,2,referencial,referencial_geh_b,Referencial,B,5 ≤ GEH < 10,32,676.70
+2024,3,referencial,referencial_geh_c,Referencial,C,10 ≤ GEH < 12,1,6.49
+2024,4,referencial,referencial_geh_d,Referencial,D,GEH ≥ 12,2,53.66
+2024,5,simulado,simulado,-,,,1278,16558.42
+2024,6,neutro,demais,Não Simulável;Não Pavimentada;Travessia - Não Simulável,,,930,4682.60
+2024,7,total,malha_total,,,,2486,27121.82

@@ -1,0 +1,59 @@
+{
+  "script": "bin/network_kriging_preteste.py",
+  "gerado_em": "2026-10-19T12:27:15.385909+00:00",
+  "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b",
+  "entradas": {
+    "c2": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/kriging_benchmark_limpo_2025.csv",
+      "sha256": "df67c02f05543017b6334d854be8b5a8c8cda96b3bd0422e303bed37d82ed0bb",
+      "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b"
+    },
+    "postos_casamento": {
+      "caminho": "/home/diego/projects/dados/bases/pnct-vmda/resultados/pnct_postos_casamento.csv",
+      "sha256": "726605ff5c47b319db931d74413543544dbb3e378d4261bf37c7b1914cbed438",
+      "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b"
+    },
+    "dnit_snv_corredores": {
+      "caminho": "/home/diego/projects/dados/raw/geo-referencia/dnit_snv_corredores_202507a.geojson",
+      "sha256": "9c04a08dbbb7c737a7bfd7f6dba90510ce67cfe1371423b41273bf917e72036b",
+      "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b"
+    },
+    "vmda_modelagem_2025": {
+      "caminho": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2025.zip",
+      "sha256": "a91a75d1bd338b58b75f10a420378c9c5f83783c94e9bc5b95058727c0d0ce63",
+      "commit": "13e93e0de78b7d965b084b34ee346b81e9336f3b"
+    }
+  },
+  "constantes": {
+    "crs_metrico": "EPSG:5880",
+    "tol_superposicao_m": 20.0,
+    "frac_superposicao": 0.9,
+    "grade_noding_m": 1.0,
+    "tolerancias_folga_m": [
+      0,
+      10,
+      50,
+      100,
+      500,
+      1000
+    ],
+    "tol_folga_primaria_m": 50.0,
+    "tol_corresp_m": 50.0,
+    "n_classes": 10,
+    "min_pares": 30,
+    "n_perm": 999,
+    "semente": 20261019,
+    "frac_proximos": 0.2,
+    "razao_limiar": 1.15
+  },
+  "versoes": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pyproj": "3.8.0",
+    "shapely": "2.1.2",
+    "pyogrio": "0.13.0"
+  },
+  "csv_sha256": "0d98bdc53ae000563f38489117c2d7abde8b1e595f1d32d5b9d05fb64c4625a0",
+  "sha256": "0d98bdc53ae000563f38489117c2d7abde8b1e595f1d32d5b9d05fb64c4625a0",
+  "linhas": 528
+}

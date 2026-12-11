@@ -1,0 +1,56 @@
+{
+  "script": "bin/baseline_media_global.py",
+  "gerado_em": "2026-11-07T23:52:03.237474+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025": {
+      "caminho": "bases/pnct-vmda/resultados/network_kriging_benchmark_2025.csv",
+      "sha256": "48f2517f8d7e6da524d695bbd3e134ab6b0196b44d6008637dbf301fb6d0ad80",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "network_kriging_benchmark_2025_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/network_kriging_benchmark_2025_metricas.csv",
+      "sha256": "fabe45aad111a85309ecf79159a0ab560fa8fbb91b33ad1475d00fe5f0a268d0",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "anos_base": [
+      "2024",
+      "2025"
+    ],
+    "esquemas": [
+      "loocv",
+      "bloco_corredor"
+    ],
+    "retransformacoes": [
+      "media_lognormal",
+      "mediana"
+    ],
+    "conjunto_pareado": "rede_exp_e_euclid_c2_validos",
+    "r_boot_2024": 2000,
+    "semente_2024": 20261021,
+    "r_boot_2025": 2000,
+    "semente_2025": 20261019,
+    "n_2024_loocv": 100,
+    "n_2024_bloco_corredor": 100,
+    "n_2025_loocv": 32,
+    "n_2025_bloco_corredor": 16
+  },
+  "versoes": {
+    "numpy": "2.5.2"
+  },
+  "csv_sha256": "13cc1f8e9303434c67c39eec81c6721145f5335c40e6722db89a2969ca42807c",
+  "sha256": "13cc1f8e9303434c67c39eec81c6721145f5335c40e6722db89a2969ca42807c",
+  "linhas": 264
+}

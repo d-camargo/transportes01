@@ -1,0 +1,57 @@
+{
+  "script": "bin/bootstrap_me_corredor.py",
+  "gerado_em": "2026-11-17T19:59:25.186532+00:00",
+  "commit": "187cd20c9c5a45b33704493331d09de7c5930fb0",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "187cd20c9c5a45b33704493331d09de7c5930fb0"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "187cd20c9c5a45b33704493331d09de7c5930fb0"
+    },
+    "vies_criterio_b_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vies_criterio_b_resumo.csv",
+      "sha256": "5d4231fc4d580a62eae56da9f9cce765619ec73f2e4b23c0a7b5b508e7c68a9d",
+      "commit": "187cd20c9c5a45b33704493331d09de7c5930fb0"
+    }
+  },
+  "constantes": {
+    "r_boot": 2000,
+    "semente": 20261021,
+    "metodo_ic": "percentil",
+    "retransformacao": "media_lognormal",
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "modelos": [
+      "rede_exp",
+      "euclid_c2"
+    ],
+    "anos_base": [
+      "2024",
+      "2025_nt"
+    ],
+    "esquemas": [
+      "bloco_corredor",
+      "loocv"
+    ],
+    "n_esperados": {
+      "2024_bloco_corredor": 100,
+      "2024_loocv": 100,
+      "2025_nt_bloco_corredor": 94,
+      "2025_nt_loocv": 94
+    },
+    "n_corredores_esperados": {
+      "2024_bloco_corredor": 9,
+      "2024_loocv": 9,
+      "2025_nt_bloco_corredor": 10,
+      "2025_nt_loocv": 10
+    }
+  },
+  "csv_sha256": "9b672bc902112cb99fd5993ba58b656e09e02b02e6bd5964a8cdb62699cfb03d",
+  "sha256": "9b672bc902112cb99fd5993ba58b656e09e02b02e6bd5964a8cdb62699cfb03d",
+  "linhas": 8
+}

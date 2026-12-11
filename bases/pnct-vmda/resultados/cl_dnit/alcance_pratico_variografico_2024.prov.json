@@ -1,0 +1,47 @@
+{
+  "script": "bin/alcance_pratico_variografico_2024.py",
+  "gerado_em": "2026-11-18T00:05:43.215809+00:00",
+  "commit": "df10852c618556b32f53f5a30486aeb01a85ce46",
+  "entradas": {
+    "kriging_benchmark_justo_variogramas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_variogramas.csv",
+      "sha256": "257cbc76480c9adfa5fd9dfe64c143e22f83ad0d138cc9aa0e5267157a915c40",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "parametros_variograficos_resumo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/parametros_variograficos_resumo.csv",
+      "sha256": "638fc74a97660494eb660895970667caa5894ec58395f75dac8495fdaa74c9a0",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "semivariogramas_2024_parametros": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/semivariogramas_2024_parametros.csv",
+      "sha256": "e1fb207e57fbf01dffef7ebae8c773749c305f9408e8870107eca7405ce98b92",
+      "commit": "7881ffb94c766f4f70657abeba27108a45a4eb1a"
+    }
+  },
+  "constantes": {
+    "ano_base": "2024",
+    "recorte": "principal_ge240",
+    "semantica_alcance": "alcance_pratico",
+    "fator_para_pratico": 1,
+    "esquemas": [
+      "loocv",
+      "bloco_corredor"
+    ],
+    "modelos": [
+      "rede_exp",
+      "euclid_exp",
+      "euclid_c2"
+    ],
+    "n_dobras_esperadas": {
+      "loocv": 100,
+      "bloco_corredor": 9
+    },
+    "base_ajuste_dobra": "pool_treino_primaria",
+    "base_ajuste_global": "postos_100",
+    "n_postos_funil_2024_cl_dnit": 100
+  },
+  "csv_sha256": "017fd8621274a7e886a80c865732d33a01cfc6d64efe0460609172fcac3c4f34",
+  "sha256": "017fd8621274a7e886a80c865732d33a01cfc6d64efe0460609172fcac3c4f34",
+  "linhas": 6
+}

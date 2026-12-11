@@ -1,0 +1,5 @@
+ano_base,esquema,n_alvos,n_pool_selecionado,n_pool_fora_principal,n_pool,n_dobras,n_treino_min,n_treino_mediana,n_treino_max,n_pontos_matriz,pool_por_fonte
+2024,loocv,100,639,0,639,100,638,638.0,638,739,antt=129;artesp=119;pnct_cobertura=45;pnct_continua=346
+2024,bloco_corredor,100,639,0,639,9,579,616.0,628,739,antt=129;artesp=119;pnct_cobertura=45;pnct_continua=346
+2025_nt,loocv,94,637,0,637,94,636,636.0,636,731,antt=122;artesp=122;pnct_cobertura=44;pnct_continua=349
+2025_nt,bloco_corredor,94,637,0,637,10,576,617.0,626,731,antt=122;artesp=122;pnct_cobertura=44;pnct_continua=349

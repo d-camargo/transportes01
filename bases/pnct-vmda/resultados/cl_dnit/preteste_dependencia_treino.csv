@@ -1,0 +1,5 @@
+ano_base,conjunto,metrica,n_pontos,n_pares_total,n_pares_em_classes,n_classes,bordas_origem,h_max_km,largura_classe_km,n_perm,semente,quantil_inferior,quantil_superior,regra_rejeicao,n_classes_avaliadas,limiar_estrutura,n_classes_abaixo_3prim,classes_abaixo_3prim,classes_acima_3prim,tem_estrutura,veredito,razao_dr_de_mediana,razao_dr_de_mediana_3prim,n_pares_razao
+2024,treino_primaria_referencial,rede,590,173755,137569,10,preteste_100_postos_2024,2279.814,227.981,999,20261019,0.025,0.975,gamma<env_p025,3,2,3,1;2;3,,1,dependencia,1.2487,1.2803,173755
+2024,treino_primaria_referencial,euclidiana,590,173755,135673,10,preteste_100_postos_2024,1794.567,179.457,999,20261019,0.025,0.975,gamma<env_p025,3,2,3,1;2;3,,1,dependencia,1.2487,1.2803,173755
+2025_nt,treino_primaria_referencial,rede,595,176715,141182,10,preteste_100_postos_2024,2279.814,227.981,999,20261019,0.025,0.975,gamma<env_p025,3,2,3,1;2;3,,1,dependencia,1.2487,1.2796,176715
+2025_nt,treino_primaria_referencial,euclidiana,595,176715,139253,10,preteste_100_postos_2024,1794.567,179.457,999,20261019,0.025,0.975,gamma<env_p025,3,2,3,1;2;3,,1,dependencia,1.2487,1.2796,176715

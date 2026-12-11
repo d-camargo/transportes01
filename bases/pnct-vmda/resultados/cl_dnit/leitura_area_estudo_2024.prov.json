@@ -1,0 +1,57 @@
+{
+  "script": "bin/mapa_area_estudo_2024.py",
+  "gerado_em": "2026-11-17T15:14:14.209784+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "mapa_area_estudo_2024_rodovias": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_rodovias.csv",
+      "sha256": "c9886eb1f5731363b4430813e11b8a4085a5630a541e696a100da6876d56b083",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "mapa_area_estudo_2024_postos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_postos.csv",
+      "sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "vmda_links_modelos_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/vmda_links_modelos_2024.csv",
+      "sha256": "9a25edcf670f6ed1d5612d13609b3b7ed7603a9bc10d17bf3ef4788590e561b2",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "links_uf_regiao_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/links_uf_regiao_2024.csv",
+      "sha256": "21c8919faf2ecdb305f11072584d6f5a1e83fb41f0f075afb4f86abc6ae3a40e",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "pontos_contagem_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "ano_base": 2024,
+    "recorte": "principal_ge240",
+    "guardas_decisao_11": {
+      "total_pontos_treino_quadro": 589,
+      "pontos_treino_por_fonte": {
+        "antt": 113,
+        "artesp": 111,
+        "pnct_cobertura": 42,
+        "pnct_continua": 323
+      },
+      "total_postos_avaliados": 100,
+      "km_total_uf_arredondado": 27122
+    },
+    "diferenca_declarada": {
+      "km_total_uf": 27121.82,
+      "km_total_corredores_no_quadro": 26982.171,
+      "diferenca_km": 139.649,
+      "explicacao": "Diferença entre a extensão total de links da rede VGeo por UF (27.122 km) e a soma das extensões dos 10 corredores consolidados recortados ao quadro do mapa (26.982 km)."
+    }
+  },
+  "versoes": {},
+  "csv_sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+  "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+  "linhas": 95
+}

@@ -1,0 +1,48 @@
+{
+  "script": "bin/antt_pedagio_vmda_janelas.py",
+  "gerado_em": "2026-11-06T14:10:36.409332+00:00",
+  "commit": "9a12ff9a4c3e0a4463cf8caa9cd5c540feb60ad9",
+  "entradas": {
+    "volume-trafego-equivalente-praca-pedagio-2024_mensal_consolidado.csv": {
+      "caminho": "raw/antt-volume-pedagio/volume-trafego-equivalente-praca-pedagio-2024_mensal_consolidado.csv",
+      "sha256": "0b777d9ad56031de6057d2dab059d99a753c0a2ab18477a83b7d13e9f27846d5"
+    },
+    "volume-trafego-equivalente-praca-pedagio-2025_mensal_consolidado.csv": {
+      "caminho": "raw/antt-volume-pedagio/volume-trafego-equivalente-praca-pedagio-2025_mensal_consolidado.csv",
+      "sha256": "1dc9d5c7386f41af948ed05b1f59a9812d50a1113f82f60fd5055974fcc85b65"
+    }
+  },
+  "constantes": {
+    "janelas": {
+      "2024": {
+        "inicio": "2024-01-01",
+        "fim": "2024-12-31"
+      },
+      "2025_nt": {
+        "inicio": "2024-07-01",
+        "fim": "2025-06-30"
+      }
+    },
+    "vmda": "soma de volume_total dos meses com dado / soma dos dias de calendário desses meses, sentidos somados, nunca eixo equivalente",
+    "cobra_um_sentido": "praça com menos de 2 sentidos com volume na janela; marcada, nunca dobrada",
+    "linhas_por_arquivo": {
+      "volume-trafego-equivalente-praca-pedagio-2024_mensal_consolidado.csv": 410094,
+      "volume-trafego-equivalente-praca-pedagio-2025_mensal_consolidado.csv": 386536
+    },
+    "meses_com_dado_fora_das_janelas": {
+      "2025-07": 174,
+      "2025-08": 173,
+      "2025-09": 176,
+      "2025-10": 176,
+      "2025-11": 184,
+      "2025-12": 222
+    },
+    "pracas": 261
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "15799e7d2ea47e3579e32801957d830312467f6fd559e954f534127a78a7e244",
+  "sha256": "15799e7d2ea47e3579e32801957d830312467f6fd559e954f534127a78a7e244",
+  "linhas": 375
+}

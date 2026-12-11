@@ -1,0 +1,76 @@
+{
+  "script": "bin/bootstrap_loocv_2024_rmse_mae.py",
+  "gerado_em": "2026-11-07T23:52:43.809410+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.prov.json",
+      "sha256": "5d1604033f97fedd808795cd250837685680c940fa69944235a6fecfb438ae25",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_prov": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.prov.json",
+      "sha256": "838ede6ade9307aa401e414b7dd3a0b42d64df647b6ad5110ce3c2972279b2d7",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "quantil_inf": 2.5,
+    "quantil_sup": 97.5,
+    "nivel_confianca": 0.95,
+    "tipo_ic": "percentilico",
+    "r_boot": 2000,
+    "semente": 20261021
+  },
+  "versoes": {
+    "numpy": "2.5.2"
+  },
+  "reproducao": {
+    "delta_geh": {
+      "publicado": {
+        "delta_geh": "-2.5748",
+        "ic_inf": "-3.9332",
+        "ic_sup": "-1.1898"
+      },
+      "recalculado": {
+        "delta_geh": "-2.5748",
+        "ic_inf": "-3.9332",
+        "ic_sup": "-1.1898"
+      },
+      "reproduz": true
+    },
+    "rmse_rede_exp": {
+      "publicado": "9620.41",
+      "recalculado": "9620.41",
+      "reproduz": true
+    },
+    "mae_rede_exp": {
+      "publicado": "5518.07",
+      "recalculado": "5518.07",
+      "reproduz": true
+    },
+    "rmse_euclid_c2": {
+      "publicado": "10002.39",
+      "recalculado": "10002.39",
+      "reproduz": true
+    },
+    "mae_euclid_c2": {
+      "publicado": "5831.18",
+      "recalculado": "5831.18",
+      "reproduz": true
+    }
+  },
+  "csv_sha256": "dfe1e8b56e49665c95026a149f84fb3332f0aa295cf40491212c0bf35a147e47",
+  "sha256": "dfe1e8b56e49665c95026a149f84fb3332f0aa295cf40491212c0bf35a147e47",
+  "linhas": 2
+}

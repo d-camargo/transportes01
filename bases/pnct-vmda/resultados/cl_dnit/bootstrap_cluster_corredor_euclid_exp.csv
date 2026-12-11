@@ -1,0 +1,13 @@
+ano_base,esquema,recorte,tipo,modelo_a,modelo_b,metrica,delta,ic95_inf,ic95_sup,unidade_reamostragem,n_postos,n_unidades,r_boot,semente,metodo_ic,fonte,nota
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-2.7537,-4.3177,-0.6438,corredor,100,9,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_exp,delta_rmse,-262.62,-469.94,-106.58,corredor,100,9,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2024,bloco_corredor,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-2.7537,-4.1360,-1.4724,posto,100,100,2000,20261021,percentil,kriging_benchmark_justo_metricas.csv,
+2024,loocv,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-2.5789,-3.4607,-1.6798,corredor,100,9,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2024,loocv,principal_ge240,continua,rede_exp,euclid_exp,delta_rmse,-382.67,-574.06,-192.91,corredor,100,9,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2024,loocv,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-2.5789,-3.9368,-1.1943,posto,100,100,2000,20261021,percentil,kriging_benchmark_justo_metricas.csv,
+2025_nt,bloco_corredor,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-3.0060,-4.0979,-1.8956,corredor,94,10,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2025_nt,bloco_corredor,principal_ge240,continua,rede_exp,euclid_exp,delta_rmse,-302.14,-526.50,-188.35,corredor,94,10,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,semente_difere_de_euclid_exp_substituicao_20261019
+2025_nt,bloco_corredor,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-3.0060,-4.5253,-1.4906,posto,94,94,2000,20261021,percentil,kriging_benchmark_justo_metricas.csv,
+2025_nt,loocv,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-3.5468,-4.9043,-2.2544,corredor,94,10,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2025_nt,loocv,principal_ge240,continua,rede_exp,euclid_exp,delta_rmse,-479.84,-724.54,-296.13,corredor,94,10,2000,20261021,percentil,bootstrap_cluster_corredor_euclid_exp.py,
+2025_nt,loocv,principal_ge240,continua,rede_exp,euclid_exp,delta_geh,-3.5468,-5.1295,-2.0443,posto,94,94,2000,20261021,percentil,kriging_benchmark_justo_metricas.csv,

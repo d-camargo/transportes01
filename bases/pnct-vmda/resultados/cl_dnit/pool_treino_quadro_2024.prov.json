@@ -1,0 +1,90 @@
+{
+  "script": "bin/pool_treino_quadro_2024.py",
+  "gerado_em": "2026-12-05T18:53:32.133800+00:00",
+  "commit": "d7ce45b731c5da88510f0bae89c27aaa8cedaa2d",
+  "entradas": {
+    "pontos_contagem_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+      "sha256": "dafbcb758db5dd4ed4d82a1a33cf4d4eba0b74629cc4f104d590a5d1b7cc5f62",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "mapa_area_estudo_2024_postos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/mapa_area_estudo_2024_postos.csv",
+      "sha256": "b8598488015a9c1b47a5dfc439b92cd5fa5bf6c5d75fd5a578a91e0a0fa2791a",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_desempenho": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_desempenho.csv",
+      "sha256": "36d9db5a66cb049a8602f4676a86dbc90ac12a00daa6999d316c58d8e0393397",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "leitura_area_estudo_2024": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/leitura_area_estudo_2024.csv",
+      "sha256": "1f3421ceb7be6c20638e6f7f6bf69b482bc39a792db47990866827b4030c5c71",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    }
+  },
+  "constantes": {
+    "linhagem": "cl_dnit",
+    "ano_base": "2024",
+    "filtro_pool": "selecionado_primaria == '1'",
+    "margem_graus": 1.5,
+    "regra_inclusao": "lon_min <= lon <= lon_max and lat_min <= lat <= lat_max (pnct_cl_dnit_mapa.treino_no_quadro)",
+    "fontes_ordem": [
+      "antt",
+      "artesp",
+      "pnct_cobertura",
+      "pnct_continua"
+    ],
+    "n_postos_quadro": 100,
+    "caixa_final": {
+      "lon_min": -69.067453,
+      "lat_min": -33.699861,
+      "lon_max": -33.764942,
+      "lat_max": -1.188272
+    },
+    "caixa_conferida_contra_prov_postos": true
+  },
+  "pontos_fora_quadro": [
+    {
+      "id": "pnct_c:b7d8dbab-4476-4fab-8ee7-1080382f3e19",
+      "fonte": "pnct_continua",
+      "id_pnct": "8294",
+      "uf": "RR",
+      "br": "174",
+      "lon": -60.879671,
+      "lat": 2.518471,
+      "motivo_fora": "lat > lat_max"
+    }
+  ],
+  "gates": {
+    "gate_a_desempenho": {
+      "aprovado": true,
+      "esquemas_conferidos": [
+        "loocv",
+        "bloco_corredor"
+      ],
+      "n_pool": 590,
+      "pool_por_fonte": {
+        "antt": 113,
+        "artesp": 111,
+        "pnct_cobertura": 42,
+        "pnct_continua": 324
+      }
+    },
+    "gate_b_leitura": {
+      "aprovado": true,
+      "n_dentro_quadro": 589,
+      "dentro_por_fonte": {
+        "antt": 113,
+        "artesp": 111,
+        "pnct_cobertura": 42,
+        "pnct_continua": 323
+      }
+    }
+  },
+  "versoes": {},
+  "csv_sha256": "36c063738fcc824f4ed6f053d83fc0f8576c4331c9198f86298dd7329a31369f",
+  "sha256": "36c063738fcc824f4ed6f053d83fc0f8576c4331c9198f86298dd7329a31369f",
+  "linhas": 5
+}

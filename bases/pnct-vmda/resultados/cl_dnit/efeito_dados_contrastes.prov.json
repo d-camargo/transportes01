@@ -1,0 +1,46 @@
+{
+  "script": "bin/pnct_cl_dnit_efeito_dados.py",
+  "gerado_em": "2026-11-07T23:54:51.232452+00:00",
+  "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca",
+  "entradas": {
+    "cl_dnit_postos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit_postos/kriging_benchmark_justo.csv",
+      "sha256": "4bae87ce5946ddcde412c3fd749a9d356bd68b95757edf890e96de8986683e30"
+    },
+    "cl_dnit": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1"
+    },
+    "cl_dnit_todos": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit_todos/kriging_benchmark_justo.csv",
+      "sha256": "4f442797cfee32f2a41ac0454e665bb3708f8be14ad88c588334bed2b1c4120c"
+    }
+  },
+  "constantes": {
+    "delta": "nova - cl_dnit_postos; negativo = mais dados melhoram",
+    "juncao": "id_posto, postos validos nas duas linhagens",
+    "recorte": "principal_ge240",
+    "retransformacao": "media_lognormal",
+    "modelos": [
+      "rede_exp",
+      "euclid_exp"
+    ],
+    "esquemas": [
+      "loocv",
+      "bloco_corredor"
+    ],
+    "anos": [
+      "2024",
+      "2025_nt"
+    ],
+    "r_boot": 2000,
+    "semente": 20261019,
+    "leitura": "bin.kriging_benchmark_justo.leitura (IC 95% percentilico, N_MIN=10)"
+  },
+  "versoes": {
+    "python": "3.12.3"
+  },
+  "csv_sha256": "9d76ed8a001d162ebcead9ed447753cdbe553ff3b4f2cd05384d6cecf314a9e2",
+  "sha256": "9d76ed8a001d162ebcead9ed447753cdbe553ff3b4f2cd05384d6cecf314a9e2",
+  "linhas": 48
+}

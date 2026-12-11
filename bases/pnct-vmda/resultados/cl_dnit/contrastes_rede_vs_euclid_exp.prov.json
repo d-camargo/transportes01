@@ -1,0 +1,248 @@
+{
+  "script": "bin/contrastes_rede_vs_euclid_exp.py",
+  "gerado_em": "2026-12-02T21:06:55.425232+00:00",
+  "commit": "a2ba5fcb231c204c63b0b1024acd2a2f39b1960d",
+  "entradas": {
+    "kriging_benchmark_justo": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo.csv",
+      "sha256": "0ebf4aeb52d23d7bd483cfe985e2a407639b9fa70c60d87a20fb4aed24256bf1",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "kriging_benchmark_justo_metricas": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv",
+      "sha256": "0ce49326aa998e0c86a104271c9a95709aac41462d8d4eeed6cde4f57c96d9db",
+      "commit": "c38678068000d613fe7a2c0d913595ef0181b7ca"
+    },
+    "euclid_exp_substituicao": {
+      "caminho": "bases/pnct-vmda/resultados/cl_dnit/euclid_exp_substituicao.csv",
+      "sha256": "46b16fdec92f65dab8051e7f6a273f1e4db5311b29b973d6563ac11b2213cd4d",
+      "commit": "5f9b5548ab30be54eff05b9f0573a9169d4a226f"
+    }
+  },
+  "constantes": {
+    "recorte": "principal_ge240",
+    "tipo": "continua",
+    "r_boot": 2000,
+    "semente_2024": 20261021,
+    "semente_2025": 20261019,
+    "quantil_inf": 2.5,
+    "quantil_sup": 97.5,
+    "nivel_confianca": 0.95,
+    "n_esperados": {
+      "2024": 100,
+      "2025_nt": 94
+    }
+  },
+  "ordem_postos": {
+    "delta_geh": "id_posto ascendente (igual a bin/kriging_benchmark_justo.py)",
+    "delta_rmse_mae": "ordem do CSV kriging_benchmark_justo.csv (dobra, id_posto; igual a bin/euclid_exp_substituicao.py)",
+    "coincide_por_caso": {
+      "2024_loocv": true,
+      "2024_bloco_corredor": false,
+      "2025_nt_loocv": true,
+      "2025_nt_bloco_corredor": false
+    },
+    "nota": "O conjunto de id_posto é idêntico nas três métricas em todos os casos. Em LOOCV a ordem coincide (dobra == id_posto); em Bloco Corredor a ordem diverge porque dobra == br no CSV, de modo que ΔGEH (ordenado por id_posto) e ΔRMSE/ΔMAE (ordem do CSV) usam a mesma semente sobre permutações distintas do mesmo conjunto de postos."
+  },
+  "gates": {
+    "G1": {
+      "itens": {
+        "2024_loocv": {
+          "esperado": {
+            "delta_rmse": "-382.67",
+            "ic_inf_rmse": "-616.44",
+            "ic_sup_rmse": "-178.22",
+            "delta_mae": "-313.57",
+            "ic_inf_mae": "-501.91",
+            "ic_sup_mae": "-115.50",
+            "semente": "20261021",
+            "r_boot": "2000",
+            "n_postos": "100"
+          },
+          "obtido": {
+            "delta_rmse": "-382.67",
+            "ic_inf_rmse": "-616.44",
+            "ic_sup_rmse": "-178.22",
+            "delta_mae": "-313.57",
+            "ic_inf_mae": "-501.91",
+            "ic_sup_mae": "-115.50",
+            "semente": "20261021",
+            "r_boot": "2000",
+            "n_postos": "100"
+          },
+          "aprovado": true
+        },
+        "2024_bloco_corredor": {
+          "esperado": {
+            "delta_rmse": "-262.62",
+            "ic_inf_rmse": "-477.80",
+            "ic_sup_rmse": "-114.33",
+            "delta_mae": "-323.17",
+            "ic_inf_mae": "-499.92",
+            "ic_sup_mae": "-168.15",
+            "semente": "20261021",
+            "r_boot": "2000",
+            "n_postos": "100"
+          },
+          "obtido": {
+            "delta_rmse": "-262.62",
+            "ic_inf_rmse": "-477.80",
+            "ic_sup_rmse": "-114.33",
+            "delta_mae": "-323.17",
+            "ic_inf_mae": "-499.92",
+            "ic_sup_mae": "-168.15",
+            "semente": "20261021",
+            "r_boot": "2000",
+            "n_postos": "100"
+          },
+          "aprovado": true
+        },
+        "2025_nt_loocv": {
+          "esperado": {
+            "delta_rmse": "-479.84",
+            "ic_inf_rmse": "-738.48",
+            "ic_sup_rmse": "-234.23",
+            "delta_mae": "-459.15",
+            "ic_inf_mae": "-659.30",
+            "ic_sup_mae": "-266.18",
+            "semente": "20261019",
+            "r_boot": "2000",
+            "n_postos": "94"
+          },
+          "obtido": {
+            "delta_rmse": "-479.84",
+            "ic_inf_rmse": "-738.48",
+            "ic_sup_rmse": "-234.23",
+            "delta_mae": "-459.15",
+            "ic_inf_mae": "-659.30",
+            "ic_sup_mae": "-266.18",
+            "semente": "20261019",
+            "r_boot": "2000",
+            "n_postos": "94"
+          },
+          "aprovado": true
+        },
+        "2025_nt_bloco_corredor": {
+          "esperado": {
+            "delta_rmse": "-302.14",
+            "ic_inf_rmse": "-551.72",
+            "ic_sup_rmse": "-100.41",
+            "delta_mae": "-341.99",
+            "ic_inf_mae": "-524.65",
+            "ic_sup_mae": "-170.11",
+            "semente": "20261019",
+            "r_boot": "2000",
+            "n_postos": "94"
+          },
+          "obtido": {
+            "delta_rmse": "-302.14",
+            "ic_inf_rmse": "-551.72",
+            "ic_sup_rmse": "-100.41",
+            "delta_mae": "-341.99",
+            "ic_inf_mae": "-524.65",
+            "ic_sup_mae": "-170.11",
+            "semente": "20261019",
+            "r_boot": "2000",
+            "n_postos": "94"
+          },
+          "aprovado": true
+        }
+      },
+      "aprovado": true
+    },
+    "G2": {
+      "itens": {
+        "2024_loocv": {
+          "esperado": {
+            "delta_geh": "-2.5789"
+          },
+          "obtido": {
+            "delta_geh": "-2.5789"
+          },
+          "aprovado": true
+        },
+        "2024_bloco_corredor": {
+          "esperado": {
+            "delta_geh": "-2.7537"
+          },
+          "obtido": {
+            "delta_geh": "-2.7537"
+          },
+          "aprovado": true
+        },
+        "2025_nt_loocv": {
+          "esperado": {
+            "delta_geh": "-3.5468"
+          },
+          "obtido": {
+            "delta_geh": "-3.5468"
+          },
+          "aprovado": true
+        },
+        "2025_nt_bloco_corredor": {
+          "esperado": {
+            "delta_geh": "-3.0060"
+          },
+          "obtido": {
+            "delta_geh": "-3.0060"
+          },
+          "aprovado": true
+        }
+      },
+      "aprovado": true
+    },
+    "G3": {
+      "itens": {
+        "2024_loocv": {
+          "esperado": {
+            "ic_inf": "-3.9368",
+            "ic_sup": "-1.1943"
+          },
+          "obtido": {
+            "ic_inf": "-3.9368",
+            "ic_sup": "-1.1943"
+          },
+          "aprovado": true
+        },
+        "2024_bloco_corredor": {
+          "esperado": {
+            "ic_inf": "-4.1360",
+            "ic_sup": "-1.4724"
+          },
+          "obtido": {
+            "ic_inf": "-4.1360",
+            "ic_sup": "-1.4724"
+          },
+          "aprovado": true
+        }
+      },
+      "aprovado": true
+    }
+  },
+  "ic_geh_2025_semente_benchmark": {
+    "loocv": {
+      "semente_benchmark": 20261021,
+      "delta_geh": "-3.5468",
+      "ic_inf": "-5.1295",
+      "ic_sup": "-2.0443",
+      "semente_nova": 20261019,
+      "ic_inf_novo": "-5.0584",
+      "ic_sup_novo": "-2.0595"
+    },
+    "bloco_corredor": {
+      "semente_benchmark": 20261021,
+      "delta_geh": "-3.0060",
+      "ic_inf": "-4.5253",
+      "ic_sup": "-1.4906",
+      "semente_nova": 20261019,
+      "ic_inf_novo": "-4.4945",
+      "ic_sup_novo": "-1.5667"
+    }
+  },
+  "versoes": {
+    "numpy": "1.26.4"
+  },
+  "csv_sha256": "5a3fcfa5aed3357c17c6c032624fce391d97ba45ef4b95f45fdca33555faa1cd",
+  "sha256": "5a3fcfa5aed3357c17c6c032624fce391d97ba45ef4b95f45fdca33555faa1cd",
+  "linhas": 12
+}

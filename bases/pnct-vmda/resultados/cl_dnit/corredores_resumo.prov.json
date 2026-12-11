@@ -1,0 +1,66 @@
+{
+  "script": "bin/pnct_corredores_tabela.py",
+  "gerado_em": "2026-11-08T01:22:59.454750+00:00",
+  "linhagem": "cl_dnit",
+  "nota": "Na linhagem cl_dnit, praças de pedágio ANTT e ARTESP entram como pontos de treino selecionados, e os alvos são postos contínuos contados em n_treino_pnct_continua. As linhas por BR somam mais que o TOTAL porque trechos coincidentes pertencem a mais de um corredor.",
+  "definicoes": {
+    "km": "comprimento dos links da rodovia na rede VGeo 2024 sem Conector (EPSG:5880), incluindo trechos coincidentes e estaduais (Regra A')",
+    "km_coincidente": "extensao dos trechos pertencentes ao corredor por coincidencia no SNV (codigo_br != BR do corredor)",
+    "km_estadual": "extensao dos trechos da mesma rodovia sob jurisdicao estadual (codigo_br == BR e jurisdicao == 'Estadual')",
+    "pista_dupla": "soma da extensao dos links do corredor com superficie == 'DUP' (VGeo 2024); EOD nao conta",
+    "alvos": "alvos do funil da Decisao 5 (>= 240 dias, 1 por link, snap <= 50 m, componente principal), 2024 e 2025_nt (postos continuos; estao contados em n_treino_pnct_continua)",
+    "treino": "pontos selecionados (selecionado_primaria == 1) em pontos_contagem_<ano>.csv cuja coluna corredores contem a BR (Regra A'); alvos estao contados em n_treino_pnct_continua",
+    "densidade": "n_treino_2024 / km * 1000",
+    "vmda_oficial": "VGeo 2024 dos links do corredor com vmda_total > 0, ponderado pela extensao do link VGeo",
+    "veiculos_km": "soma de vmda_total x extensao dos links do corredor com vmda > 0 (corredores_ranking_veic_km.csv, 2024)",
+    "posicao_ranking_veic_km": "posicao da BR no ranking nacional de veiculos-km de 2024 (Decisao 0 / B)",
+    "total": "linha TOTAL sem dupla contagem: extensao, links, pontos e alvos distintos sobre a uniao dos 10 corredores; as linhas por BR somam mais que o TOTAL porque trechos coincidentes pertencem a mais de um corredor"
+  },
+  "km_eod_por_br": {
+    "040": 0.0,
+    "050": 0.0,
+    "101": 0.0,
+    "116": 0.0,
+    "153": 0.0,
+    "163": 0.0,
+    "262": 0.0,
+    "364": 0.0,
+    "376": 0.0,
+    "381": 0.0
+  },
+  "brs": [
+    "040",
+    "050",
+    "101",
+    "116",
+    "153",
+    "163",
+    "262",
+    "364",
+    "376",
+    "381"
+  ],
+  "entradas": {
+    "benchmark": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/fontes_continua_janelas.csv",
+    "snv": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2024.zip",
+    "vgeo_zip": "/home/diego/projects/dados/raw/pnct-vmda/vmda_modelagem_2024.zip",
+    "ranking": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/corredores_ranking_veic_km.csv",
+    "pontos_contagem_2024": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2024.csv",
+    "pontos_contagem_2025_nt": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/pontos_contagem_2025_nt.csv",
+    "alvos_projetados_2024": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/alvos_projetados_2024.csv",
+    "alvos_projetados_2025_nt": "/home/diego/projects/dados/bases/pnct-vmda/resultados/cl_dnit/alvos_projetados_2025_nt.csv"
+  },
+  "treino_resumo_2024": {
+    "total": 254,
+    "pnct_continua": 136,
+    "pnct_cobertura": 14,
+    "antt": 94,
+    "artesp": 10
+  },
+  "treino_resumo_2025_nt": {
+    "total": 255
+  },
+  "csv_sha256": "6103e041badf479d7a84934d2b8ead1a209c6a1df8231739403ff8cfe4650896",
+  "sha256": "6103e041badf479d7a84934d2b8ead1a209c6a1df8231739403ff8cfe4650896",
+  "linhas": 11
+}

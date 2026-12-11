@@ -1,0 +1,17 @@
+item,ano_base,recorte,esquema,comparador,pesos,metrica,valor_recalculado,valor_publicado,bate,lastro
+delta_geh,2024,principal_ge240,loocv,euclid_c2,,delta_geh,-2.5748,-2.5748,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:3
+delta_geh,2024,principal_ge240,loocv,euclid_exp,,delta_geh,-2.5789,-2.5789,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:4
+delta_geh,2024,principal_ge240,bloco_corredor,euclid_c2,,delta_geh,-2.9598,-2.9598,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:25
+delta_geh,2024,principal_ge240,bloco_corredor,euclid_exp,,delta_geh,-2.7537,-2.7537,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:26
+delta_geh,2025_nt,principal_ge240,loocv,euclid_c2,,delta_geh,-3.5433,-3.5433,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:47
+delta_geh,2025_nt,principal_ge240,loocv,euclid_exp,,delta_geh,-3.5468,-3.5468,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:48
+delta_geh,2025_nt,principal_ge240,bloco_corredor,euclid_c2,,delta_geh,-3.0054,-3.0054,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:69
+delta_geh,2025_nt,principal_ge240,bloco_corredor,euclid_exp,,delta_geh,-3.0060,-3.0060,sim,bases/pnct-vmda/resultados/cl_dnit/kriging_benchmark_justo_metricas.csv:70
+moran_2024,2024,principal_ge240,loocv,euclid_c2,inv_d_rede,moran_i,0.0283,0.0283,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:2
+moran_2024,2024,principal_ge240,loocv,euclid_c2,inv_d_rede,esperado_i,-0.0101,-0.0101,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:2
+moran_2024,2024,principal_ge240,loocv,euclid_c2,inv_d_rede,z_perm,1.9279,1.9279,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:2
+moran_2024,2024,principal_ge240,loocv,euclid_c2,inv_d_rede,p_perm,0.032,0.032,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:2
+moran_2024,2024,principal_ge240,loocv,euclid_c2,mesma_br,moran_i,-0.0291,-0.0291,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:3
+moran_2024,2024,principal_ge240,loocv,euclid_c2,mesma_br,esperado_i,-0.0101,-0.0101,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:3
+moran_2024,2024,principal_ge240,loocv,euclid_c2,mesma_br,z_perm,-0.4688,-0.4688,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:3
+moran_2024,2024,principal_ge240,loocv,euclid_c2,mesma_br,p_perm,0.663,0.663,sim,bases/pnct-vmda/resultados/cl_dnit/moran_delta_geh_loocv_2024.csv:3
